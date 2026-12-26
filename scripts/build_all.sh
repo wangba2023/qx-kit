@@ -47,9 +47,7 @@ step "广告清单" bash -c '
   python3 qx-adblock.py all &&
   cp output/src/adblock-mini.list output/src/adblock-standard.list \
      output/src/adblock-full.list output/src/adblock-keywords.list . &&
-  cp "output/src/合并报告.md" 合并报告.md &&
-  sed -i "/^# 自动更新：/d" adblock-*.list &&
-  sed -i "/^生成时间：/d" 合并报告.md
+  sed -i "/^# 自动更新：/d" adblock-*.list
 '
 
 # ② 银行专项

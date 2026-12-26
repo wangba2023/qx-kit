@@ -1377,30 +1377,6 @@ def merge_main():
     kw = dump("adblock-keywords.list", "可选：关键词规则（需在 QX 中手动启用）", 99,
               keywords=True, ips=False, domains=False)
 
-    # 合并报告
-    lines = ["# 合并报告", "",
-             f"生成时间：{time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}", "",
-             "| # | 规则源文件 | 解析条数 | 状态 |", "|---|---|---|---|"]
-    for i in sorted(stats):
-        name, cnt, st = stats[i]
-        lines.append(f"| {i} | `{name}` | {cnt} | {st} |")
-    lines += ["", "## 统计", "",
-              f"- 有效源：{len(alive)} / {len(urls)}",
-              f"- host：{len(rules['host'])}",
-              f"- host-suffix：{len(rules['host-suffix'])}",
-              f"- ip-cidr：{len(rules['ip-cidr'])}",
-              f"- ip-cidr6：{len(rules['ip-cidr6'])}",
-              f"- host-keyword：{len(rules['host-keyword'])}",
-              "",
-              f"- 标准版：{std} 条",
-              f"- 极简版：{mini} 条",
-              f"- 完整版：{full} 条",
-              f"- 关键词版：{kw} 条",
-              "",
-              f"- 丢弃的规则类型：{dict(skipped)}", ""]
-    with open(os.path.join(args.outdir, "合并报告.md"), "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
-
     print("HOST", len(rules["host"]), "SUF", len(rules["host-suffix"]),
           "IP", len(rules["ip-cidr"]), "IP6", len(rules["ip-cidr6"]),
           "KW", len(rules["host-keyword"]))

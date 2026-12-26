@@ -74,7 +74,7 @@ jobs:
             dist/scripts dist/index/scripts-index.json dist/index/scripts-index.md data/hosts/scripts-hosts.txt \
             vendor/chxm1023 data/hosts/chxm-hosts.txt lists/chxm-fake.list lists/chxm-fanqiead.list \
             adblock/adblock-mini.list adblock/adblock-standard.list adblock/adblock-full.list \
-            adblock/adblock-keywords.list adblock/合并报告.md
+            adblock/adblock-keywords.list
 
       - name: 输出摘要
         if: always()
