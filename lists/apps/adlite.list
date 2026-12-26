@@ -1,0 +1,9 @@
+#!name=APP启动页 · 轻量 分流（自动生成）
+#!desc=6 条，由 build_apps.py 生成
+
+host-suffix, adlog-ztjy.szy.cn, reject
+host-suffix, innoads.cn, reject
+host-suffix, iyes.youku.com, reject
+host-suffix, shenshiads.com, reject
+host-suffix, yfanads.com, reject
+host, ad.12306.cn, direct

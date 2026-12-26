@@ -1,0 +1,14 @@
+#!name=车来了 去广告
+#!desc=10 条重写 + 3 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/(api|atrace)\.chelaile\.net\.cn\/adpub url reject
+^https?:\/\/(api|atrace)\.chelaile\.net\.cn\/adpub\/ url reject
+^https?:\/\/api\.chelaile\.net\.cn\/goocity\/advert url reject
+^https?:\/\/api\.chelaile\.net\.cn\/goocity\/advert\/ url reject
+^https?:\/\/cdn\.\w{3}\.chelaileapp\.cn\/(api\/)?adpub url reject
+^https?:\/\/pic1\.chelaile\.net\.cn\/adv\/ url reject
+^https?:\/\/web\.chelaile\.net\.cn\/api\/adpub url reject
+^https?:\/\/web\.chelaile\.net\.cn\/api\/adpub\/ad url reject
+^https?:\/\/atrace\.chelaile\.net\.cn\/adpub\/ url reject-img
+^https?:\/\/atrace\.chelaile\.net\.cn\/exhibit\?&adv_image url reject-img

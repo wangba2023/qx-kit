@@ -1,0 +1,17 @@
+#!name=网易 去广告
+#!desc=13 条重写 + 93 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/c\.m\.163\.com\/nc\/gl\/ url reject
+^https?:\/\/client\.mail\.163\.com\/apptrack\/confinfo\/searchMultiAds url reject
+^https?:\/\/g1.163.com\/madfeedback url reject
+^https?:\/\/iadmusicmat\.music.126.net\/.*?jpg$ url reject
+^https?:\/\/img1.126.net\/.+dpi=\w{7,8} url reject
+^https?:\/\/img1.126.net\/channel14\/ url reject
+^https?:\/\/nex.163.com\/q url reject
+^https?:\/\/p\.c\.music\.126.net\/.*?jpg$ url reject
+^https?:\/\/p\d\.music\.126\.net\/\w+==\/\d+\.jpg$ url reject
+^https?:\/\/www\.icourse163\.org\/mob\/j\/v1\/mobRecommendRPCBean\.getMaxWeightAdvertisement\.rpc url reject-200
+^https?:\/\/interface3?\.music\.163\.com/eapi/(ad|abtest|sp|hot|store|mlog|search/(specialkeyword|defaultkeyword|hot)) url reject-img
+^https?:\/\/p[^4](c)?\.music\.126\.net\/\w+==\/10995\d{13}\.jpg$ url reject-img
+^https?:\/\/www.icourse163.org\/.*?(Advertisement) url reject-img

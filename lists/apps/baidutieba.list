@@ -1,0 +1,4 @@
+#!name=百度贴吧 分流（自动生成）
+#!desc=1 条，由 build_apps.py 生成
+
+ip-cidr, 180.76.76.200/32, reject, no-resolve

@@ -1,0 +1,8 @@
+#!name=途家民宿 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/client\.tujia\.com\/bnbapp-node\/app\/(promotion\/popup\/getpopupups\/bnb|portal\/getStartPictureAdvertising) url reject
+^https?:\/\/client\.tujia\.com\/bnbapp-node url reject-dict
+^https?:\/\/client\.tujia\.com\/bnbapp-node\/app\/portal\/getportalconfig\/bnb\/v2 url response-body "banners":\[.+\], response-body "banners":[],
+^https?:\/\/client\.tujia\.com\/bnbapp-node\/app\/portal\/getportalconfig\/bnb\/v\d url response-body "banners":\[.+\], response-body "banners":[],

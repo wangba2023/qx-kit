@@ -1,0 +1,15 @@
+#!name=脉脉 去广告
+#!desc=11 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/(launch_ad|ad?) url reject
+^https?:\/\/api\.taou\.com\/sdk\/global\/splash_ad url reject
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/adshow\? url reject-dict
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/go_gossip_darwin\/external\/v2\/query_flow_cards\? url reject-dict
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/go_gossip_darwin\/external\/v\d\/query_flow_cards url reject-dict
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/pay\/v5\/check_gift\? url reject-dict
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/pay\/v\d\/check_gift url reject-dict
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/feed\/v\d\/detail_recommend_feeds url response-body feeds response-body random_body
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/(feed|gossip)\/v\d\/(focus_feed|gossip_detail_comment|feed_detail_comment) url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/maimai.js
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/(feed|gossip)\/v\d\/(focus_feed|gossip_detail_comment|feed_detail_comment?)\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/maimai/maimai_ads.js
+^https?:\/\/(h3\.)?open\.taou\.com\/maimai\/feed\/v6\/detail_recommend_feeds\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/maimai/maimai_ads.js

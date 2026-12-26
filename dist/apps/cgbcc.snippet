@@ -1,0 +1,9 @@
+#!name=发现精彩 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/static\.95508\.com\/mmg\/ciop\/sysabbr\/cmep\/images\/(apppopupads|popupads) url reject-dict
+^https?:\/\/static\.95508\.com\/mmg\/ciop\/sysabbr\/cmep\/images\/apppopupads url reject-dict
+^https?:\/\/static\.95508\.com\/mmg\/images\/ads\/(?!2024031) url reject-dict
+^https?:\/\/static\.95508\.com\/mmg\/images\/ads\/.+\/(.+1125?.+2436|.+%.+%|.+_.+_) url reject-dict
+^https?:\/\/static\.95508\.com\/mmg\/ciop\/202402\/button\/.*\.gif$ url reject-img

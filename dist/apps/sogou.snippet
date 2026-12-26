@@ -1,0 +1,8 @@
+#!name=搜狗 去广告
+#!desc=4 条重写 + 77 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?://(ios|android)\.sogou\.com/[^/]+/sogou_input_[^/]+/[^/]+/index\.html url reject
+^https?:\/\/h5api\.sginput\.qq\.com\/v\d\/gcenter\/ios\/homepage url reject-dict
+^https?:\/\/this-is-an-example\.com\/example\/ url reject-dict
+^https?:\/\/sec\.sginput\.qq\.com\/q url script-response-header https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/sougou.js

@@ -1,0 +1,9 @@
+#!name=小爱音箱 去广告
+#!desc=5 条重写 + 1 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/(info\.mina\.xiaoaisound|marketing-aibox\.v\.mitvos)\.com\/advertise(?!\/banner) url reject
+^https?:\/\/(info\.mina\.xiaoaisound|marketing-aibox\.v\.mitvos)\.com\/payGuide\/userCenter url reject
+^https?:\/\/info\.mina\.xiaoaisound\.com\/advertise url reject
+^https?:\/\/info\.mina\.xiaoaisound\.com\/payGuide\/userCenter url reject
+^https?:\/\/(info\.mina\.xiaoaisound|marketing-aibox\.v\.mitvos)\.com\/popup url reject-dict

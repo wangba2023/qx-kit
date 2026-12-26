@@ -1,0 +1,4 @@
+#!name=chxm1023 · PhotoDance
+#!desc=1 条重写；复刻自 chxm1023/Rewrite/photodance.js，上游更新 2024-05-24；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/viart-api\.afunapp\.com\/photodance\/(user_api\/(get_user_info|visitor_login)|order_api\/apple_query) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/photodance.js

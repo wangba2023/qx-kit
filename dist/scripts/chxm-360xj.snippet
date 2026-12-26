@@ -1,0 +1,4 @@
+#!name=chxm1023 · 360相机
+#!desc=1 条重写；复刻自 chxm1023/Rewrite/360xj.js，上游更新 2025-01-08；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/.*\.camera360\.com\/(api\/(order\/purchase|iap\/check-receipt)|v\d\/operational-positions) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/360xj.js

@@ -1,0 +1,8 @@
+#!name=虎牙直播 去广告
+#!desc=4 条重写 + 7 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/business\.msstatic\.com\/advertiser\/material url reject
+^https?:\/\/cdn\.wup\.huya\.com\/launch\/queryHttpDns$ url reject
+^https?://live-ads\.huya\.com/live/getAllEntrance.*$ url reject-dict
+^https?:\/\/cdnfile1\.msstatic\.com\/cdnfile\/appad\/ url reject-img

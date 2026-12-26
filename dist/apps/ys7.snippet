@@ -1,0 +1,11 @@
+#!name=萤石云视频 去广告
+#!desc=7 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.ys7\.com\/api\/ads url reject
+^https?:\/\/api\.ys7\.com\/v\d\/config\/service\/entrance\/bannerInfo url reject-dict
+^https?:\/\/api\.ys7\.com\/v\d\/configurations\/gray\/info\?grayTypes=185 url reject-dict
+^https?:\/\/api\.ys7\.com\/v\d\/intelligent-app\/apps\/linkage url reject-dict
+^https?:\/\/api\.ys7\.com\/v\d\/videoclips\/square\/video\/query url reject-dict
+^https?:\/\/i\.ys7\.com\/api\/user\/tabList url reject-dict
+^https?:\/\/api\.ys7\.com\/v\d\/valueadded\/operation\/config\/master\/station url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/ys7.js

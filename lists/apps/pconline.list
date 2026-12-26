@@ -1,0 +1,15 @@
+#!name=太平洋电脑 分流（自动生成）
+#!desc=12 条，由 build_apps.py 生成
+
+host-suffix, ad-analysis.pconline.com.cn, reject
+host-suffix, count5.pconline.com.cn, reject
+host-suffix, count6.pconline.com.cn, reject
+host-suffix, iad0ssl.pcauto.com.cn, reject
+host-suffix, iad0ssl.pconline.com.cn, reject
+host-suffix, imgad0.pcauto.com.cn, reject
+host-suffix, imgad0.pconline.com.cn, reject
+host-suffix, ivy.pcauto.com.cn, reject
+host-suffix, ivy.pcbaby.com.cn, reject
+host-suffix, ivy.pchouse.com.cn, reject
+host-suffix, ivy.pclady.com.cn, reject
+host-suffix, ivy.pconline.com.cn, reject

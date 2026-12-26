@@ -1,0 +1,15 @@
+#!name=同程旅行 去广告
+#!desc=11 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/wx\.17u\.cn\/xcxhomeapi\/((aggregator\/index)|(home\/(screen|banner|converge)))$ url reject
+^https?:\/\/mobile-api2011\.elong\.com\/adgateway\/newad\/list url reject-dict
+^https?:\/\/mobileapi\.ly\.com\/wlfrontend\/app\/scenicMain url reject-dict
+^https?:\/\/mobilehotelapi\.elong\.com\/appHotel\/adx\/advert\/getAdvert url reject-dict
+^https?:\/\/tcmobileapi\.17usoft\.com\/appindexnew\/index\/gethotrecommend url reject-dict
+^https?:\/\/tcmobileapi\.17usoft\.com\/appindexnew\/index\/getindexlayoutcelllist url reject-dict
+^https?:\/\/tcmobileapi\.17usoft\.com\/appindexnew\/index\/getpopupimages url reject-dict
+^https?:\/\/tcmobileapi\.17usoft\.com\/appindexnew\/index\/newmemberzone url reject-dict
+^https?:\/\/tcmobileapi\.17usoft\.com\/appindexnew\/index\/openscreen url reject-dict
+^https?:\/\/wx\.17u\.cn\/crapi\/query\/ad url reject-dict
+^https?:\/\/wx\.17u\.cn\/crapi\/query\/getAdImgUrlByCode url reject-dict

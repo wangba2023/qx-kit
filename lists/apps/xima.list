@@ -1,0 +1,12 @@
+#!name=喜马拉雅 分流（自动生成）
+#!desc=9 条，由 build_apps.py 生成
+
+host, adbehavior.wsa.ximalaya.com, reject
+host, adbehavior.ximalaya.com, reject
+host, adse.wsa.ximalaya.com, reject
+host, adsehera.ximalaya.com, reject
+host-suffix, ad.ximalaya.com, reject
+host-suffix, adse-v2.ximalaya.com, reject
+host-suffix, adse.ximalaya.com, reject
+host-suffix, open.ximalaya.com, reject
+host-suffix, upos-app.ximalaya.com, reject

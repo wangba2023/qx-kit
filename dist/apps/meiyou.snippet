@@ -1,0 +1,11 @@
+#!name=美柚 去广告
+#!desc=7 条重写 + 1 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/axxd\.xmseeyouyima\.com\/ad\/ url reject
+^https?:\/\/axxd\.xmseeyouyima\.com\/ad_statistics\? url reject
+^https?:\/\/axxd\.xmseeyouyima\.com\/pregetad\? url reject
+^https?:\/\/axxd\.xmseeyouyima\.com\/v1\/getad\? url reject
+^https?:\/\/x\.seeyouyima\.com\/adx\/staticstics\? url reject
+^https?:\/\/config-service\.seeyouyima\.com\/api\/configs\/batch\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/meiyou/meiyou_ads.js
+^https?:\/\/config-service\.seeyouyima\.com\/api\/configs\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/meiyou/meiyou_ads.js

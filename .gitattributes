@@ -1,0 +1,4 @@
+# 统一以 LF 存储，Windows 检出也不改写规则文件，避免整库假差异
+* text=auto eol=lf
+*.png binary
+*.jpg binary

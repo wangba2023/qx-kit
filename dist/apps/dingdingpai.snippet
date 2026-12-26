@@ -1,0 +1,9 @@
+#!name=盯盯拍 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/.*\.pglstatp-toutiao\.com\/.*ad.* url reject
+^https?:\/\/api\.htp\.ad-scope\.com\.cn.* url reject
+^https?:\/\/appgw\.ddpai\.com.*\/ad\/list.* url reject
+^https?:\/\/init\.sms\.mob\.com\/.*sdk\/init.* url reject
+^https?:\/\/apphw\.ddpai\.com:\d+\/onroad\/api\/v\d\/\w+\/list url reject-dict

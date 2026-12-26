@@ -1,0 +1,6 @@
+#!name=chxm1023 · 彩云天气-净化/解锁SVIP
+#!desc=3 条重写；复刻自 chxm1023/Rewrite/caiyuntianqi.js，上游更新 2024-09-28；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/(ad|biz|wrapper|starplucker)\.cyapi\.cn\/.+\/((activity\?app_name|operation|config|req\?app_name=weather)|v\d\/(trial_card\/info|entries|friend_cards|token\/device)) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/caiyuntianqi.js
+^https?:\/\/(biz|wrapper|starplucker)\.cyapi\.cn\/(v\d\/user\?app_name|.+\/v\d\/(vip_info|user_detail)) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/caiyuntianqi.js
+^https?:\/\/(api|wrapper)\.cyapi\.cn\/v\d\/(satellite|nafp\/origin_images) url script-request-header https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/caiyuntianqi.js

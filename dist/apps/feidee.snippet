@@ -1,0 +1,10 @@
+#!name=随手记 去广告
+#!desc=6 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.feidee\.net\/v\d\/configs\/client\/configs url reject
+^https?:\/\/tg\.feidee\.com\/online_ad\/api\/search url reject
+^https?:\/\/yun\.feidee\.net\/cab-periodic-activity-ws\/terminal\/v\d\/members\/status url reject
+^https?:\/\/yunmk\.feidee\.net\/cab-market-ws\/market\/v\d\/contents url reject
+^https?:\/\/tg\.feidee\.com\/vis-ad-engine-ws\/api\/show url reject-dict
+^https?:\/\/tg\.feidee\.com\/vis-ad-engine-ws\/api\/v\d\/ads\/ url reject-dict

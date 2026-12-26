@@ -1,0 +1,6 @@
+#!name=当当网 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, a.dangdang.com, reject
+host-suffix, schprompt.dangdang.com, reject
+host-suffix, t.dangdang.com, reject

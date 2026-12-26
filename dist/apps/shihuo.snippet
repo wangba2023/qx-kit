@@ -1,0 +1,7 @@
+#!name=识货 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/sh-gateway\.shihuo\.cn\/v\d\/services\/sh-adapi\/home\/(screen|ad) url reject
+^https?:\/\/static\.shihuocdn\.cn\/admin\/imgs/202\d{5}\/[a-z0-9]{32}_513x777\.png url reject-200
+^https?:\/\/static\.shihuocdn\.cn\/admin\/imgs/202\d{5}\/[a-z0-9]{32}_750x1624\.png url reject-200

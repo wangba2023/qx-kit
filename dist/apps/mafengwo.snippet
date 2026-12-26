@@ -1,0 +1,14 @@
+#!name=马蜂窝 去广告
+#!desc=10 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/mapi\.mafengwo\.cn\/(travelguide\/)?ad url reject
+^https?:\/\/mapi\.mafengwo\.cn\/system\/push\/get_local_push_config url reject
+^https?:\/\/mapi\.mafengwo\.cn\/widget\/note\/get_widget_note url reject
+^https?:\/\/mapi\.mafengwo\.cn\/system\/config\/(get|mark)_(push|alert)_config url reject-dict
+^https?:\/\/mapi\.mafengwo\.cn\/system\/config\/(get|mark)_alert_config url reject-dict
+^https?:\/\/mapi\.mafengwo\.cn\/system\/config\/get_push_config url reject-dict
+^https?:\/\/mapi\.mafengwo\.cn\/system\/update\/check_update url reject-dict
+^https?:\/\/mapi\.mafengwo\.cn\/user\/profile\/get_(list|profile) url script-response-body https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mafengwo.js
+^https?:\/\/mapi\.mafengwo\.cn\/user\/profile\/get_list url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/mafengwo.js
+^https?:\/\/mapi\.mafengwo\.cn\/user\/profile\/get_profile url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/mafengwo.js

@@ -1,0 +1,15 @@
+# 中国移动规则抓取源（一行一个 URL，build_chinamobile.py 挨个拉，只留移动相关的行）
+# blackmatrix7：中国移动域名全集（38 条直连清单，含 10086 / chinamobile / migu / 139）
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMobile/ChinaMobile.list
+# fmz200（奶思）：中国移动 App 主客户端，启动初始化 + 探索页广告位 + 悬浮窗
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/split/partZ/ChinaMobile.snippet
+# suyang1113（RuCu6）：中国移动 + 云盘，多一个 h.app.coc 备用主机
+https://raw.githubusercontent.com/suyang1113/Quantumult-X/main/Rewrite/V2/10086.snippet
+# zirawell / Ad-Cleaner：中国移动【广东】开屏与首页容器接口
+https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/rewrite/10086gd.conf
+# zirawell / Ad-Cleaner：中国移动【山东】欢迎页
+https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/rewrite/10086sd.conf
+# deezertidal：开屏广告合集，含移动主客户端与广西移动门户
+https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/startingad.module
+# gjwj666：ad.conf，含江苏移动首页推荐流接口
+https://raw.githubusercontent.com/gjwj666/qx/main/ad.conf

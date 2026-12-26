@@ -1,0 +1,8 @@
+#!name=苏宁易购 去广告
+#!desc=4 条重写 + 5 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/mpcs\.suning\.com\/mpcs\/dm\/getDmInfo url reject
+^https?:\/\/image\.suning\.cn\/uimg\/ma\/ad\/ url reject-200
+^https?:\/\/luckman\.suning\.com\/luck-web\/policy\/v\d\/msf\/index\.do url reject-200
+^https?:\/\/shcss\.suning\.com\/shcss-web\/api\/appImage\/queryAppImage url reject-200

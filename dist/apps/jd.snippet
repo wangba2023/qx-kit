@@ -1,0 +1,11 @@
+#!name=京东 去广告
+#!desc=7 条重写 + 15 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/\w{32}\.jddebug\.com\/diagnose\? url reject
+^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=getWidgetV1052 url reject
+^https?:\/\/storage\.360buyimg\.com\/app\.m\.jd\.com\/lottie url reject
+^https?:\/\/storage\.360buyimg\.com\/dynamicConfig\/binary url reject
+^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(searchBoxWord|xview2Config|stationPullService|getWidget|widget|hybrid|jdDiscoveryRedPoint) url reject-dict
+^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(server|basic)Config url response-body "dnsvip"\:".+" response-body "dnsvip":"
+^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome) url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/jd.js

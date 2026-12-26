@@ -1,0 +1,12 @@
+#!name=亲宝宝 去广告
+#!desc=8 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.qbb6\.com\/baby\/relative\/visited url reject
+^https?:\/\/api\.qbb6\.com\/commons\/check\/app\/update url reject
+^https?:\/\/api\.qbb6\.com\/remind\/unread_count\/get url reject
+^https?:\/\/stlib\.qbb6\.com\/wclt\/js\/core\/popup url reject
+^https?:\/\/api\.qbb6\.com\/ad\/ url reject-200
+^https?:\/\/apipt\.qbb6\.com\/parenting\/pt\/home\/post\/card\/get url reject-dict
+^https?:\/\/stlib\.qbb6\.com\/content\/\w+\.webp url reject-img
+^https?:\/\/webapi\.qbb6\.com\/h5\/api\/lib\/internal\/append\/get url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/qbb.js

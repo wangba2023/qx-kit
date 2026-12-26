@@ -1,0 +1,8 @@
+#!name=曜影医疗 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/patient-api\.suh\.cn\/apt\/api\/userinfo\/GetNotice\? url reject-dict
+^https?:\/\/patient-api\.suh\.cn\/apt\/api\/userinfo\/GetNotice\?appname=pmsys&channel=6&device=ios&language=1&source=2&version= url reject-dict
+^https?:\/\/userpms-api\.suh\.cn\/apt\/api\/bannar\/PageList\? url reject-dict
+^https?:\/\/userpms-api\.suh\.cn\/apt\/api\/bannar\/PageList\?sysSearchKey=sysPat&showSearchKey=advertising&pageIndex=1&pagesize=100&lanSearchValue=1&locationSearchKey=&status=1& url reject-dict

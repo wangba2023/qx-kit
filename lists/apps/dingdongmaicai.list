@@ -1,0 +1,6 @@
+#!name=叮咚买菜 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host, ddfs-public.ddimg.mobi, reject
+host, rttrack.ddxq.mobi, reject
+host, trackercollect.ddxq.mobi, reject

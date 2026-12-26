@@ -1,0 +1,5 @@
+#!name=chxm1023 · Revenuecat系列解锁合集
+#!desc=2 条重写；复刻自 chxm1023/Rewrite/Reheji.js，上游更新 2026-12-15；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/Reheji.js
+^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$) url script-request-header https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/Reheji.js

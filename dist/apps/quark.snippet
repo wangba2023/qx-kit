@@ -1,0 +1,8 @@
+#!name=夸克 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/huichuan\.sm\.cn\/nativead url reject
+^https?:\/\/stars\.shuqireader\.com\/kkios\/render\/load\/resource\/appConfig url reject-dict
+^https?:\/\/open-cms-api\.(uc|quark)\.cn\/open-cms url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/quark.js
+^https?:\/\/open-cms-api\.quark\.cn\/open-cms url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/quark.js

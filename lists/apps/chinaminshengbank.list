@@ -1,0 +1,7 @@
+#!name=民生银行 分流（自动生成）
+#!desc=4 条，由 build_apps.py 生成
+
+host-keyword, c-hzgt2.getui.com, reject
+host-keyword, cm-10-134.getui.com, reject
+host-keyword, cm-10-35.getui.com, reject
+host-keyword, sdk.open.talk.getui.com, reject

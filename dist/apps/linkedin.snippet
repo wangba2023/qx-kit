@@ -1,0 +1,6 @@
+#!name=LinkedIn 去广告
+#!desc=2 条重写 + 1 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/this-is-an-example\.com\/example\/ url reject-dict
+^https?:\/\/www\.linkedin\.com\/voyager\/api\/graphql\?queryId=voyagerAdstracking url reject-dict

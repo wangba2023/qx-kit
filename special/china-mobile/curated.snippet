@@ -1,0 +1,12 @@
+# 人工校准的重写规则（去重后覆盖源里的同名 pattern）
+# ---- 中国移动 App 主客户端 client.app.coc.10086.cn ----
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/init\/startInit url reject-dict
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/explorePage\/getAdverList url reject-dict
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/emotionMarket url reject
+^https?:\/\/client\.app\.coc\.10086\.cn\/biz-orange\/(?:DN\/(?:dropsAdverService\/getDropsAdverNew|homepagePopup\/getSortInfo|toast\/getToastRule)|DH\/toast\/august\/getToast|DA\/liveSuspension\/getPageCode)(?:\?.*)?$ url reject-dict
+# ---- 省级 App：江苏 / 山东 / 广东 / 广西 ----
+^https?:\/\/wap\.js\.10086\.cn\/jsmccClient\/cd\/market_content\/api\/v\d\/market_content\.page\.query url reject-200
+^https?:\/\/m\.sd\.10086\.cn\/zapi\/app_common\/homeWelcome\/welcome\.do url reject-dict
+^https?:\/\/gd\.10086\.cn\/gmccapp\/serv\/\?servicename=GMCCAPP_704_002_001_001 url reject
+^https?:\/\/service\.gd\.10086\.cn\/gdcmc\/reso\/d\/ts-area\/10011001-1246\.json url reject-dict
+^https?:\/\/gx\.10086\.cn\/zt-portal\/gxhzg\/portal\/app\/api\/v url reject

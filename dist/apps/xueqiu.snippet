@@ -1,0 +1,26 @@
+#!name=雪球 去广告
+#!desc=22 条重写 + 1 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.xueqiu\.com\/brand\/search\/ url reject
+^https?:\/\/api\.xueqiu\.com\/lightsnow\/launch\/plan\/bee\/query url reject
+^https?:\/\/api\.xueqiu\.com\/lightsnow\/optional\/banner\/query url reject
+^https?:\/\/api\.xueqiu\.com\/livestream\/structure\/live\/hotCard url reject
+^https?:\/\/open\.xueqiu\.com\/mpaas\/config\/content\?.+(cube_detail_bottom_operation_trade_button|home_visitor_relation_config) url reject
+^https?:\/\/xqimg\.imedao\.com\/[a-z0-9]{24}\.jpg$ url reject-200
+^https?:\/\/api\.xueqiu\.com\/lightsnow\/launch\/plan\/bee\/query\.json\?channel=1&ip_label=&label_json=.+new_customer=1 url reject-dict
+^https?:\/\/api\.xueqiu\.com\/lightsnow\/optional\/banner\/query\.json url reject-dict
+^https?:\/\/api\.xueqiu\.com\/livestream\/structure\/live\/hotCard\.json url reject-dict
+^https?:\/\/api\.xueqiu\.com\/recommend-proxy\/card\/portfolio_tab_symbol url reject-dict
+^https?:\/\/api\.xueqiu\.com\/recommend-proxy\/card\/portfolio_tab_symbol\.json url reject-dict
+^https?:\/\/api\.xueqiu\.com\/recommend-proxy\/card\/zj_card\.json\?feed_id=207 url reject-dict
+^https?:\/\/api\.xueqiu\.com\/snowpard\/launch_strategy\/query url reject-dict
+^https?:\/\/api\.xueqiu\.com\/snowpard\/launch_strategy\/query\.json\?channel=1&height=932 url reject-dict
+^https?:\/\/api\.xueqiu\.com\/snowpard\/launch_strategy\/query\.json\?channel=1&location=0&model=1&page=(4|6) url reject-dict
+^https?:\/\/api\.xueqiu\.com\/snowpard\/launch_strategy\/query\.json\?channel=1&location=0&model=6&page=4 url reject-dict
+^https?:\/\/api\.xueqiu\.com\/ucprofile\/api\/user\/batchGetUserBasicInfo url reject-dict
+^https?:\/\/api\.xueqiu\.com\/ucprofile\/api\/user\/batchGetUserBasicInfo\.json url reject-dict
+^https?:\/\/open\.xueqiu\.com\/mpaas\/config\/content\?.+cube_detail_bottom_operation_trade_button url reject-dict
+^https?:\/\/open\.xueqiu\.com\/mpaas\/config\/content\?.+home_visitor_relation_config url reject-dict
+^https?:\/\/stock\.xueqiu\.com\/v5\/stock\/group\/recommend\/default\/list\.json url reject-dict
+^https?:\/\/stock\.xueqiu\.com\/v\d\/stock\/group\/recommend\/default\/list url reject-dict

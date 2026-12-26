@@ -1,0 +1,28 @@
+#!name=chxm1023 瓜子影视等直连清单
+#!desc=chxm1023 Script_X 原清单归一为 QuanX 写法，剔除 0 条 QuanX 不支持的类型
+host, images.67c6c7a.com, direct
+host, images.jjawa.com, direct
+host, www.emw5es6.com, direct
+host, sdapi.u4gdp3.com, direct
+host, sdapi.s3432pr.com, direct
+host, apinew.8hpt2duq.com, direct
+host, api.8b42w67.com, direct
+host, api.4pmyvfz.com, direct
+host, api.1000gxf.com, direct
+host, api.ainitpz.com, direct
+host, api.5fcgcnn.com, direct
+host, api.hpdgjnf.com, direct
+host, api.wyw68fg.com, direct
+host, api.hpfcqfh.com, direct
+host, api.dzjxekd.com, direct
+host, api.qxutcee.com, direct
+host, api.fkkejucm.com, direct
+host, api.sh75d6qk.com, direct
+host, api.gq89em.com, direct
+host, api.chgjaq4.com, direct
+host, api.cbvbqtz.com, direct
+host, api.gdj2a3qy.com, direct
+host, api.7gmsut2m.com, direct
+host, api.4hnovel.com, direct
+host-keyword, gzapi.*.com, direct
+host-keyword, jk.*.com, direct

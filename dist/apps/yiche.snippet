@@ -1,0 +1,8 @@
+#!name=易车 去广告
+#!desc=4 条重写 + 6 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.ycapp\.yiche\.com\/\w+\/getadlist url reject-img
+^https?:\/\/api\.ycapp\.yiche\.com\/appnews\/getadlist url reject-img
+^https?:\/\/api\.ycapp\.yiche\.com\/yicheapp\/getadlist url reject-img
+^https?:\/\/cheyouapi\.ycapp\.yiche\.com\/appforum\/getusermessagecount url reject-img

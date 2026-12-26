@@ -1,0 +1,4 @@
+#!name=chxm1023 · 奇游加速器
+#!desc=1 条重写；复刻自 chxm1023/Rewrite/qiyou.js；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/api\.qiyou\.cn\/api\/common_bll\/v\d\/(member\/(login_status|mobile_expire_remind)|client_advertisements) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/qiyou.js

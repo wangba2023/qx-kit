@@ -1,0 +1,5 @@
+#!name=chxm1023 · 推糖-壁纸头像美图社区
+#!desc=2 条重写；复刻自 chxm1023/Rewrite/duitang.js、duitang2.js；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^http[s]?:\/\/.*\.duitang\.com\/napi url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/duitang.js
+^http[s]?:\/\/.*\.duitang\.com\/napi\/people\/me url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/duitang2.js

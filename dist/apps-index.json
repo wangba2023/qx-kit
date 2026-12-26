@@ -1,0 +1,4934 @@
+{
+ "updated": "2026-12-26 19:37",
+ "count": 387,
+ "apps": [
+  {
+   "slug": "adultramax",
+   "name": "APP启动页 · 全量",
+   "rewrites": 2580,
+   "rules": 2857,
+   "hosts": 1668,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/adultramax.snippet",
+   "list": "lists/apps/adultramax.list"
+  },
+  {
+   "slug": "adlite",
+   "name": "APP启动页 · 轻量",
+   "rewrites": 494,
+   "rules": 6,
+   "hosts": 436,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/adlite.snippet",
+   "list": "lists/apps/adlite.list"
+  },
+  {
+   "slug": "adblock",
+   "name": "NoAd 通用拦截",
+   "rewrites": 261,
+   "rules": 0,
+   "hosts": 0,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/adblock.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhihu",
+   "name": "知乎",
+   "rewrites": 83,
+   "rules": 6,
+   "hosts": 12,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhihu.snippet",
+   "list": "lists/apps/zhihu.list"
+  },
+  {
+   "slug": "bilibili",
+   "name": "哔哩哔哩",
+   "rewrites": 44,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bilibili.snippet",
+   "list": null
+  },
+  {
+   "slug": "xima",
+   "name": "喜马拉雅",
+   "rewrites": 41,
+   "rules": 9,
+   "hosts": 10,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xima.snippet",
+   "list": "lists/apps/xima.list"
+  },
+  {
+   "slug": "weibo",
+   "name": "微博",
+   "rewrites": 38,
+   "rules": 28,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/weibo.snippet",
+   "list": "lists/apps/weibo.list"
+  },
+  {
+   "slug": "xiaohongshu",
+   "name": "小红书",
+   "rewrites": 36,
+   "rules": 5,
+   "hosts": 9,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaohongshu.snippet",
+   "list": "lists/apps/xiaohongshu.list"
+  },
+  {
+   "slug": "line",
+   "name": "Line",
+   "rewrites": 35,
+   "rules": 0,
+   "hosts": 17,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/line.snippet",
+   "list": null
+  },
+  {
+   "slug": "xianyu",
+   "name": "闲鱼",
+   "rewrites": 32,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xianyu.snippet",
+   "list": null
+  },
+  {
+   "slug": "amap",
+   "name": "高德地图",
+   "rewrites": 29,
+   "rules": 14,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/amap.snippet",
+   "list": "lists/apps/amap.list"
+  },
+  {
+   "slug": "mangotv",
+   "name": "芒果TV",
+   "rewrites": 27,
+   "rules": 29,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mangotv.snippet",
+   "list": "lists/apps/mangotv.list"
+  },
+  {
+   "slug": "meituan",
+   "name": "美团",
+   "rewrites": 25,
+   "rules": 10,
+   "hosts": 8,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/meituan.snippet",
+   "list": "lists/apps/meituan.list"
+  },
+  {
+   "slug": "dianping",
+   "name": "大众点评",
+   "rewrites": 24,
+   "rules": 0,
+   "hosts": 11,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dianping.snippet",
+   "list": null
+  },
+  {
+   "slug": "boohee",
+   "name": "薄荷健康",
+   "rewrites": 23,
+   "rules": 0,
+   "hosts": 6,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/boohee.snippet",
+   "list": null
+  },
+  {
+   "slug": "qidianreading",
+   "name": "起点读书",
+   "rewrites": 22,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qidianreading.snippet",
+   "list": null
+  },
+  {
+   "slug": "soul",
+   "name": "Soul",
+   "rewrites": 22,
+   "rules": 9,
+   "hosts": 11,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/soul.snippet",
+   "list": "lists/apps/soul.list"
+  },
+  {
+   "slug": "xueqiu",
+   "name": "雪球",
+   "rewrites": 22,
+   "rules": 1,
+   "hosts": 13,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xueqiu.snippet",
+   "list": "lists/apps/xueqiu.list"
+  },
+  {
+   "slug": "baidunetdisk",
+   "name": "百度网盘",
+   "rewrites": 21,
+   "rules": 0,
+   "hosts": 7,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baidunetdisk.snippet",
+   "list": null
+  },
+  {
+   "slug": "fanqienovel",
+   "name": "番茄小说",
+   "rewrites": 21,
+   "rules": 22,
+   "hosts": 13,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fanqienovel.snippet",
+   "list": "lists/apps/fanqienovel.list"
+  },
+  {
+   "slug": "kuwomusic",
+   "name": "酷我音乐",
+   "rewrites": 21,
+   "rules": 17,
+   "hosts": 12,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kuwomusic.snippet",
+   "list": "lists/apps/kuwomusic.list"
+  },
+  {
+   "slug": "diditaxi",
+   "name": "滴滴出行",
+   "rewrites": 20,
+   "rules": 0,
+   "hosts": 10,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/diditaxi.snippet",
+   "list": null
+  },
+  {
+   "slug": "kkmh",
+   "name": "快看漫画",
+   "rewrites": 20,
+   "rules": 0,
+   "hosts": 12,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kkmh.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteasecloudmusic",
+   "name": "网易云音乐",
+   "rewrites": 20,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteasecloudmusic.snippet",
+   "list": null
+  },
+  {
+   "slug": "pdd",
+   "name": "拼多多",
+   "rewrites": 19,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pdd.snippet",
+   "list": null
+  },
+  {
+   "slug": "pupusupermarket",
+   "name": "朴朴超市",
+   "rewrites": 19,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pupusupermarket.snippet",
+   "list": null
+  },
+  {
+   "slug": "tuhuautocare",
+   "name": "途虎养车",
+   "rewrites": 19,
+   "rules": 2,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tuhuautocare.snippet",
+   "list": "lists/apps/tuhuautocare.list"
+  },
+  {
+   "slug": "iqiyi",
+   "name": "爱奇艺",
+   "rewrites": 18,
+   "rules": 44,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/iqiyi.snippet",
+   "list": "lists/apps/iqiyi.list"
+  },
+  {
+   "slug": "baiduinputmethod",
+   "name": "百度输入法",
+   "rewrites": 17,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baiduinputmethod.snippet",
+   "list": null
+  },
+  {
+   "slug": "keep",
+   "name": "Keep",
+   "rewrites": 17,
+   "rules": 3,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/keep.snippet",
+   "list": "lists/apps/keep.list"
+  },
+  {
+   "slug": "kugou",
+   "name": "酷狗音乐",
+   "rewrites": 16,
+   "rules": 55,
+   "hosts": 8,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kugou.snippet",
+   "list": "lists/apps/kugou.list"
+  },
+  {
+   "slug": "smzdm",
+   "name": "什么值得买",
+   "rewrites": 16,
+   "rules": 11,
+   "hosts": 8,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/smzdm.snippet",
+   "list": "lists/apps/smzdm.list"
+  },
+  {
+   "slug": "alibaba",
+   "name": "阿里巴巴",
+   "rewrites": 15,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/alibaba.snippet",
+   "list": null
+  },
+  {
+   "slug": "baidu",
+   "name": "百度",
+   "rewrites": 15,
+   "rules": 157,
+   "hosts": 12,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/baidu.snippet",
+   "list": "lists/apps/baidu.list"
+  },
+  {
+   "slug": "cainiao",
+   "name": "菜鸟裹裹",
+   "rewrites": 15,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cainiao.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteaseyoudaodictionary",
+   "name": "网易有道词典",
+   "rewrites": 15,
+   "rules": 0,
+   "hosts": 8,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteaseyoudaodictionary.snippet",
+   "list": null
+  },
+  {
+   "slug": "renrenvideo",
+   "name": "人人视频",
+   "rewrites": 15,
+   "rules": 7,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/renrenvideo.snippet",
+   "list": "lists/apps/renrenvideo.list"
+  },
+  {
+   "slug": "shuqinovel",
+   "name": "书旗小说",
+   "rewrites": 15,
+   "rules": 1,
+   "hosts": 11,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shuqinovel.snippet",
+   "list": "lists/apps/shuqinovel.list"
+  },
+  {
+   "slug": "aiqicha",
+   "name": "爱企查",
+   "rewrites": 14,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/aiqicha.snippet",
+   "list": null
+  },
+  {
+   "slug": "bilibilicomics",
+   "name": "哔哩哔哩漫画",
+   "rewrites": 14,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bilibilicomics.snippet",
+   "list": null
+  },
+  {
+   "slug": "douyu",
+   "name": "斗鱼直播",
+   "rewrites": 14,
+   "rules": 3,
+   "hosts": 7,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/douyu.snippet",
+   "list": "lists/apps/douyu.list"
+  },
+  {
+   "slug": "sohu",
+   "name": "搜狐",
+   "rewrites": 14,
+   "rules": 23,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sohu.snippet",
+   "list": "lists/apps/sohu.list"
+  },
+  {
+   "slug": "netease",
+   "name": "网易",
+   "rewrites": 13,
+   "rules": 93,
+   "hosts": 8,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/netease.snippet",
+   "list": "lists/apps/netease.list"
+  },
+  {
+   "slug": "51job",
+   "name": "前程无忧 51Job",
+   "rewrites": 12,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/51job.snippet",
+   "list": null
+  },
+  {
+   "slug": "babytree",
+   "name": "宝宝树",
+   "rewrites": 12,
+   "rules": 2,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/babytree.snippet",
+   "list": "lists/apps/babytree.list"
+  },
+  {
+   "slug": "dingdongmaicai",
+   "name": "叮咚买菜",
+   "rewrites": 12,
+   "rules": 3,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dingdongmaicai.snippet",
+   "list": "lists/apps/dingdongmaicai.list"
+  },
+  {
+   "slug": "guiderank",
+   "name": "盖得排行",
+   "rewrites": 12,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/guiderank.snippet",
+   "list": null
+  },
+  {
+   "slug": "kakamobi",
+   "name": "驾考宝典",
+   "rewrites": 12,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kakamobi.snippet",
+   "list": null
+  },
+  {
+   "slug": "creditcardbankcomm",
+   "name": "买单吧",
+   "rewrites": 11,
+   "rules": 2,
+   "hosts": 6,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/creditcardbankcomm.snippet",
+   "list": "lists/apps/creditcardbankcomm.list"
+  },
+  {
+   "slug": "eleme",
+   "name": "饿了么",
+   "rewrites": 11,
+   "rules": 5,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/eleme.snippet",
+   "list": "lists/apps/eleme.list"
+  },
+  {
+   "slug": "hupu",
+   "name": "虎扑",
+   "rewrites": 11,
+   "rules": 5,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hupu.snippet",
+   "list": "lists/apps/hupu.list"
+  },
+  {
+   "slug": "maimai",
+   "name": "脉脉",
+   "rewrites": 11,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/maimai.snippet",
+   "list": null
+  },
+  {
+   "slug": "taobao",
+   "name": "淘宝",
+   "rewrites": 11,
+   "rules": 32,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/taobao.snippet",
+   "list": "lists/apps/taobao.list"
+  },
+  {
+   "slug": "tongchengtravel",
+   "name": "同程旅行",
+   "rewrites": 11,
+   "rules": 0,
+   "hosts": 8,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tongchengtravel.snippet",
+   "list": null
+  },
+  {
+   "slug": "yunbusiness",
+   "name": "建行生活",
+   "rewrites": 11,
+   "rules": 1,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yunbusiness.snippet",
+   "list": "lists/apps/yunbusiness.list"
+  },
+  {
+   "slug": "chelaile",
+   "name": "车来了",
+   "rewrites": 10,
+   "rules": 3,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chelaile.snippet",
+   "list": "lists/apps/chelaile.list"
+  },
+  {
+   "slug": "ctrip",
+   "name": "携程",
+   "rewrites": 10,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ctrip.snippet",
+   "list": null
+  },
+  {
+   "slug": "mafengwo",
+   "name": "马蜂窝",
+   "rewrites": 10,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mafengwo.snippet",
+   "list": null
+  },
+  {
+   "slug": "maiduidui",
+   "name": "埋堆堆",
+   "rewrites": 10,
+   "rules": 0,
+   "hosts": 9,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/maiduidui.snippet",
+   "list": null
+  },
+  {
+   "slug": "miguvideo",
+   "name": "咪咕视频",
+   "rewrites": 10,
+   "rules": 8,
+   "hosts": 9,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/miguvideo.snippet",
+   "list": "lists/apps/miguvideo.list"
+  },
+  {
+   "slug": "wangshangguowang",
+   "name": "网上国网",
+   "rewrites": 10,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wangshangguowang.snippet",
+   "list": null
+  },
+  {
+   "slug": "youtureading",
+   "name": "有兔阅读(米兔)",
+   "rewrites": 10,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/youtureading.snippet",
+   "list": null
+  },
+  {
+   "slug": "fawvw",
+   "name": "一汽大众",
+   "rewrites": 9,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fawvw.snippet",
+   "list": null
+  },
+  {
+   "slug": "feikechaguan",
+   "name": "飞客茶馆",
+   "rewrites": 9,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/feikechaguan.snippet",
+   "list": null
+  },
+  {
+   "slug": "futuniuniu",
+   "name": "富途牛牛",
+   "rewrites": 9,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/futuniuniu.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoxiaoyouxuan",
+   "name": "晓晓优选",
+   "rewrites": 9,
+   "rules": 22,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaoxiaoyouxuan.snippet",
+   "list": "lists/apps/xiaoxiaoyouxuan.list"
+  },
+  {
+   "slug": "zhuanzhuan",
+   "name": "转转",
+   "rewrites": 9,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhuanzhuan.snippet",
+   "list": null
+  },
+  {
+   "slug": "alibabaclouddrive",
+   "name": "阿里云盘",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/alibabaclouddrive.snippet",
+   "list": null
+  },
+  {
+   "slug": "bytedance",
+   "name": "字节跳动",
+   "rewrites": 8,
+   "rules": 20,
+   "hosts": 6,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/bytedance.snippet",
+   "list": "lists/apps/bytedance.list"
+  },
+  {
+   "slug": "chinamobileclouddrive",
+   "name": "中国移动云盘",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chinamobileclouddrive.snippet",
+   "list": null
+  },
+  {
+   "slug": "hema",
+   "name": "盒马",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hema.snippet",
+   "list": null
+  },
+  {
+   "slug": "qbb",
+   "name": "亲宝宝",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qbb.snippet",
+   "list": null
+  },
+  {
+   "slug": "samclub",
+   "name": "山姆会员商店",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/samclub.snippet",
+   "list": null
+  },
+  {
+   "slug": "shandongxiaoyuan",
+   "name": "闪动校园",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shandongxiaoyuan.snippet",
+   "list": null
+  },
+  {
+   "slug": "spotifypremium",
+   "name": "Spotify Premium",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/spotifypremium.snippet",
+   "list": null
+  },
+  {
+   "slug": "wanciwang",
+   "name": "万词王",
+   "rewrites": 8,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wanciwang.snippet",
+   "list": null
+  },
+  {
+   "slug": "aimeiju",
+   "name": "爱美剧",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/aimeiju.snippet",
+   "list": null
+  },
+  {
+   "slug": "baidumaps",
+   "name": "百度地图",
+   "rewrites": 7,
+   "rules": 4,
+   "hosts": 6,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baidumaps.snippet",
+   "list": "lists/apps/baidumaps.list"
+  },
+  {
+   "slug": "bodianmusic",
+   "name": "波点音乐",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/bodianmusic.snippet",
+   "list": null
+  },
+  {
+   "slug": "caiyunapp",
+   "name": "彩云天气",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/caiyunapp.snippet",
+   "list": null
+  },
+  {
+   "slug": "cmbcreditcard",
+   "name": "掌上生活",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 6,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cmbcreditcard.snippet",
+   "list": null
+  },
+  {
+   "slug": "coolapk",
+   "name": "酷安",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/coolapk.snippet",
+   "list": null
+  },
+  {
+   "slug": "csair",
+   "name": "南方航空",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/csair.snippet",
+   "list": null
+  },
+  {
+   "slug": "fliggy",
+   "name": "飞猪",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fliggy.snippet",
+   "list": null
+  },
+  {
+   "slug": "jd",
+   "name": "京东",
+   "rewrites": 7,
+   "rules": 15,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jd.snippet",
+   "list": "lists/apps/jd.list"
+  },
+  {
+   "slug": "jiaxiaoyidiantong",
+   "name": "驾校一点通",
+   "rewrites": 7,
+   "rules": 3,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jiaxiaoyidiantong.snippet",
+   "list": "lists/apps/jiaxiaoyidiantong.list"
+  },
+  {
+   "slug": "kuaishou",
+   "name": "快手",
+   "rewrites": 7,
+   "rules": 4,
+   "hosts": 9,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kuaishou.snippet",
+   "list": "lists/apps/kuaishou.list"
+  },
+  {
+   "slug": "meiyou",
+   "name": "美柚",
+   "rewrites": 7,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/meiyou.snippet",
+   "list": "lists/apps/meiyou.list"
+  },
+  {
+   "slug": "mishop",
+   "name": "小米商城",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mishop.snippet",
+   "list": null
+  },
+  {
+   "slug": "qimaonovel",
+   "name": "七猫小说",
+   "rewrites": 7,
+   "rules": 7,
+   "hosts": 8,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/qimaonovel.snippet",
+   "list": "lists/apps/qimaonovel.list"
+  },
+  {
+   "slug": "qqmusic",
+   "name": "QQ音乐",
+   "rewrites": 7,
+   "rules": 30,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qqmusic.snippet",
+   "list": "lists/apps/qqmusic.list"
+  },
+  {
+   "slug": "spotify",
+   "name": "Spotify",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/spotify.snippet",
+   "list": null
+  },
+  {
+   "slug": "youku",
+   "name": "优酷",
+   "rewrites": 7,
+   "rules": 28,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/youku.snippet",
+   "list": "lists/apps/youku.list"
+  },
+  {
+   "slug": "ys7",
+   "name": "萤石云视频",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ys7.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinaunicom",
+   "name": "中国联通",
+   "rewrites": 6,
+   "rules": 1,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chinaunicom.snippet",
+   "list": "lists/apps/chinaunicom.list"
+  },
+  {
+   "slug": "douban",
+   "name": "豆瓣",
+   "rewrites": 6,
+   "rules": 2,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/douban.snippet",
+   "list": "lists/apps/douban.list"
+  },
+  {
+   "slug": "feidee",
+   "name": "随手记",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/feidee.snippet",
+   "list": null
+  },
+  {
+   "slug": "gaoding",
+   "name": "稿定设计",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/gaoding.snippet",
+   "list": null
+  },
+  {
+   "slug": "globalshoppingknightcard",
+   "name": "全球购骑士卡",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/globalshoppingknightcard.snippet",
+   "list": null
+  },
+  {
+   "slug": "hpplay",
+   "name": "乐播投屏",
+   "rewrites": 6,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hpplay.snippet",
+   "list": "lists/apps/hpplay.list"
+  },
+  {
+   "slug": "huazhuclub",
+   "name": "华住会",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/huazhuclub.snippet",
+   "list": null
+  },
+  {
+   "slug": "jdfinance",
+   "name": "京东金融",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 7,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jdfinance.snippet",
+   "list": null
+  },
+  {
+   "slug": "kingsoftpowerword",
+   "name": "金山词霸",
+   "rewrites": 6,
+   "rules": 8,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kingsoftpowerword.snippet",
+   "list": "lists/apps/kingsoftpowerword.list"
+  },
+  {
+   "slug": "leke",
+   "name": "乐刻",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/leke.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteaseyanxuan",
+   "name": "网易严选",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteaseyanxuan.snippet",
+   "list": null
+  },
+  {
+   "slug": "sdb",
+   "name": "平安口袋银行",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sdb.snippet",
+   "list": null
+  },
+  {
+   "slug": "sfexpressminiprogram",
+   "name": "顺丰快递小程序",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/sfexpressminiprogram.snippet",
+   "list": null
+  },
+  {
+   "slug": "sodalife",
+   "name": "苏打校园",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sodalife.snippet",
+   "list": null
+  },
+  {
+   "slug": "sudaxiaoyuanapp",
+   "name": "苏打校园APP",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/sudaxiaoyuanapp.snippet",
+   "list": null
+  },
+  {
+   "slug": "suehang",
+   "name": "苏e行",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/suehang.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoyuzhou",
+   "name": "小宇宙",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaoyuzhou.snippet",
+   "list": null
+  },
+  {
+   "slug": "youxiapp",
+   "name": "悠洗APP",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/youxiapp.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhanglecaifutong",
+   "name": "涨乐财富通",
+   "rewrites": 6,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhanglecaifutong.snippet",
+   "list": null
+  },
+  {
+   "slug": "00bang",
+   "name": "菱菱邦 LING Club",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/00bang.snippet",
+   "list": null
+  },
+  {
+   "slug": "58",
+   "name": "58同城",
+   "rewrites": 5,
+   "rules": 17,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/58.snippet",
+   "list": "lists/apps/58.list"
+  },
+  {
+   "slug": "babytreeparenting",
+   "name": "宝宝树孕育",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/babytreeparenting.snippet",
+   "list": null
+  },
+  {
+   "slug": "cgbcc",
+   "name": "发现精彩",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cgbcc.snippet",
+   "list": null
+  },
+  {
+   "slug": "dadariderversion",
+   "name": "达达骑士版",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dadariderversion.snippet",
+   "list": null
+  },
+  {
+   "slug": "dangdang",
+   "name": "当当网",
+   "rewrites": 5,
+   "rules": 3,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dangdang.snippet",
+   "list": "lists/apps/dangdang.list"
+  },
+  {
+   "slug": "dashixiong",
+   "name": "大师兄",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dashixiong.snippet",
+   "list": null
+  },
+  {
+   "slug": "didachuxing",
+   "name": "嘀嗒出行",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/didachuxing.snippet",
+   "list": null
+  },
+  {
+   "slug": "dingdingpai",
+   "name": "盯盯拍",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dingdingpai.snippet",
+   "list": null
+  },
+  {
+   "slug": "duitang",
+   "name": "堆糖",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/duitang.snippet",
+   "list": null
+  },
+  {
+   "slug": "ems",
+   "name": "EMS微信小程序",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/ems.snippet",
+   "list": null
+  },
+  {
+   "slug": "hanglvzongheng",
+   "name": "航旅纵横",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 7,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hanglvzongheng.snippet",
+   "list": null
+  },
+  {
+   "slug": "kfc",
+   "name": "肯德基",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kfc.snippet",
+   "list": null
+  },
+  {
+   "slug": "lakala",
+   "name": "拉卡拉",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/lakala.snippet",
+   "list": null
+  },
+  {
+   "slug": "lingclub",
+   "name": "LING Club-原菱菱邦",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/lingclub.snippet",
+   "list": null
+  },
+  {
+   "slug": "luckincoffee",
+   "name": "瑞幸咖啡",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/luckincoffee.snippet",
+   "list": null
+  },
+  {
+   "slug": "one",
+   "name": "ONE",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/one.snippet",
+   "list": null
+  },
+  {
+   "slug": "peiyinxiu",
+   "name": "配音秀",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/peiyinxiu.snippet",
+   "list": null
+  },
+  {
+   "slug": "picc",
+   "name": "中国人保",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/picc.snippet",
+   "list": null
+  },
+  {
+   "slug": "pipi",
+   "name": "猫眼",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pipi.snippet",
+   "list": null
+  },
+  {
+   "slug": "psbc",
+   "name": "邮储银行",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/psbc.snippet",
+   "list": null
+  },
+  {
+   "slug": "qishuimusic",
+   "name": "汽水音乐",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/qishuimusic.snippet",
+   "list": null
+  },
+  {
+   "slug": "shouyintong",
+   "name": "收银通商户端",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shouyintong.snippet",
+   "list": null
+  },
+  {
+   "slug": "sqkb",
+   "name": "省钱快报",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sqkb.snippet",
+   "list": null
+  },
+  {
+   "slug": "sunflower",
+   "name": "向日葵",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sunflower.snippet",
+   "list": null
+  },
+  {
+   "slug": "ulife",
+   "name": "悠洗",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ulife.snippet",
+   "list": null
+  },
+  {
+   "slug": "vipshop",
+   "name": "唯品会",
+   "rewrites": 5,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/vipshop.snippet",
+   "list": "lists/apps/vipshop.list"
+  },
+  {
+   "slug": "vvebo",
+   "name": "VVebo",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/vvebo.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoaispeaker",
+   "name": "小爱音箱",
+   "rewrites": 5,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaoaispeaker.snippet",
+   "list": "lists/apps/xiaoaispeaker.list"
+  },
+  {
+   "slug": "xiaocanbawangcan",
+   "name": "小蚕霸王餐",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaocanbawangcan.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaomang",
+   "name": "小芒",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaomang.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaorongjia",
+   "name": "笑容加",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaorongjia.snippet",
+   "list": null
+  },
+  {
+   "slug": "163news",
+   "name": "网易新闻",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/163news.snippet",
+   "list": null
+  },
+  {
+   "slug": "abc",
+   "name": "农业银行",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/abc.snippet",
+   "list": null
+  },
+  {
+   "slug": "baidutieba",
+   "name": "百度贴吧",
+   "rewrites": 4,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baidutieba.snippet",
+   "list": "lists/apps/baidutieba.list"
+  },
+  {
+   "slug": "blued",
+   "name": "Blued",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/blued.snippet",
+   "list": null
+  },
+  {
+   "slug": "chair",
+   "name": "春秋航空",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chair.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinamobile",
+   "name": "中国移动",
+   "rewrites": 4,
+   "rules": 1,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chinamobile.snippet",
+   "list": "lists/apps/chinamobile.list"
+  },
+  {
+   "slug": "csdn",
+   "name": "CSDN",
+   "rewrites": 4,
+   "rules": 5,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/csdn.snippet",
+   "list": "lists/apps/csdn.list"
+  },
+  {
+   "slug": "dangdangreading",
+   "name": "当当阅读",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/dangdangreading.snippet",
+   "list": null
+  },
+  {
+   "slug": "daomengkongjian",
+   "name": "到梦空间",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/daomengkongjian.snippet",
+   "list": null
+  },
+  {
+   "slug": "diduanyingshi",
+   "name": "低端影视",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/diduanyingshi.snippet",
+   "list": null
+  },
+  {
+   "slug": "elong",
+   "name": "艺龙",
+   "rewrites": 4,
+   "rules": 2,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/elong.snippet",
+   "list": "lists/apps/elong.list"
+  },
+  {
+   "slug": "fengchao",
+   "name": "丰巢",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/fengchao.snippet",
+   "list": null
+  },
+  {
+   "slug": "google",
+   "name": "Google",
+   "rewrites": 4,
+   "rules": 51,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/google.snippet",
+   "list": "lists/apps/google.list"
+  },
+  {
+   "slug": "huyalive",
+   "name": "虎牙直播",
+   "rewrites": 4,
+   "rules": 7,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/huyalive.snippet",
+   "list": "lists/apps/huyalive.list"
+  },
+  {
+   "slug": "ireader",
+   "name": "掌阅",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ireader.snippet",
+   "list": null
+  },
+  {
+   "slug": "lanrentingshu",
+   "name": "懒人听书",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/lanrentingshu.snippet",
+   "list": null
+  },
+  {
+   "slug": "madachuxing",
+   "name": "马达出行",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/madachuxing.snippet",
+   "list": null
+  },
+  {
+   "slug": "ofobicycle",
+   "name": "ofo共享单车",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/ofobicycle.snippet",
+   "list": null
+  },
+  {
+   "slug": "onstar",
+   "name": "安吉星",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/onstar.snippet",
+   "list": null
+  },
+  {
+   "slug": "pconline",
+   "name": "太平洋电脑",
+   "rewrites": 4,
+   "rules": 12,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pconline.snippet",
+   "list": "lists/apps/pconline.list"
+  },
+  {
+   "slug": "quark",
+   "name": "夸克",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/quark.snippet",
+   "list": null
+  },
+  {
+   "slug": "qunar",
+   "name": "去哪儿",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qunar.snippet",
+   "list": null
+  },
+  {
+   "slug": "ratings",
+   "name": "Netflix",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/ratings.snippet",
+   "list": null
+  },
+  {
+   "slug": "sfexpress",
+   "name": "顺丰快递",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sfexpress.snippet",
+   "list": null
+  },
+  {
+   "slug": "shouqiyueche",
+   "name": "首汽约车",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shouqiyueche.snippet",
+   "list": null
+  },
+  {
+   "slug": "sogou",
+   "name": "搜狗",
+   "rewrites": 4,
+   "rules": 77,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sogou.snippet",
+   "list": "lists/apps/sogou.list"
+  },
+  {
+   "slug": "spdb",
+   "name": "浦发银行",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/spdb.snippet",
+   "list": null
+  },
+  {
+   "slug": "spdbank",
+   "name": "浦发银行",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/spdbank.snippet",
+   "list": null
+  },
+  {
+   "slug": "sptcc",
+   "name": "上海交通卡",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sptcc.snippet",
+   "list": null
+  },
+  {
+   "slug": "suning",
+   "name": "苏宁易购",
+   "rewrites": 4,
+   "rules": 5,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/suning.snippet",
+   "list": "lists/apps/suning.list"
+  },
+  {
+   "slug": "tiantianfund",
+   "name": "天天基金",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tiantianfund.snippet",
+   "list": null
+  },
+  {
+   "slug": "trip",
+   "name": "trip",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/trip.snippet",
+   "list": null
+  },
+  {
+   "slug": "tujiahomestay",
+   "name": "途家民宿",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tujiahomestay.snippet",
+   "list": null
+  },
+  {
+   "slug": "ujing",
+   "name": "U净",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ujing.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaomiprint",
+   "name": "小米打印",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaomiprint.snippet",
+   "list": null
+  },
+  {
+   "slug": "xunyouaccelerator",
+   "name": "迅游加速器",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xunyouaccelerator.snippet",
+   "list": null
+  },
+  {
+   "slug": "yaoyingmedical",
+   "name": "曜影医疗",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yaoyingmedical.snippet",
+   "list": null
+  },
+  {
+   "slug": "yiche",
+   "name": "易车",
+   "rewrites": 4,
+   "rules": 6,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yiche.snippet",
+   "list": "lists/apps/yiche.list"
+  },
+  {
+   "slug": "youtube",
+   "name": "YouTube",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/youtube.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhangshanglol",
+   "name": "掌上英雄联盟",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhangshanglol.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhongtongexpress",
+   "name": "中通快递",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/zhongtongexpress.snippet",
+   "list": null
+  },
+  {
+   "slug": "zuiyou",
+   "name": "最右",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zuiyou.snippet",
+   "list": null
+  },
+  {
+   "slug": "163mail",
+   "name": "网易邮箱大师",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/163mail.snippet",
+   "list": null
+  },
+  {
+   "slug": "189",
+   "name": "中国电信",
+   "rewrites": 3,
+   "rules": 6,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/189.snippet",
+   "list": "lists/apps/189.list"
+  },
+  {
+   "slug": "51creditcardmanager",
+   "name": "51信用卡管家",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/51creditcardmanager.snippet",
+   "list": null
+  },
+  {
+   "slug": "555yingshi",
+   "name": "555影视",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/555yingshi.snippet",
+   "list": null
+  },
+  {
+   "slug": "autohome",
+   "name": "汽车之家",
+   "rewrites": 3,
+   "rules": 33,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/autohome.snippet",
+   "list": "lists/apps/autohome.list"
+  },
+  {
+   "slug": "beingfine",
+   "name": "不背单词",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/beingfine.snippet",
+   "list": null
+  },
+  {
+   "slug": "boss",
+   "name": "Boss直聘",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/boss.snippet",
+   "list": null
+  },
+  {
+   "slug": "ccb",
+   "name": "建设银行",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ccb.snippet",
+   "list": null
+  },
+  {
+   "slug": "cctvvideo",
+   "name": "央视频",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cctvvideo.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinaciticbank",
+   "name": "中信银行",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/chinaciticbank.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinaguangfabank",
+   "name": "广发银行",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/chinaguangfabank.snippet",
+   "list": null
+  },
+  {
+   "slug": "cp",
+   "name": "菜谱大全&香哈菜谱",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/cp.snippet",
+   "list": null
+  },
+  {
+   "slug": "dewu",
+   "name": "得物",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dewu.snippet",
+   "list": null
+  },
+  {
+   "slug": "dianshijia",
+   "name": "电视家",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dianshijia.snippet",
+   "list": null
+  },
+  {
+   "slug": "didibike",
+   "name": "滴滴青桔",
+   "rewrites": 3,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/didibike.snippet",
+   "list": "lists/apps/didibike.list"
+  },
+  {
+   "slug": "elongtravel",
+   "name": "艺龙旅行网",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/elongtravel.snippet",
+   "list": null
+  },
+  {
+   "slug": "fanliwang",
+   "name": "返利网",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fanliwang.snippet",
+   "list": null
+  },
+  {
+   "slug": "fenbi",
+   "name": "粉笔",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fenbi.snippet",
+   "list": null
+  },
+  {
+   "slug": "fenqile",
+   "name": "分期乐",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fenqile.snippet",
+   "list": null
+  },
+  {
+   "slug": "gamersky",
+   "name": "游民星空",
+   "rewrites": 3,
+   "rules": 2,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/gamersky.snippet",
+   "list": "lists/apps/gamersky.list"
+  },
+  {
+   "slug": "gongkaoleida",
+   "name": "公考雷达",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/gongkaoleida.snippet",
+   "list": null
+  },
+  {
+   "slug": "gongshijilu",
+   "name": "工时记录",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/gongshijilu.snippet",
+   "list": null
+  },
+  {
+   "slug": "guahaowangweiyi",
+   "name": "挂号网（微医）",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/guahaowangweiyi.snippet",
+   "list": null
+  },
+  {
+   "slug": "haimababi",
+   "name": "海马爸比",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/haimababi.snippet",
+   "list": null
+  },
+  {
+   "slug": "haoqixindaily",
+   "name": "好奇心日报",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/haoqixindaily.snippet",
+   "list": null
+  },
+  {
+   "slug": "hengdiancinema",
+   "name": "横店电影小程序",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/hengdiancinema.snippet",
+   "list": null
+  },
+  {
+   "slug": "ifind",
+   "name": "同花顺",
+   "rewrites": 3,
+   "rules": 3,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ifind.snippet",
+   "list": "lists/apps/ifind.list"
+  },
+  {
+   "slug": "jingxi",
+   "name": "京喜",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jingxi.snippet",
+   "list": null
+  },
+  {
+   "slug": "jinrongtoutiao",
+   "name": "今日头条",
+   "rewrites": 3,
+   "rules": 21,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jinrongtoutiao.snippet",
+   "list": "lists/apps/jinrongtoutiao.list"
+  },
+  {
+   "slug": "juneyaoair",
+   "name": "吉祥航空",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/juneyaoair.snippet",
+   "list": null
+  },
+  {
+   "slug": "kandongfang",
+   "name": "看东方（百视TV）",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/kandongfang.snippet",
+   "list": null
+  },
+  {
+   "slug": "kaola",
+   "name": "考拉",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kaola.snippet",
+   "list": null
+  },
+  {
+   "slug": "kuaidi100",
+   "name": "快递100",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kuaidi100.snippet",
+   "list": null
+  },
+  {
+   "slug": "liepin",
+   "name": "猎聘",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/liepin.snippet",
+   "list": null
+  },
+  {
+   "slug": "lofter",
+   "name": "lofter",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/lofter.snippet",
+   "list": null
+  },
+  {
+   "slug": "luosendiandian",
+   "name": "罗森点点",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/luosendiandian.snippet",
+   "list": null
+  },
+  {
+   "slug": "manhuaren",
+   "name": "漫画人",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/manhuaren.snippet",
+   "list": null
+  },
+  {
+   "slug": "meituanwm",
+   "name": "美团外卖",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/meituanwm.snippet",
+   "list": null
+  },
+  {
+   "slug": "midu",
+   "name": "米读",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/midu.snippet",
+   "list": null
+  },
+  {
+   "slug": "mijia",
+   "name": "米家",
+   "rewrites": 3,
+   "rules": 1,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mijia.snippet",
+   "list": "lists/apps/mijia.list"
+  },
+  {
+   "slug": "miread",
+   "name": "米读小说",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/miread.snippet",
+   "list": null
+  },
+  {
+   "slug": "naifeiyingshi",
+   "name": "奈菲影视",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/naifeiyingshi.snippet",
+   "list": null
+  },
+  {
+   "slug": "narwal",
+   "name": "云鲸智能",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/narwal.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteasekaola",
+   "name": "网易考拉",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteasekaola.snippet",
+   "list": null
+  },
+  {
+   "slug": "ningju",
+   "name": "宁聚",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ningju.snippet",
+   "list": null
+  },
+  {
+   "slug": "peoplesdaily",
+   "name": "人民日报",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/peoplesdaily.snippet",
+   "list": null
+  },
+  {
+   "slug": "pinganhaochezhu",
+   "name": "平安好车主",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pinganhaochezhu.snippet",
+   "list": null
+  },
+  {
+   "slug": "pinganpocketbank",
+   "name": "平安口袋银行",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/pinganpocketbank.snippet",
+   "list": null
+  },
+  {
+   "slug": "qiongyou",
+   "name": "穷游",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qiongyou.snippet",
+   "list": null
+  },
+  {
+   "slug": "shihuo",
+   "name": "识货",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shihuo.snippet",
+   "list": null
+  },
+  {
+   "slug": "starway",
+   "name": "星途 starway",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/starway.snippet",
+   "list": null
+  },
+  {
+   "slug": "tencentnews",
+   "name": "腾讯新闻",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tencentnews.snippet",
+   "list": null
+  },
+  {
+   "slug": "tianfubankminiprogram",
+   "name": "天府银行小程序",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/tianfubankminiprogram.snippet",
+   "list": null
+  },
+  {
+   "slug": "tianfushiminyun",
+   "name": "天府市民云",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tianfushiminyun.snippet",
+   "list": null
+  },
+  {
+   "slug": "tmallautocare",
+   "name": "天猫养车",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tmallautocare.snippet",
+   "list": null
+  },
+  {
+   "slug": "txjr",
+   "name": "天星金融",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/txjr.snippet",
+   "list": null
+  },
+  {
+   "slug": "txmaps",
+   "name": "腾讯地图",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/txmaps.snippet",
+   "list": null
+  },
+  {
+   "slug": "variflight",
+   "name": "飞常准",
+   "rewrites": 3,
+   "rules": 3,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/variflight.snippet",
+   "list": "lists/apps/variflight.list"
+  },
+  {
+   "slug": "woaikacommunitymanager",
+   "name": "我爱卡社区管家",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/woaikacommunitymanager.snippet",
+   "list": null
+  },
+  {
+   "slug": "wps",
+   "name": "WPS",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wps.snippet",
+   "list": null
+  },
+  {
+   "slug": "wutacamera",
+   "name": "无他相机",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wutacamera.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiachufang",
+   "name": "下厨房",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiachufang.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaojutechnology",
+   "name": "小桔科技",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaojutechnology.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoxiangsupermarket",
+   "name": "小象超市",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaoxiangsupermarket.snippet",
+   "list": null
+  },
+  {
+   "slug": "xunlei",
+   "name": "迅雷",
+   "rewrites": 3,
+   "rules": 16,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xunlei.snippet",
+   "list": "lists/apps/xunlei.list"
+  },
+  {
+   "slug": "yikaobang",
+   "name": "医考帮",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yikaobang.snippet",
+   "list": null
+  },
+  {
+   "slug": "yunkuaichong",
+   "name": "云快充",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/yunkuaichong.snippet",
+   "list": null
+  },
+  {
+   "slug": "yunmai",
+   "name": "云麦",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yunmai.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhangshanggongjiao",
+   "name": "掌上公交",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhangshanggongjiao.snippet",
+   "list": null
+  },
+  {
+   "slug": "ziru",
+   "name": "自如",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ziru.snippet",
+   "list": null
+  },
+  {
+   "slug": "10086",
+   "name": "无忧行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/10086.snippet",
+   "list": null
+  },
+  {
+   "slug": "10086gd",
+   "name": "中国移动【广东】",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/10086gd.snippet",
+   "list": null
+  },
+  {
+   "slug": "12123",
+   "name": "12123",
+   "rewrites": 2,
+   "rules": 5,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/12123.snippet",
+   "list": "lists/apps/12123.list"
+  },
+  {
+   "slug": "12306",
+   "name": "12306",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/12306.snippet",
+   "list": null
+  },
+  {
+   "slug": "2345weatherking",
+   "name": "2345天气王",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/2345weatherking.snippet",
+   "list": null
+  },
+  {
+   "slug": "51cto",
+   "name": "51CTO学堂",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/51cto.snippet",
+   "list": "lists/apps/51cto.list"
+  },
+  {
+   "slug": "acfun",
+   "name": "AcFun",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/acfun.snippet",
+   "list": null
+  },
+  {
+   "slug": "amazon",
+   "name": "Amazon",
+   "rewrites": 2,
+   "rules": 10,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/amazon.snippet",
+   "list": "lists/apps/amazon.list"
+  },
+  {
+   "slug": "baidutranslation",
+   "name": "百度翻译",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baidutranslation.snippet",
+   "list": null
+  },
+  {
+   "slug": "baiduwenku",
+   "name": "百度文库",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/baiduwenku.snippet",
+   "list": null
+  },
+  {
+   "slug": "bankcomm",
+   "name": "交通银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bankcomm.snippet",
+   "list": null
+  },
+  {
+   "slug": "bankofbeijing",
+   "name": "北京银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bankofbeijing.snippet",
+   "list": null
+  },
+  {
+   "slug": "binance",
+   "name": "币安",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/binance.snippet",
+   "list": null
+  },
+  {
+   "slug": "biquge",
+   "name": "笔趣阁",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/biquge.snippet",
+   "list": "lists/apps/biquge.list"
+  },
+  {
+   "slug": "bosc",
+   "name": "上银美好生活",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bosc.snippet",
+   "list": null
+  },
+  {
+   "slug": "cailianshe",
+   "name": "财联社",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cailianshe.snippet",
+   "list": null
+  },
+  {
+   "slug": "caixin",
+   "name": "财新网",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/caixin.snippet",
+   "list": "lists/apps/caixin.list"
+  },
+  {
+   "slug": "caocaozhuanche",
+   "name": "曹操专车",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/caocaozhuanche.snippet",
+   "list": null
+  },
+  {
+   "slug": "cgb",
+   "name": "广发银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cgb.snippet",
+   "list": null
+  },
+  {
+   "slug": "chaojikechengbiao",
+   "name": "超级课程表",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chaojikechengbiao.snippet",
+   "list": null
+  },
+  {
+   "slug": "chaowanyuzhou",
+   "name": "潮玩宇宙",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chaowanyuzhou.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinaeasternairlines",
+   "name": "东方航空",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/chinaeasternairlines.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinamerchantsbank",
+   "name": "招商银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/chinamerchantsbank.snippet",
+   "list": null
+  },
+  {
+   "slug": "chinaminshengbank",
+   "name": "民生银行",
+   "rewrites": 2,
+   "rules": 4,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/chinaminshengbank.snippet",
+   "list": "lists/apps/chinaminshengbank.list"
+  },
+  {
+   "slug": "cib",
+   "name": "兴业银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cib.snippet",
+   "list": null
+  },
+  {
+   "slug": "clicli",
+   "name": "clicli",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/clicli.snippet",
+   "list": null
+  },
+  {
+   "slug": "cmb",
+   "name": "招商银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cmb.snippet",
+   "list": null
+  },
+  {
+   "slug": "cmbc",
+   "name": "民生银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/cmbc.snippet",
+   "list": null
+  },
+  {
+   "slug": "colorweather",
+   "name": "彩云天气SVIP",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/colorweather.snippet",
+   "list": null
+  },
+  {
+   "slug": "damai",
+   "name": "大麦",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/damai.snippet",
+   "list": null
+  },
+  {
+   "slug": "dida",
+   "name": "叮嗒出行",
+   "rewrites": 2,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dida.snippet",
+   "list": "lists/apps/dida.list"
+  },
+  {
+   "slug": "dididaijia",
+   "name": "滴滴代驾",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dididaijia.snippet",
+   "list": null
+  },
+  {
+   "slug": "dlabelcloudtag",
+   "name": "DLabel云标签",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/dlabelcloudtag.snippet",
+   "list": null
+  },
+  {
+   "slug": "doc",
+   "name": "WPS稻壳会员",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/doc.snippet",
+   "list": null
+  },
+  {
+   "slug": "donghuafeng",
+   "name": "动画疯",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/donghuafeng.snippet",
+   "list": null
+  },
+  {
+   "slug": "dongkakongjian",
+   "name": "动卡空间",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/dongkakongjian.snippet",
+   "list": null
+  },
+  {
+   "slug": "fenghuangxiu",
+   "name": "凤凰秀",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/fenghuangxiu.snippet",
+   "list": null
+  },
+  {
+   "slug": "gactrumpchi",
+   "name": "广汽传祺",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/gactrumpchi.snippet",
+   "list": null
+  },
+  {
+   "slug": "gametime",
+   "name": "游戏时光",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/gametime.snippet",
+   "list": null
+  },
+  {
+   "slug": "gaotieguanjia",
+   "name": "高铁管家",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 4,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/gaotieguanjia.snippet",
+   "list": null
+  },
+  {
+   "slug": "gomeappliances",
+   "name": "国美电器",
+   "rewrites": 2,
+   "rules": 1,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/gomeappliances.snippet",
+   "list": "lists/apps/gomeappliances.list"
+  },
+  {
+   "slug": "guaishouchongdian",
+   "name": "怪兽充电",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/guaishouchongdian.snippet",
+   "list": null
+  },
+  {
+   "slug": "guanyu",
+   "name": "冠寓",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/guanyu.snippet",
+   "list": null
+  },
+  {
+   "slug": "hangzhoucitizen",
+   "name": "杭州市民",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hangzhoucitizen.snippet",
+   "list": null
+  },
+  {
+   "slug": "hanjutv",
+   "name": "韩剧TV",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hanjutv.snippet",
+   "list": null
+  },
+  {
+   "slug": "hefengweather",
+   "name": "和风天气",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/hefengweather.snippet",
+   "list": null
+  },
+  {
+   "slug": "huabaozhitou",
+   "name": "华宝智投",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/huabaozhitou.snippet",
+   "list": null
+  },
+  {
+   "slug": "huangyouxiangji",
+   "name": "黄油相机",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/huangyouxiangji.snippet",
+   "list": "lists/apps/huangyouxiangji.list"
+  },
+  {
+   "slug": "huashengditie",
+   "name": "花生地铁",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/huashengditie.snippet",
+   "list": null
+  },
+  {
+   "slug": "huashengtong",
+   "name": "华盛通",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/huashengtong.snippet",
+   "list": null
+  },
+  {
+   "slug": "huifuworld",
+   "name": "汇付天下",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/huifuworld.snippet",
+   "list": null
+  },
+  {
+   "slug": "icbcelife",
+   "name": "工银E生活",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/icbcelife.snippet",
+   "list": null
+  },
+  {
+   "slug": "industrialbank",
+   "name": "兴业银行",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/industrialbank.snippet",
+   "list": null
+  },
+  {
+   "slug": "jdreading",
+   "name": "京东读书",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jdreading.snippet",
+   "list": null
+  },
+  {
+   "slug": "jianxun",
+   "name": "简讯",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jianxun.snippet",
+   "list": null
+  },
+  {
+   "slug": "jiayouguangdong",
+   "name": "加油广东",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jiayouguangdong.snippet",
+   "list": null
+  },
+  {
+   "slug": "jihewang",
+   "name": "机核网",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jihewang.snippet",
+   "list": null
+  },
+  {
+   "slug": "jijianhuilv",
+   "name": "极简汇率",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jijianhuilv.snippet",
+   "list": null
+  },
+  {
+   "slug": "kantianxia",
+   "name": "看天下",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kantianxia.snippet",
+   "list": null
+  },
+  {
+   "slug": "kuaikan",
+   "name": "快看",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/kuaikan.snippet",
+   "list": null
+  },
+  {
+   "slug": "laichong",
+   "name": "莱充",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/laichong.snippet",
+   "list": null
+  },
+  {
+   "slug": "laifeng",
+   "name": "来疯",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/laifeng.snippet",
+   "list": null
+  },
+  {
+   "slug": "linkedin",
+   "name": "LinkedIn",
+   "rewrites": 2,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/linkedin.snippet",
+   "list": "lists/apps/linkedin.list"
+  },
+  {
+   "slug": "lvtusuishenting",
+   "name": "旅途随身听",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/lvtusuishenting.snippet",
+   "list": null
+  },
+  {
+   "slug": "makalongwantu",
+   "name": "马卡龙玩图",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/makalongwantu.snippet",
+   "list": null
+  },
+  {
+   "slug": "mama",
+   "name": "妈妈网",
+   "rewrites": 2,
+   "rules": 1,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mama.snippet",
+   "list": "lists/apps/mama.list"
+  },
+  {
+   "slug": "mcdonalds",
+   "name": "麦当劳",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/mcdonalds.snippet",
+   "list": null
+  },
+  {
+   "slug": "meirijingxuan",
+   "name": "每日精选",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/meirijingxuan.snippet",
+   "list": null
+  },
+  {
+   "slug": "meiriyouxian",
+   "name": "每日优鲜",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/meiriyouxian.snippet",
+   "list": null
+  },
+  {
+   "slug": "meituxiuxiu",
+   "name": "美图秀秀",
+   "rewrites": 2,
+   "rules": 12,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/meituxiuxiu.snippet",
+   "list": "lists/apps/meituxiuxiu.list"
+  },
+  {
+   "slug": "neteasedashen",
+   "name": "网易大神",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteasedashen.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteasemail",
+   "name": "网易邮箱",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/neteasemail.snippet",
+   "list": null
+  },
+  {
+   "slug": "neteasesnailreading",
+   "name": "网易蜗牛读书",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/neteasesnailreading.snippet",
+   "list": null
+  },
+  {
+   "slug": "ngchina",
+   "name": "国家地理",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ngchina.snippet",
+   "list": null
+  },
+  {
+   "slug": "nissanintelligentconnect",
+   "name": "日产智联",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/nissanintelligentconnect.snippet",
+   "list": null
+  },
+  {
+   "slug": "niutingting",
+   "name": "牛听听",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/niutingting.snippet",
+   "list": null
+  },
+  {
+   "slug": "omofun",
+   "name": "omofun",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/omofun.snippet",
+   "list": null
+  },
+  {
+   "slug": "oray",
+   "name": "Oray",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/oray.snippet",
+   "list": null
+  },
+  {
+   "slug": "oschina",
+   "name": "开源中国",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/oschina.snippet",
+   "list": null
+  },
+  {
+   "slug": "oxadmin",
+   "name": "牛津高阶词典第10版",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/oxadmin.snippet",
+   "list": null
+  },
+  {
+   "slug": "oxfordald10th",
+   "name": "牛津高阶词典第十版",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/oxfordald10th.snippet",
+   "list": null
+  },
+  {
+   "slug": "pikpak",
+   "name": "pikpak",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pikpak.snippet",
+   "list": null
+  },
+  {
+   "slug": "pipix",
+   "name": "皮皮虾",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pipix.snippet",
+   "list": "lists/apps/pipix.list"
+  },
+  {
+   "slug": "pixiv",
+   "name": "pixiv",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pixiv.snippet",
+   "list": null
+  },
+  {
+   "slug": "pizzahut",
+   "name": "必胜客",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pizzahut.snippet",
+   "list": null
+  },
+  {
+   "slug": "qianbao",
+   "name": "QQ钱包",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qianbao.snippet",
+   "list": null
+  },
+  {
+   "slug": "qimai",
+   "name": "企迈 - QMAI(包含: 挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵)",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/qimai.snippet",
+   "list": null
+  },
+  {
+   "slug": "qiumibao",
+   "name": "球迷报",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qiumibao.snippet",
+   "list": null
+  },
+  {
+   "slug": "qqbrowser",
+   "name": "QQ浏览器",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/qqbrowser.snippet",
+   "list": null
+  },
+  {
+   "slug": "rarbg",
+   "name": "RARBG",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/rarbg.snippet",
+   "list": null
+  },
+  {
+   "slug": "ririzhu",
+   "name": "日日煮",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/ririzhu.snippet",
+   "list": null
+  },
+  {
+   "slug": "sanlianzhongdu",
+   "name": "三联中读",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/sanlianzhongdu.snippet",
+   "list": null
+  },
+  {
+   "slug": "shaoshupai",
+   "name": "少数派",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/shaoshupai.snippet",
+   "list": null
+  },
+  {
+   "slug": "snailsleep",
+   "name": "蜗牛睡眠",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/snailsleep.snippet",
+   "list": null
+  },
+  {
+   "slug": "sogouinput",
+   "name": "搜狗输入法",
+   "rewrites": 2,
+   "rules": 1,
+   "hosts": 4,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/sogouinput.snippet",
+   "list": "lists/apps/sogouinput.list"
+  },
+  {
+   "slug": "talkatone",
+   "name": "Talkatone",
+   "rewrites": 2,
+   "rules": 31,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/talkatone.snippet",
+   "list": "lists/apps/talkatone.list"
+  },
+  {
+   "slug": "taopiaopiao",
+   "name": "淘票票",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/taopiaopiao.snippet",
+   "list": null
+  },
+  {
+   "slug": "taptap",
+   "name": "TapTap",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/taptap.snippet",
+   "list": null
+  },
+  {
+   "slug": "tencentsports",
+   "name": "腾讯体育",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tencentsports.snippet",
+   "list": null
+  },
+  {
+   "slug": "tianfutong",
+   "name": "天府通",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tianfutong.snippet",
+   "list": null
+  },
+  {
+   "slug": "tmallgenie",
+   "name": "天猫精灵",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tmallgenie.snippet",
+   "list": null
+  },
+  {
+   "slug": "tmuyun",
+   "name": "掌上鹿城",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tmuyun.snippet",
+   "list": null
+  },
+  {
+   "slug": "txtv",
+   "name": "腾讯视频",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/txtv.snippet",
+   "list": null
+  },
+  {
+   "slug": "udnnews",
+   "name": "udn news",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/udnnews.snippet",
+   "list": null
+  },
+  {
+   "slug": "wallstreetcn",
+   "name": "华尔街见闻",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wallstreetcn.snippet",
+   "list": null
+  },
+  {
+   "slug": "wandacinema",
+   "name": "万达电影",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/wandacinema.snippet",
+   "list": null
+  },
+  {
+   "slug": "wechat",
+   "name": "微信",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/wechat.snippet",
+   "list": null
+  },
+  {
+   "slug": "wechatofficialaccount",
+   "name": "微信公众号",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/wechatofficialaccount.snippet",
+   "list": null
+  },
+  {
+   "slug": "weico",
+   "name": "Weico(微博客户端)",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/weico.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaodianchongdian",
+   "name": "小电充电",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaodianchongdian.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoheihe",
+   "name": "小黑盒",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaoheihe.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaomifinance",
+   "name": "小米金融",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaomifinance.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaopeipet",
+   "name": "小佩宠物",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaopeipet.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoshuimian",
+   "name": "小睡眠",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xiaoshuimian.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaotuchongchong",
+   "name": "小兔充充",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaotuchongchong.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoxiongintercept",
+   "name": "小熊拦截",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaoxiongintercept.snippet",
+   "list": null
+  },
+  {
+   "slug": "xiaoyi",
+   "name": "小艺",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xiaoyi.snippet",
+   "list": null
+  },
+  {
+   "slug": "xichuangzhu",
+   "name": "西窗烛",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xichuangzhu.snippet",
+   "list": null
+  },
+  {
+   "slug": "xingyeshenghuo",
+   "name": "兴业生活",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xingyeshenghuo.snippet",
+   "list": null
+  },
+  {
+   "slug": "xinpianchang",
+   "name": "新片场",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/xinpianchang.snippet",
+   "list": null
+  },
+  {
+   "slug": "xishiyan",
+   "name": "西施眼",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/xishiyan.snippet",
+   "list": null
+  },
+  {
+   "slug": "yijiejiayou",
+   "name": "易捷加油",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yijiejiayou.snippet",
+   "list": null
+  },
+  {
+   "slug": "yingbaosecurities",
+   "name": "盈宝证券",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yingbaosecurities.snippet",
+   "list": null
+  },
+  {
+   "slug": "yitao",
+   "name": "一淘",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/yitao.snippet",
+   "list": null
+  },
+  {
+   "slug": "yizhifu",
+   "name": "翼支付",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/yizhifu.snippet",
+   "list": null
+  },
+  {
+   "slug": "yunbaobaobigdata",
+   "name": "云宝宝大数据",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/yunbaobaobigdata.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhigongpuhui",
+   "name": "职工普惠",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhigongpuhui.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhongyouhaokeestation",
+   "name": "中油好客e站小程序",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/zhongyouhaokeestation.snippet",
+   "list": null
+  },
+  {
+   "slug": "zhuzheer",
+   "name": "住这儿",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zhuzheer.snippet",
+   "list": null
+  },
+  {
+   "slug": "zuoyebang",
+   "name": "作业帮",
+   "rewrites": 2,
+   "rules": 2,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zuoyebang.snippet",
+   "list": "lists/apps/zuoyebang.list"
+  }
+ ]
+}

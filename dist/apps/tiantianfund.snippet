@@ -1,0 +1,8 @@
+#!name=天天基金 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/appactive\.1234567\.com\.cn\/AppoperationApi\/OperationService\/GetAppStartImg url reject
+^https?:\/\/j5\.dfcfw\.com\/WG\/(app)?conf\/202\d{5}/.*.(jpg|png) url reject-200
+^https?:\/\/j5\.dfcfw\.com\/WG\/appconf\/202\d{5}/.*.(jpg|png) url reject-200
+^https?:\/\/j5\.dfcfw\.com\/WG\/conf\/202\d{5}/.*.(jpg|png) url reject-200

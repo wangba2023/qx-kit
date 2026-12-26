@@ -1,0 +1,15 @@
+#!name=中国移动净化
+#!desc=9 条重写：开屏广告、探索页广告位、首页弹窗、掉落广告、toast、直播悬浮球、省级 App 首页容器；生成于 2026-12-26 19:37 (UTC+8)
+#!author=qx-kit build_chinamobile.py
+# 不要带 [rewrite_local] / [mitm] 段落头；主机名在 dist/hostname.txt 里统一粘。
+# 装好后若广告还在，去 App 设置里清缓存或重装再试（移动 App 会本地缓存开屏物料）。
+
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/emotionMarket url reject
+^https?:\/\/gd\.10086\.cn\/gmccapp\/serv\/\?servicename=GMCCAPP_704_002_001_001 url reject
+^https?:\/\/gx\.10086\.cn\/zt-portal\/gxhzg\/portal\/app\/api\/v url reject
+^https?:\/\/wap\.js\.10086\.cn\/jsmccClient\/cd\/market_content\/api\/v\d\/market_content\.page\.query url reject-200
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/explorePage\/getAdverList url reject-dict
+^https?:\/\/(client\.app\.coc|app)\.10086\.cn\/biz-orange\/DN\/init\/startInit url reject-dict
+^https?:\/\/client\.app\.coc\.10086\.cn\/biz-orange\/(?:DN\/(?:dropsAdverService\/getDropsAdverNew|homepagePopup\/getSortInfo|toast\/getToastRule)|DH\/toast\/august\/getToast|DA\/liveSuspension\/getPageCode)(?:\?.*)?$ url reject-dict
+^https?:\/\/m\.sd\.10086\.cn\/zapi\/app_common\/homeWelcome\/welcome\.do url reject-dict
+^https?:\/\/service\.gd\.10086\.cn\/gdcmc\/reso\/d\/ts-area\/10011001-1246\.json url reject-dict

@@ -1,0 +1,8 @@
+#!name=虎扑 分流（自动生成）
+#!desc=5 条，由 build_apps.py 生成
+
+host-suffix, adx-api.hupu.com, reject
+host-suffix, adx.hupu.com, reject
+host-suffix, cc.dace.hupu.com, reject
+host-suffix, goblin.hupu.com, reject
+host-suffix, orz.hupu.com, reject

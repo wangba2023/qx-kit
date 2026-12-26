@@ -1,0 +1,11 @@
+#!name=彩云天气 去广告
+#!desc=7 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.caiyunapp\.com\/v1\/activity url reject-dict
+^https?:\/\/biz\.cyapi\.cn\/p\/v\d\/(entries|trial_card\/info) url reject-dict
+^https?:\/\/biz\.cyapi\.cn\/v\d\/product url reject-dict
+^https?:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\/(home|home_activity)\/conditions\/local url reject-dict
+^https?:\/\/starplucker\.cyapi\.cn\/v\d\/(config\/cypage\/\w+\/conditions|notification\/message_center|operation\/homefeatures) url reject-dict
+^https?:\/\/((weather-data\.apple)|(api.weather))\.com url script-request-header https://raw.githubusercontent.com/Peng-YM/QuanX/master/Tasks/caiyun.js
+^https?:\/\/(wrapper\.cyapi\.cn|api\.caiyunapp\.com)\/v\d\/activity\? url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/caiyun.js

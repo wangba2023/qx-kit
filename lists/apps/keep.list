@@ -1,0 +1,6 @@
+#!name=Keep 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host, apm.gotokeep.com, reject
+host, hc-ssp.sm.cn, reject
+host, kad.gotokeep.com, reject

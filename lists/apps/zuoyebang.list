@@ -1,0 +1,5 @@
+#!name=作业帮 分流（自动生成）
+#!desc=2 条，由 build_apps.py 生成
+
+host-suffix, bu01.zybang.com, reject
+host-suffix, bu02.zybang.com, reject

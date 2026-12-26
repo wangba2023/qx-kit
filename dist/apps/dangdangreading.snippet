@@ -1,0 +1,8 @@
+#!name=当当阅读 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.dangdang\.com\/mapi\d\/mobile\/init url reject
+^https?:\/\/e\.dangdang\.com\/.+?getDeviceStartPage url reject
+^https?:\/\/e\.dangdang\.com\/media\/api.+\?action=getDeviceStartPage url reject
+^https?:\/\/mapi\.dangdang\.com\/index\.php\?action=init url reject

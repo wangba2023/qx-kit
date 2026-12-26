@@ -1,0 +1,2 @@
+# 滴滴的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）
+hostname = 112.53.55.225, 113.46.225.*, 116.85.*, 117.51.168.*, 120.241.142.*, 120.241.143.*, 123.207.209.*, 139.199.240.84, 162.14.157.*, api.udache.com, as.xiaojukeji.com, common.diditaxi.com.cn, conf.diditaxi.com.cn, ct.xiaojukeji.com, daijia.kuaidadi.com, ddpay.xiaojukeji.com, freight.xiaojukeji.com, hd.xiaojukeji.com, img-ys011.didistatic.com, manhattan.webapp.xiaojukeji.com, mapi.xiaojukeji.com, omgup*.xiaojukeji.com, pt-starimg.didistatic.com, res.hongyibo.com.cn, res.xiaojukeji.com

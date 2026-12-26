@@ -1,0 +1,7 @@
+#!name=快递100 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/p\.kuaidi100\.com\/advertisement\/ url reject
+^https?:\/\/p\.kuaidi100\.com\/mobile\/mobileapi\.do url reject
+^https?:\/\/cdn\.kuaidi100\.com\/images\/open\/appads url reject-img

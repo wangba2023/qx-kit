@@ -1,0 +1,6 @@
+#!name=斗鱼直播 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, dotcounter.douyutv.com, reject
+host-suffix, g.wan.douyu.com, reject
+host-suffix, wan.douyu.com, reject

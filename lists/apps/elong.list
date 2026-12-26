@@ -1,0 +1,5 @@
+#!name=艺龙 分流（自动生成）
+#!desc=2 条，由 build_apps.py 生成
+
+host-suffix, d.elong.cn, reject
+host-suffix, mhuodong.elong.com, reject

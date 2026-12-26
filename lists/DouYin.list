@@ -1,0 +1,11 @@
+#!name=抖音分流
+#!desc=抖音部分接口走直连
+
+HOST-SUFFIX, zijieapi.com, DIRECT
+HOST-SUFFIX, lf3-creative.dailygn.com, DIRECT
+HOST-SUFFIX,fqnovel.com,DIRECT
+HOST-SUFFIX,bytegecko.com,DIRECT
+HOST-SUFFIX,log.snssdk.com,DIRECT
+host-suffix, log5-applog-lf.fqnovel.com, direct
+host-suffix, aweme.snssdk.com, direct
+host-suffix, dailygn.com, direct

@@ -1,0 +1,6 @@
+#!name=小兔充充 去广告
+#!desc=2 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ad\.xiaotucc\.com\/advert url reject
+^https?:\/\/mapi\.xiaotucc\.com\/(mall\/main|main_page\/index\/getActivity) url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaotucc.js

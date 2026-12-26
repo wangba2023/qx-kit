@@ -1,0 +1,9 @@
+#!name=邮储银行 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/static\.mobile-bank\.psbc\.com\/mgs url reject
+^https?:\/\/d\.psbc\.com:9091\/mcc\/resources\/\d+\.(jpg|png|jpeg) url reject-200
+^https?:\/\/d\.psbc\.com:\d+\/mcc\/resources\/.+\.(jpg|jpeg|png) url reject-200
+^https?:\/\/mcc.psbc.com:9090\/mcc\/resources\/\d+\.(jpg|png) url reject-200
+^https?:\/\/static.psbc.com:8090\/mbank_f\/images\/\d+\.png url reject-200

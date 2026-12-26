@@ -1,0 +1,9 @@
+#!name=ONE 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.21ec74\.com\/v2\.5\/ad url reject
+^https?:\/\/api\.21ec74\.com\/v\d\.\d\/ad url reject
+^https?:\/\/app\.api\.d3yuiw4\.com\/api\/app\/ad url reject
+^https?:\/\/v3\.wufazhuce\.com:8000\/api\/adpreloadlist url reject-dict
+^https?:\/\/v\d\.wufazhuce\.com:\w+\/api\/adpreloadlist url reject-dict

@@ -1,0 +1,6 @@
+#!name=笔趣阁 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, j.biquge520.cc, reject
+host-suffix, m.biquge5200.cc, reject
+host-suffix, tt.biquge.la, reject

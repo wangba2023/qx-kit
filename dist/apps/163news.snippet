@@ -1,0 +1,8 @@
+#!name=网易新闻 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/c\.m\.163\.com\/nc\/gl\/ url reject-200
+^https?:\/\/gw\.m\.163\.com\/nc\/api\/v\d\/feed\/dynamic\/headline-list\? url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/163news.js
+^https?:\/\/gw\.m\.163\.com\/nc\/api\/v\d\/search\/hot-word url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/163news.js
+^https?:\/\/nex\.163\.com\/q url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/163news.js

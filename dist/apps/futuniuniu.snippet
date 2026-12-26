@@ -1,0 +1,13 @@
+#!name=富途牛牛 去广告
+#!desc=9 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.futunn\.com\/treasure-chest\/box-data url reject
+^https?:\/\/api\.futunn\.com\/v\d\/ad url reject
+^https?:\/\/api\.futunn\.com\/v\d\/ad\/ url reject
+^https?:\/\/api\.futunn\.com\/v\d\/config\/promote-config url reject
+^https?:\/\/api\.futunn\.com\/v\d\/optimus\/my-homepage-config url reject
+^https?:\/\/api\d?\.futunn\.com\/ad url reject
+^https?:\/\/api\d\.futunn\.com\/ad\/ url reject
+^https?:\/\/api\.futunn\.com\/v2\/config\/promote-config url reject-dict
+^https?:\/\/api\.futunn\.com\/v2\/optimus\/my-homepage-config url reject-dict

@@ -1,0 +1,27 @@
+#!name=薄荷健康 去广告
+#!desc=23 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/.*\.boohee\.(cn|com).*(notification_template|advertisements|share_contents|app_square|plugins|notifications|start_up_with_ad|float_ad|data_file_entrance) url reject
+^https?:\/\/api\.boohee\.com\/app-interface\/v\d\/ad\/info url reject
+^https?:\/\/api\.boohee\.com\/app-interface\/v1\/search\/search\? url reject-dict
+^https?:\/\/api\.boohee\.com\/app-interface\/v\d\/record\/record_tool(_pop)?_ad url reject-dict
+^https?:\/\/api\.boohee\.com\/app-interface\/v\d\/search\/search\? url reject-dict
+^https?:\/\/api\.boohee\.com\/meta-interface\/v1\/index\/page_float_bubbles\? url reject-dict
+^https?:\/\/api\.boohee\.com\/meta-interface\/v1\/index\/sensor-banners\? url reject-dict
+^https?:\/\/api\.boohee\.com\/meta-interface\/v1\/index\/tool_buttons\? url reject-dict
+^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\/(discover_chosen|page_float_bubbles|sensor-banners|tool_buttons) url reject-dict
+^https?:\/\/api\.boohee\.com\/shop-interface\/api\/v\d\/home\/index url reject-dict
+^https?:\/\/bohe\.sfo-tx-shanghai-01\.saas\.sensorsdata\.cn\/api\/v2\/sfo\/user_popup_configs\? url reject-dict
+^https?:\/\/bohe\.sfo-tx-shanghai-01\.saas\.sensorsdata\.cn\/api\/v\d\/sfo\/user_popup_configs url reject-dict
+^https?:\/\/status\.boohee\.com\/api\/v1\/merged_messages$ url reject-dict
+^https?:\/\/status\.boohee\.com\/api\/v\d\/merged_messages$ url reject-dict
+^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\/record_index url response-body articles response-body random_body
+^https?:\/\/api\.boohee\.com\/app-interface\/.+\/user\/user_info url script-response-body https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/bhjk.js
+^https?:\/\/api\.boohee\.com\/meta-interface\/v1\/index\/plaza\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js
+^https?:\/\/api\.boohee\.com\/meta-interface\/v2\/index\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js
+^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\/plaza-flow\? url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/boohee.js
+^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\/plaza\? url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/boohee.js
+^https?:\/\/api\.boohee\.com\/meta-interface\/v\d\/index\? url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/boohee.js
+^https?:\/\/api\.boohee\.com\/open-interface\/v1\/string\/market_page\?title=metabolism_config$ url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js
+^https?:\/\/api\.boohee\.com\/open-interface\/v\d\/string\/market_page\?title=metabolism_config$ url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/boohee.js

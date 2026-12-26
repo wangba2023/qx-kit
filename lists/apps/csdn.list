@@ -1,0 +1,8 @@
+#!name=CSDN 分流（自动生成）
+#!desc=5 条，由 build_apps.py 生成
+
+host-suffix, ad.csdn.net, reject
+host-suffix, counter.csdn.net, reject
+host-suffix, dc.csdn.net, reject
+host-suffix, dc2.csdn.net, reject
+host-suffix, medal.blog.csdn.net, reject

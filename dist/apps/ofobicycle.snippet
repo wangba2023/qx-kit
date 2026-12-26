@@ -1,0 +1,8 @@
+#!name=ofo共享单车 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/activity2\.api\.ofo\.com\/ofo\/Api\/v2\/ads url reject
+^https?:\/\/ma\.ofo\.com\/adImage\/ url reject
+^https?:\/\/ma\.ofo\.com\/ads url reject
+^https?:\/\/supportda\.ofo\.com\/adaction\? url reject

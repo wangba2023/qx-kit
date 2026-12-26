@@ -1,0 +1,69 @@
+# 银行 App 的广告 / SDK 上报域名拦截（host 类规则）
+# 自动生成，勿手改 ｜ 用法：[filter_local] 粘贴，或 filter_remote 引用
+
+# ---- 招商银行 ----
+host, log.cmbchina.com, reject
+host, mbads.paas.cmbchina.com, reject
+host, yl.zh.cmbchina.com, reject
+host, sodefaultwordapi.paas.cmbchina.com, reject
+host, applog.paas.cmbchina.com, reject
+
+# ---- 交通银行 ----
+host-suffix, track.bankcomm.com, reject
+host-suffix, c-hzgt2.getui.com, reject
+host-suffix, gs.getui.com, reject
+
+# ---- 广发银行 ----
+host, union.chinalifeonline.com.cn, reject
+
+# ---- 农业银行 ----
+host, imc.abchina.com.cn, reject
+host, apm.abchina.com.cn, reject
+host, msmp.abchina.com.cn, reject
+host, mb.cdn-static.abchina.com.cn, reject
+host, firefly.abchina.com.cn, reject
+
+# ---- 平安银行 ----
+host, dwtracking.jk.cn, reject
+
+# ---- 建设银行 ----
+host-suffix, adv.ccb.com, reject
+
+# ---- 银联 ----
+host, switch.cup.com.cn, reject
+host, ads.cup.com.cn, reject
+host, analytics.95516.com, reject
+host, tysdk.95516.com, reject
+host, ads.95516.com, reject
+host, cm-10-138.getui.com, reject
+host, sdk.open.talk.getui.net, reject
+host, sdk-conf.getui.com, reject
+
+# ---- 中国银行 ----
+host, iisp-oidea.mbs.boc.cn, reject
+host, iisp.mbs.boc.cn, reject
+
+# ---- 民生银行 ----
+host-keyword, cm-10-134.getui.com, reject
+host-keyword, sdk.open.talk.getui.com, reject
+host-keyword, cm-10-35.getui.com, reject
+host-keyword, c-hzgt2.getui.com, reject
+
+# ---- 兴业银行 ----
+host, qdzx.cib.com.cn, reject
+host-keyword, mob.cib.com.cn, reject
+
+# ---- 上海银行 ----
+host-suffix, pmbanalysis.bosc.cn, reject
+
+# ---- 工商银行 ----
+host, pageviewp.icbc.com.cn, reject
+host, mobileapm.icbc.com.cn, reject
+
+# ---- 数字人民币 ----
+ip-cidr, 1.202.85.193/32, reject
+host, mdc.wallet.pbcdci.cn, reject
+host, mdap.wallet.pbcdci.cn, reject
+
+# ---- 光大银行 ----
+host-keyword, talk.bz.getui.com, reject

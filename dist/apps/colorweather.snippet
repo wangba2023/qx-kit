@@ -1,0 +1,6 @@
+#!name=彩云天气SVIP 去广告
+#!desc=2 条重写 + 0 条分流；来自 yfamilys，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ad\.caiyunapp\.com\/ url reject
+^http[s]?:\/\/biz\.(caiyunapp|cyapi)\.(com|cn)\/v2\/user.*$ url script-response-body https://raw.githubusercontent.com/WeiRen0/Scripts/main/cytq.js

@@ -1,0 +1,16 @@
+#!name=驾考宝典 去广告
+#!desc=12 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/\w+\.kakamobi\.cn\/api\/open\/v\d\/advert-sdk\/ url reject
+^https?:\/\/mcbd\.maiche\.com\/api\/open\/v\d\/user\/get-popup-window url reject
+^https?:\/\/cheyouquan\.kakamobi\.com\/api\/open\/group\/recommend-subscribe-tag url reject-dict
+^https?:\/\/jiakao-misc\.kakamobi\.cn\/api\/open\/my-tab-config\/(banner|selection)-list url reject-dict
+^https?:\/\/jiaxiao-awd\.kakamobi\.cn\/api\/h5\/v\d\/home-lead-advertise\/abtest url reject-dict
+^https?:\/\/mcbd\.maiche\.com\/api\/open\/v\d\/jiakao-business\/get-naben-advert url reject-dict
+^https?:\/\/monkey\.kakamobi\.cn\/api\/open\/live-room\/get-resource url reject-dict
+^https?:\/\/monkey\.kakamobi\.cn\/api\/open\/live\/get-recommend-live-protocol url reject-dict
+^https?:\/\/squirrel\.kakamobi\.cn\/api\/open\/recommend-goods\/get-my-page-banner url reject-dict
+^https?:\/\/swallow\.kakamobi\.cn\/api\/open\/config\/get-config url reject-dict
+^https?:\/\/789\.kakamobi\.cn\/.+adver url reject-img
+^https?:\/\/smart\.789\.image\.mucang\.cn\/advert url reject-img

@@ -1,0 +1,46 @@
+#!name=Soul 分流（自动生成）
+#!desc=Soul 直连 5 条 / 拦截 11 条 / 代理 20 条；由 scripts/build_soul.py 聚合全网来源，生成于 2026-12-26 19:37 (UTC+8)
+# 顺序有意义：先直连、再拦截，最后才是 host-keyword 代理兜底，否则兜底会把拦截项吃掉。
+# 策略名 PROXY 是 QuanX 内置代理组，改名要按你自己的策略组来。
+
+# ---- 直连：图片 CDN、属地接口 ----
+host, china-img.soulapp.cn, direct
+host, img.soulapp.cn, direct
+host, media-service.soulapp.cn, direct
+ip-cidr, 47.75.72.47/32, direct, no-resolve
+ip-cidr, 8.210.3.170/32, direct, no-resolve
+
+# ---- 拦截：广告域名与广告 IP ----
+host, ad-h5-cdn.soulapp.cn, reject
+host, ad-h5-station-cdn.soulapp.cn, reject
+host, ad-r.soulapp.cn, reject
+host, soul-ad.soulapp.cn, reject
+ip-cidr, 120.27.235.201/32, reject, no-resolve
+ip-cidr, 121.196.197.147/32, reject, no-resolve
+ip-cidr, 47.110.187.87/32, reject, no-resolve
+ip-cidr, 47.243.147.125/32, reject, no-resolve
+ip-cidr, 47.56.131.76/32, reject, no-resolve
+ip-cidr, 47.97.215.55/32, reject, no-resolve
+ip-cidr, 47.99.42.29/32, reject, no-resolve
+
+# ---- 代理兜底：其余 Soul 域名与服务器 IP（换出口 IP 用，策略名 PROXY 可按自己配置改） ----
+host-suffix, soulapp.cn, PROXY
+ip-cidr, 114.215.255.94/32, PROXY, no-resolve
+ip-cidr, 116.62.108.43/32, PROXY, no-resolve
+ip-cidr, 116.62.247.96/32, PROXY, no-resolve
+ip-cidr, 116.62.47.28/32, PROXY, no-resolve
+ip-cidr, 116.62.97.84/32, PROXY, no-resolve
+ip-cidr, 118.31.112.221/32, PROXY, no-resolve
+ip-cidr, 118.31.7.235/32, PROXY, no-resolve
+ip-cidr, 120.26.40.187/32, PROXY, no-resolve
+ip-cidr, 120.55.55.115/32, PROXY, no-resolve
+ip-cidr, 120.55.62.124/32, PROXY, no-resolve
+ip-cidr, 121.196.203.183/32, PROXY, no-resolve
+ip-cidr, 121.40.189.58/32, PROXY, no-resolve
+ip-cidr, 121.43.161.107/32, PROXY, no-resolve
+ip-cidr, 43.231.145.10/32, PROXY, no-resolve
+ip-cidr, 47.96.11.46/32, PROXY, no-resolve
+ip-cidr, 47.96.20.45/32, PROXY, no-resolve
+ip-cidr, 47.96.7.91/32, PROXY, no-resolve
+ip-cidr, 47.98.137.249/32, PROXY, no-resolve
+ip-cidr, 47.98.54.106/32, PROXY, no-resolve

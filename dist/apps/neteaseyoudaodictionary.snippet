@@ -1,0 +1,19 @@
+#!name=网易有道词典 去广告
+#!desc=15 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/oimage([a-z])(\d)\.ydstatic\.com\/.+adpublish url reject
+^https?:\/\/dsp-impr2\.youdao\.com\/adload url reject-200
+^https?:\/\/api-overmind\.youdao\.com\/openapi\/get\/luna\/dict\/dict-mobile\/prod\/dictCommonConfig url reject-dict
+^https?:\/\/cdke\.youdao\.com\/course3\/recommend\/dict\/startup url reject-dict
+^https?:\/\/cdke\.youdao\.com\/course\d\/recommend\/dict\/startup url reject-dict
+^https?:\/\/dict\.youdao\.com\/commonsearch url reject-dict
+^https?:\/\/dict\.youdao\.com\/course\/tab\/translateTab url reject-dict
+^https?:\/\/dict\.youdao\.com\/dictusertask\/system url reject-dict
+^https?:\/\/dict\.youdao\.com\/vip\/activity\/couponinfo url reject-dict
+^https?:\/\/dictvip-business\.youdao\.com\/home\/ad url reject-dict
+^https?:\/\/impservice\.dictapp\.youdao\.com\/imp\/request url reject-img
+^https?:\/\/oimage\w\d\.ydstatic\.com\.+adpublish url reject-img
+^https?:\/\/oimage\w\d\.ydstatic\.com\/image\?.+?=adpublish url reject-img
+^https?:\/\/oral\.youdao\.com\/oral\/adInfo url reject-img
+^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile) url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js

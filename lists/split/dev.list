@@ -1,0 +1,44 @@
+# qx-kit 分流 · 开发工具
+# GitHub、Docker 拉镜像
+# 38 条，来自 2 个上游（blackmatrix7/ios_rule_script）
+# 策略统一写 proxy；想落到自己的策略组，导入时加 force-policy=你的组名
+# 由 scripts/build_lists.py 生成，请勿手工编辑
+
+HOST-SUFFIX,atom.io,proxy
+HOST-SUFFIX,dependabot.com,proxy
+HOST-SUFFIX,ghcr.io,proxy
+HOST-SUFFIX,git.io,proxy
+HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net,proxy
+HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com,proxy
+HOST-SUFFIX,github-cloud.s3.amazonaws.com,proxy
+HOST-SUFFIX,github.blog,proxy
+HOST-SUFFIX,github.com,proxy
+HOST-SUFFIX,github.community,proxy
+HOST-SUFFIX,github.dev,proxy
+HOST-SUFFIX,github.io,proxy
+HOST-SUFFIX,githubapp.com,proxy
+HOST-SUFFIX,githubassets.com,proxy
+HOST-SUFFIX,githubcopilot.com,proxy
+HOST-SUFFIX,githubhackathon.com,proxy
+HOST-SUFFIX,githubnext.com,proxy
+HOST-SUFFIX,githubpreview.dev,proxy
+HOST-SUFFIX,githubstatus.com,proxy
+HOST-SUFFIX,githubuniverse.com,proxy
+HOST-SUFFIX,githubusercontent.com,proxy
+HOST-SUFFIX,myoctocat.com,proxy
+HOST-SUFFIX,npm.community,proxy
+HOST-SUFFIX,npmjs.com,proxy
+HOST-SUFFIX,npmjs.org,proxy
+HOST-SUFFIX,opensource.guide,proxy
+HOST-SUFFIX,rawgit.com,proxy
+HOST-SUFFIX,rawgithub.com,proxy
+HOST-SUFFIX,repo.new,proxy
+HOST-SUFFIX,thegithubshop.com,proxy
+HOST-KEYWORD,github,proxy
+HOST,d1q6f0aelx0por.cloudfront.net,proxy
+HOST,d2wy8f7a9ursnm.cloudfront.net,proxy
+HOST,d36jcksde1wxzq.cloudfront.net,proxy
+HOST-SUFFIX,compose-spec.io,proxy
+HOST-SUFFIX,docker.com,proxy
+HOST-SUFFIX,docker.io,proxy
+HOST-SUFFIX,dockerhub.com,proxy

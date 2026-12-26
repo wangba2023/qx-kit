@@ -1,0 +1,12 @@
+# 人工校准的重写（去重时优先于抓取结果）
+^https:\/\/pt-starimg\.didistatic\.com\/static\/starimg\/node\/.*.(jpg|png|gif) url reject-200
+^https:\/\/omgup\d\.xiaojukeji\.com\/api url reject-200
+^https:\/\/img-ys011\.didistatic\.com\/static\/ad_oss\/.*.jpg url reject-img
+^https:\/\/res\.xiaojukeji\.com\/resapi\/activity\/getMulti\? url reject-dict
+^https:\/\/res\.xiaojukeji\.com\/resapi\/activity\/xpget url reject-dict
+^https:\/\/ct\.xiaojukeji\.com\/agent\/v3\/feeds url reject-dict
+^https:\/\/freight\.xiaojukeji\.com\/gateway url reject-dict
+^https:\/\/daijia\.kuaidadi\.com\/gateway url reject-dict
+^https:\/\/conf\.diditaxi\.com\.cn\/one url reject-dict
+^https:\/\/conf\.diditaxi\.com\.cn\/nav\/widget url reject-dict
+^https:\/\/guard\.sec\.xiaojukeji\.com\/api\/guard\/psg\/v2\/getShieldStatus url reject-dict

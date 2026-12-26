@@ -1,0 +1,9 @@
+#!name=58同城 去广告
+#!desc=5 条重写 + 17 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/app\.58\.com\/api\/home\/(advertising|appadv)\/ url reject
+^https?:\/\/app\.58\.com\/api\/log\/ url reject
+^https?:\/\/pic\d\.ajkimg\.com\/mat\/\w+\?imageMogr\d\/format\/jpg\/thumbnail\/\d{3}x\d{4}$ url reject
+^https?:\/\/.+?\.58cdn\.com\.cn\/brandads\/ url reject-200
+^https?:\/\/app\.58\.com\/api\/home\/invite\/popupAdv url reject-200

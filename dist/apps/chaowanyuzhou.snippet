@@ -1,0 +1,6 @@
+#!name=潮玩宇宙 去广告
+#!desc=2 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ios-api\.lucklyworld\.com\/v6\/api\/config\/startup url reject-dict
+^https?:\/\/ios-api\.lucklyworld\.com\/v\d\/api\/config\/startup url reject-dict

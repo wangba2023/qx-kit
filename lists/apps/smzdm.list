@@ -1,0 +1,14 @@
+#!name=什么值得买 分流（自动生成）
+#!desc=11 条，由 build_apps.py 生成
+
+host, aaid.uyunad.com, reject
+host, acs4baichuan.m.taobao.com, reject
+host, adashxgc.ut.taobao.com, reject
+host, analytics-api.smzdm.com, reject
+host, baichuan-sdk.alicdn.com, reject
+host, dgstatic.jd.com, reject
+host, msg.umengcloud.com, reject
+host, sec.umeng.com, reject
+host, ulogs.umeng.com, reject
+host, ynuf.aliapp.org, reject
+host-suffix, res-ga.smzdm.com, reject

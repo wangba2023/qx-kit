@@ -1,0 +1,6 @@
+#!name=驾校一点通 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host, richmanapi.jxedt.com, reject
+host, richmanmain.jxedt.com, reject
+host, richmanrules.jxedt.com, reject

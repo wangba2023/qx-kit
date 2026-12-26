@@ -1,0 +1,24 @@
+#!name=快看漫画 去广告
+#!desc=20 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/ad url reject
+^https?:\/\/(cdn-)?h5\.kuaikanmanhua\.com\/game-h5\/new-user-welfare\/index\.html url reject-200
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/business\/activities\/get url reject-dict
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/business\/fake_push\/info url reject-dict
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/business\/mine\/business_config url reject-dict
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/checkin\/api\/new_user\/tab_info url reject-dict
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/checkin\/task_center\/get_by_task_type url reject-dict
+^https?:\/\/(cdn-)?h5\.kuaikanmanhua\.com\/user\/scene\/api\/new_user\/sign_in\/list url reject-dict
+^https?:\/\/(cdn-)?h5\.kuaikanmanhua\.com\/v\d\/kb\/recharge_good\/list_h5 url reject-dict
+^https?:\/\/(cdn-)?pay\.kkmh\.com\/v\d\/kb\/(wallet|comic_page_banner) url reject-dict
+^https?:\/\/(cdn-)?pay\.kkmh\.com\/v\d\/vip\/(banner|charge)_tip_list url reject-dict
+^https?:\/\/(cdn-)?pay\.kkmh\.com\/v\d\/vip\/platform_base\/popups_display url reject-dict
+^https?:\/\/(cdn-)?shop\.kkmh\.com\/mbff\/popup_administration url reject-dict
+^https?:\/\/(cdn-)?topic\.kkmh\.com\/gamecard\/v\d\/activityModule\/fetchButtonInfo\?buttonConfigId url reject-dict
+^https?:\/\/(cdn-)?topic\.kkmh\.com\/gamecard\/v\d\/activityModule\/userSignInInfo\?activitySignInConfigId url reject-dict
+^https?:\/\/(cdn-)?topic\.kkmh\.com\/gamecard\/v\d\/activityText\/getUserActivityTextInfo\?activityTextConfigId url reject-dict
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/ironman\/comic\/recommend url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/KuaiKanComic/KuaiKanComic_remove_ads.js
+^https?:\/\/(cdn-)?api\.kkmh\.com\/v\d\/ironman\/discovery_v\d\/tab_list_v\d url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/KuaiKanComic/KuaiKanComic_remove_ads.js
+^https?:\/\/(cdn-)?social\.kkmh\.com\/v\d\/graph\/homepage\/comicVideo\/v\d\/configs url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/KuaiKanComic/KuaiKanComic_remove_ads.js
+^https?:\/\/(cdn-)?social\.kkmh\.com\/v\d\/graph\/unified_feed url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/KuaiKanComic/KuaiKanComic_remove_ads.js

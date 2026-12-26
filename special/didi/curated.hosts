@@ -1,0 +1,23 @@
+# 人工补的 MITM 主机名（IP 段按 QuanX 通配写法原样保留）
+common.diditaxi.com.cn
+conf.diditaxi.com.cn
+ct.xiaojukeji.com
+res.xiaojukeji.com
+freight.xiaojukeji.com
+daijia.kuaidadi.com
+api.udache.com
+mapi.xiaojukeji.com
+manhattan.webapp.xiaojukeji.com
+ddpay.xiaojukeji.com
+pt-starimg.didistatic.com
+img-ys011.didistatic.com
+omgup*.xiaojukeji.com
+117.51.168.*
+113.46.225.*
+162.14.157.*
+123.207.209.*
+120.241.142.*
+120.241.143.*
+116.85.*
+139.199.240.84
+112.53.55.225

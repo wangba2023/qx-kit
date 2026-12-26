@@ -1,0 +1,34 @@
+# 规范化后的原始清单（分源引用时使用）；未能自动合并的项在文件末尾单独标注
+
+[rewrite_remote]
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Soul.snippet, tag=Soul.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Didichuxing.snippet, tag=Didichuxing.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/cmcc-ad-clean.snippet, tag=cmcc-ad-clean.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.qx.conf, tag=JDPure.qx.conf, opt-parser=false, enabled=true
+https://ddgksf2013.top/scripts/revenuecat.vip.js, tag=revenuecat.vip.js, opt-parser=false, enabled=true
+https://ddgksf2013.top/scripts/buyitunes.vip.js, tag=buyitunes.vip.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet, tag=rewrite.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xingjiu29/Maoyan/refs/heads/main/Maoyan.snippet, tag=Maoyan.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.qxrewrite, tag=Tieba.Lite.qxrewrite, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoXiaoHongShu.js, tag=XiaoMaoXiaoHongShu.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/WxPureDominion.snippet, tag=WxPureDominion.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/MT.snippet, tag=MT.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Pinduoduo.snippet, tag=Pinduoduo.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Youtube.snippet, tag=Youtube.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/Hey-sayiwanna/YouTube-ADBlock-on-Feed/main/YouTube.HomeFeedAdBlock.sgmodule, tag=YouTube.HomeFeedAdBlock.sgmodule, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf, tag=YoutubeAds.conf, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Soul.snippet, tag=Soul.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.conf, tag=Adblock4limbo.conf, opt-parser=false, enabled=true
+https://ddgksf2013.top/scripts/bdpan.unlock.js, tag=bdpan.unlock.js, opt-parser=false, enabled=true
+https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf, tag=XiaoHongShuAds.conf, opt-parser=false, enabled=true
+https://ddgksf2013.top/rewrite/XiaoHongShuBlockVideo.conf, tag=XiaoHongShuBlockVideo.conf, opt-parser=false, enabled=true
+https://ddgksf2013.top/rewrite/BiliBiliAds.conf, tag=BiliBiliAds.conf, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/bili_view_ad_rewrite.snippet, tag=bili_view_ad_rewrite.snippet, opt-parser=false, enabled=true
+https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.snippet, tag=iRingo.WeatherKit.snippet, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoScanningAlmighty.js, tag=XiaoMaoScanningAlmighty.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoWenZhenBaZi.js, tag=XiaoMaoWenZhenBaZi.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoXiaoShuiMian.js, tag=XiaoMaoXiaoShuiMian.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHuanXiu.js, tag=XiaoMaoHuanXiu.js, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf, tag=UnblockURLinWeChat.conf, opt-parser=false, enabled=true
+https://yfamilys.com/rewrite/adultramax.conf, tag=adultramax.conf, opt-parser=false, enabled=true
+https://ddgksf2013.top/rewrite/StartUpAds.conf, tag=StartUpAds.conf, opt-parser=false, enabled=true

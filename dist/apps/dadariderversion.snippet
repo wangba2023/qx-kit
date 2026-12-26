@@ -1,0 +1,9 @@
+#!name=达达骑士版 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/delivery-api\.imdada\.cn\/\w+\/dada\/promote\/imax\?privacyParam url reject-dict
+^https?:\/\/delivery-api\.imdada\.cn\/\w+\/transporter(\/screen)?\/ad url reject-dict
+^https?:\/\/delivery-api\.imdada\.cn\/v1_0\/transporter\/ad url reject-dict
+^https?:\/\/delivery-api\.imdada\.cn\/v1_0\/transporter\/screen\/ads_list url reject-dict
+^https?:\/\/delivery-api\.imdada\.cn\/v2_0\/dada\/promote\/imax\?privacyParam url reject-dict

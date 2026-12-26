@@ -1,0 +1,10 @@
+#!name=七猫小说 分流（自动生成）
+#!desc=7 条，由 build_apps.py 生成
+
+host, a-remad.qm989.com, reject
+host, cdn-new-ad.wtzw.com, reject
+host, mobads-pre-config.cdn.bcebos.com, reject
+host, mobads.baidu.com, reject
+host, pgdt.ugdtimg.com, reject
+host, qzs.gdtimg.com, reject
+host-suffix, gdt.qq.com, reject

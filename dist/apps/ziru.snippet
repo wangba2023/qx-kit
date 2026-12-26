@@ -1,0 +1,7 @@
+#!name=自如 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ztoread\.ziroom\.com\/foka-card-api\/popup\/v2\/get url reject-dict
+^https?:\/\/ztoread\.ziroom\.com\/foka-card-api\/popup\/v\d\/get url reject-dict
+^https?:\/\/ztoread\.ziroom\.com\/ymerApi\/v\d\/index\/open url reject-dict

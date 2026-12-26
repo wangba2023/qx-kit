@@ -1,0 +1,8 @@
+#!name=小红书 分流（自动生成）
+#!desc=5 条，由 build_apps.py 生成
+
+host, ads-img-al.xhscdn.com, reject
+host, ads-img-qc.xhscdn.com, reject
+host, ads-video-al.xhscdn.com, reject
+host, ads-video-qc.xhscdn.com, reject
+host, t-ads.xiaohongshu.com, reject

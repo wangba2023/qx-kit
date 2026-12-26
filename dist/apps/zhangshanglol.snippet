@@ -1,0 +1,8 @@
+#!name=掌上英雄联盟 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/mlol\.qt\.qq\.com\/go\/recommend url reject
+^https?:\/\/mlol\.qt\.qq\.com\/go\/recommend\/(?!v2\/platactivity.*) url reject
+^https?:\/\/ossweb-img\.qq\.com\/upload\/adw\/image\/\d{3}\/202\d{5}\/[a-z0-9]{32}\.(jpg|jpeg) url reject-200
+^https?:\/\/us\.l\.qq\.com\/exapp url reject-200

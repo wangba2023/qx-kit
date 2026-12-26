@@ -1,0 +1,14 @@
+#!name=携程 去广告
+#!desc=10 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/m\.ctrip\.com\/html5\/webresource\/js\/iscroll\.js$ url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/.*\/getAppConfig url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/.*\/getDiscardUbts url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/.*\/getTimeZoneServerIpList url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/.*\/incrQueryTrans url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/.*\/tripAds url reject
+^https?:\/\/ma-adx\.ctrip\.com\/_ma\.gif url reject
+^https?:\/\/mbd\.baidu\.com\/newspage\/api\/getmobads\?page\=landingshare url reject
+^https?:\/\/m\.ctrip\.com\/restapi\/soa2\/13916\/json\/tripAds url reject-200
+^https?:\/\/m\.ctrip\.com\/restapi\/soa2\/\d{5}\/json\/getTimeZoneServerIpList\?__gw_os=IOS url reject-200

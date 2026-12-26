@@ -1,0 +1,10 @@
+#!name=豆瓣 去广告
+#!desc=6 条重写 + 2 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.douban\.com\/b.*\/common_ads\? url reject
+^https?:\/\/erebor\.douban\.com\/count\/\?ad= url reject
+^https?:\/\/frodo\.douban\.com\/api\/v2\/movie\/banner url reject
+^https?:\/\/img\d\.doubanio\.com\/view\/dale-online\/dale_ad\/ url reject
+^https?:\/\/api\.douban\.com\/b.*\/common_ads\?.* url reject-dict
+^https?:\/\/api\.douban\.com\/v\d\/app_ads\/ url reject-dict

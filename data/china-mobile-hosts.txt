@@ -1,0 +1,2 @@
+# 中国移动的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）
+hostname = app.10086.cn, client.app.coc.10086.cn, gd.10086.cn, gx.10086.cn, h.client.app.coc.10086.cn, m.sd.10086.cn, service.gd.10086.cn, wap.js.10086.cn

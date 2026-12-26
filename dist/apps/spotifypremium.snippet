@@ -1,0 +1,12 @@
+#!name=Spotify Premium 去广告
+#!desc=8 条重写 + 0 条分流；来自 yfamilys，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?:)?\/(?:ads\/|ad-logic\/|[^?#]*\/ad-on-app-open|premium-marketing\/upsellOffer) url reject
+^https?:\/\/(spclient\.wg|.*-spclient)\.spotify\.com()?\/pendragon url reject-dict
+^https?:\/\/(.*-spclient\.spotify\.com()?|spclient\.wg\.spotify\.com)\/gabo-receiver-service url script-request-header https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-gabo.js
+^https?:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?:)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-ev3.js
+^https?:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com()?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$ url script-response-body https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-ev3.js
+^https?:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com()?)\/browsita\/v.\/browse url script-response-body https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoSearchAd.js
+^https?:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com()?)\/casita\/v.\/home\/ url script-response-body https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoHomeAd.js
+^https?:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com()?)\/scrollsita\/v.\/scroll\/spotify url script-response-body https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoScrollAd.js

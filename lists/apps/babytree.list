@@ -1,0 +1,5 @@
+#!name=宝宝树 分流（自动生成）
+#!desc=2 条，由 build_apps.py 生成
+
+host-suffix, titan.babytree.com, reject
+host-suffix, titan01.babytree.com, reject

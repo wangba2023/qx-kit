@@ -1,0 +1,12 @@
+#!name=阿里云盘 去广告
+#!desc=8 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.alipan\.com\/adrive\/v1\/file\/getTopFolders url reject-dict
+^https?:\/\/api\.alipan\.com\/adrive\/v\d\/file\/getTopFolders url reject-dict
+^https?:\/\/member\.alipan\.com\/v2\/activity\/sign_in_luckyBottle url reject-dict
+^https?:\/\/member\.alipan\.com\/v\d\/activity\/sign_in_(info|luckyBottle) url reject-dict
+^https?:\/\/api\.alipan\.com\/apps\/v2\/users\/home\/(news|widgets) url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js
+^https?:\/\/api\.alipan\.com\/apps\/v\d\/users\/home\/(news|widgets) url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/adrive.js
+^https?:\/\/member\.alipan\.com\/v1\/users\/onboard_list url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js
+^https?:\/\/member\.alipan\.com\/v\d\/users\/onboard_list url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/adrive.js

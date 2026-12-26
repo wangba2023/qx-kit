@@ -1,0 +1,7 @@
+#!name=lofter 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ad\.lofter.com\/v1\.1\/yitou\/madr url reject-200
+^https?:\/\/images\.pinduoduo\.com\/marketing\_api url reject-200
+^https?:\/\/lofter\.lf127\.net\/ad\-material url reject-200

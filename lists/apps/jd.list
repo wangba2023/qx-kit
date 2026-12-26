@@ -1,0 +1,18 @@
+#!name=京东 分流（自动生成）
+#!desc=15 条，由 build_apps.py 生成
+
+host, dns.jd.com, reject
+host-suffix, ad.3.cn, reject
+host-suffix, bdsp.x.jd.com, reject
+host-suffix, c-nfa.jd.com, reject
+host-suffix, cm.jd.com, reject
+host-suffix, du.jd.com, reject
+host-suffix, img-x.jd.com, reject
+host-suffix, jd.c-ptsp.com.cn, reject
+host-suffix, jddebug.com, reject
+host-suffix, jzt.jd.com, reject
+host-suffix, kepler.jd.com, reject
+host-suffix, keplerapi.jd.com, reject
+host-suffix, mapi.m.jd.com, reject
+host-suffix, policy.jd.com, reject
+ip-cidr, 101.124.19.122/32, reject, no-resolve

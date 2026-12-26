@@ -1,0 +1,6 @@
+#!name=omofun 去广告
+#!desc=2 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/103\.91\.210\.141\:2515\/xgapp\.php\/v2\/top_notice url reject
+^https?:\/\/103\.91\.210\.141\:2515\/xgapp\.php\/v\d\/top_notice url reject

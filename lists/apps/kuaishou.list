@@ -1,0 +1,7 @@
+#!name=快手 分流（自动生成）
+#!desc=4 条，由 build_apps.py 生成
+
+host-suffix, cm.ad.gifshow.com, reject
+host-suffix, cm.downloader.commercial.kuaishou.com, reject
+host-suffix, cm.kwad.com, reject
+host-suffix, e.kuaishou.com, reject

@@ -1,0 +1,10 @@
+#!name=人人视频 分流（自动生成）
+#!desc=7 条，由 build_apps.py 生成
+
+host-suffix, ad.rr.tv, reject
+host-suffix, bolt.jebe.renren.com, reject
+host-suffix, cupid.jebe.renren.com, reject
+host-suffix, ebp.renren.com, reject
+host-suffix, jebe.renren.com, reject
+host-suffix, shaft.jebe.renren.com, reject
+host-suffix, xray.jebe.renren.com, reject

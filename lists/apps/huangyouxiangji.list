@@ -1,0 +1,6 @@
+#!name=黄油相机 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, adkwai.com, reject
+host-suffix, anythinktech.com, reject
+host-suffix, mob.com, reject

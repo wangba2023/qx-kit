@@ -1,0 +1,12 @@
+#!name=闪动校园 去广告
+#!desc=8 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ad\.shunchangzhixing\.com\/getAd url reject-dict
+^https?:\/\/api\.huachenjie\.com\/run-front\/(ad|ai\/getAICategory|home\/sports\/getPopup) url reject-dict
+^https?:\/\/api\.huachenjie\.com\/run-front\/ad url reject-dict
+^https?:\/\/api\.huachenjie\.com\/run-front\/ai\/getAICategory url reject-dict
+^https?:\/\/api\.huachenjie\.com\/run-front\/home\/sports\/getPopup url reject-dict
+^https?:\/\/open\.e\.kuaishou\.cn\/rest\/e\/v3\/open url reject-dict
+^https?:\/\/open\.e\.kuaishou\.cn\/rest\/e\/v\d\/open url reject-dict
+^https?:\/\/zlsdk\.1rtb\.net\/sdk\/req_ad\?sdk_version=\d+\.\d+\.\d+\.\d+&device_os=iOS&accept_ad_type=\d+&app_id=\d+&pid=\d+&sdk_version_code=\d+ url reject-dict

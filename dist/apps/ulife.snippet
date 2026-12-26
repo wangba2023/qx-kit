@@ -1,0 +1,9 @@
+#!name=悠洗 去广告
+#!desc=5 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.ulife\.group\/auth\/account\/entrance url reject-dict
+^https?:\/\/api\.ulife\.group\/auth\/account\/getUpgradeStrategy url reject-dict
+^https?:\/\/api\.ulife\.group\/market\/frontEntrance\/getThirdAdvertising url reject-dict
+^https?:\/\/api\.ulife\.group\/market\/memberCard\/listMemberCard\?isShowSecondaryCard=1 url reject-dict
+^https?:\/\/api\.ulife\.group\/signintask\/adServing url reject-dict

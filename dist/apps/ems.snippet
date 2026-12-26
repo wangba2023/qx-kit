@@ -1,0 +1,9 @@
+#!name=EMS微信小程序 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ec\.ems\.com\.cn\/ecr-exp-web\/advert url reject
+^https?:\/\/ec\.ems\.com\.cn\/mailAd$ url reject
+^https?:\/\/ump\.ems\.com\.cn\/mailAd$ url reject
+^https?:\/\/ec\.ems\.com\.cn\/ecr-qry-web\/redis\/pageInfoByChannel url script-response-body https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/wechatApplet.js
+^https?:\/\/ump\.ems\.com\.cn\/new-generation-extend\/redis\/pageInfoByChannel url script-response-body https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/wechatApplet.js

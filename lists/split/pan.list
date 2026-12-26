@@ -1,0 +1,48 @@
+# qx-kit 分流 · 网盘
+# Google Drive、OneDrive、Dropbox
+# 42 条，来自 3 个上游（blackmatrix7/ios_rule_script）
+# 策略统一写 proxy；想落到自己的策略组，导入时加 force-policy=你的组名
+# 由 scripts/build_lists.py 生成，请勿手工编辑
+
+HOST,www.googleapis.com,proxy
+HOST-SUFFIX,docs.google.com,proxy
+HOST-SUFFIX,drive.google.com,proxy
+HOST-SUFFIX,googledrive.com,proxy
+HOST-SUFFIX,googleusercontent.com,proxy
+USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*,proxy
+USER-AGENT,*com.google.Drive*,proxy
+USER-AGENT,Google.Drive*,proxy
+HOST,oneclient.sfx.ms,proxy
+HOST-SUFFIX,1drv.com,proxy
+HOST-SUFFIX,livefilestore.com,proxy
+HOST-SUFFIX,microsoftpersonalcontent.com,proxy
+HOST-SUFFIX,oneclient.sfx.ms,proxy
+HOST-SUFFIX,onedrive.com,proxy
+HOST-SUFFIX,onedrive.live.com,proxy
+HOST-SUFFIX,photos.live.com,proxy
+HOST-SUFFIX,sharepoint.com,proxy
+HOST-SUFFIX,sharepointonline.com,proxy
+HOST-SUFFIX,skydrive.wns.windows.com,proxy
+HOST-SUFFIX,spoprod-a.akamaihd.net,proxy
+HOST-SUFFIX,storage.live.com,proxy
+HOST-SUFFIX,storage.msn.com,proxy
+HOST-KEYWORD,1drv,proxy
+HOST-KEYWORD,onedrive,proxy
+HOST-KEYWORD,skydrive,proxy
+HOST-SUFFIX,db.tt,proxy
+HOST-SUFFIX,dropbox-dns.com,proxy
+HOST-SUFFIX,dropbox.com,proxy
+HOST-SUFFIX,dropbox.tech,proxy
+HOST-SUFFIX,dropbox.zendesk.com,proxy
+HOST-SUFFIX,dropboxapi.com,proxy
+HOST-SUFFIX,dropboxbusiness.com,proxy
+HOST-SUFFIX,dropboxcaptcha.com,proxy
+HOST-SUFFIX,dropboxforum.com,proxy
+HOST-SUFFIX,dropboxforums.com,proxy
+HOST-SUFFIX,dropboxinsiders.com,proxy
+HOST-SUFFIX,dropboxmail.com,proxy
+HOST-SUFFIX,dropboxpartners.com,proxy
+HOST-SUFFIX,dropboxstatic.com,proxy
+HOST-SUFFIX,dropboxusercontent.com,proxy
+HOST-SUFFIX,getdropbox.com,proxy
+HOST-SUFFIX,paper-attachments.s3.amazonaws.com,proxy

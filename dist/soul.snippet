@@ -1,0 +1,22 @@
+#!name=Soul 净化
+#!desc=17 条重写：开屏广告、推荐流广告位、礼物榜、版本弹窗等；生成于 2026-12-26 19:37 (UTC+8)
+#!author=qx-kit build_soul.py
+# 不要带 [rewrite_local] / [mitm] 段落头；主机名在 dist/hostname.txt 里统一粘。
+
+^https:\/\/api-a\.soulapp\.cn\/official\/scene\/module url jsonjq-response-body '.data = null'
+^https:\/\/api-a\.soulapp\.cn\/v2\/post\/gift\/list url jsonjq-response-body '.data = null'
+^https:\/\/api-account\.soulapp\.cn\/teenager\/config url jsonjq-response-body '.data = null'
+^https:\/\/api-chat\.soulapp\.cn\/chat\/limitInfo url jsonjq-response-body '.data.limit = false'
+^https:\/\/api-user\.soulapp\.cn\/furion\/position\/content url jsonjq-response-body '.data = null'
+^https:\/\/api-user\.soulapp\.cn\/v6\/planet\/config url jsonjq-response-body '.data.gameInfo.gameCards |= map(select(.title != "异世界回响" and .title != "狼人魅影" and .title != "梦想海岛王" and .title != "幻想星球" and .title != "爆弹喵" and .title != "星球实验室" and .title != "兴趣群组" and .title != "群聊派对")) | .data.coreCards |= map(select(.title != "异世界回响" and .title != "狼人魅影" and .title != "梦想海岛王" and .title != "幻想星球" and .title != "爆弹喵" and .title != "星球实验室" and .title != "兴趣群组" and .title != "群聊派对") | if .secondCards then .secondCards |= map(select(.title != "异世界回响" and .title != "狼人魅影" and .title != "梦想海岛王" and .title != "幻想星球" and .title != "爆弹喵" and .title != "星球实验室" and .title != "兴趣群组" and .title != "群聊派对")) else . end | if .style == 2 then .style = 1 else . end)'
+^https:\/\/chat-live\.soulapp\.cn\/chatroom\/chatClassifyRoomList url jsonjq-response-body '.data.roomList = []'
+^https:\/\/gateway-mobile-gray\.soulapp\.cn\/mobile\/app\/version\/queryIos url jsonjq-response-body '.data = null'
+^https:\/\/post\.soulapp\.cn\/hot\/soul\/rank url jsonjq-response-body '.data = null'
+^https:\/\/post\.soulapp\.cn\/v2\/post\/recSquare\/subTabs url jsonjq-response-body '.data |= map(select(.tabType == 7 or .tabType == 6 or .tabType == 2))'
+^https:\/\/post\.soulapp\.cn\/v\d\/post\/homepage\/guide\/card url jsonjq-response-body '.data = null'
+^https:\/\/chat-live\.soulapp\.cn\/live\/planet\/recListV2 url reject-200
+^https:\/\/api-chat\.soulapp\.cn\/chat\/attach\/menu url reject-dict
+^https:\/\/api-chat\.soulapp\.cn\/chat\/entrance\/first url reject-dict
+^https:\/\/api-chat\.soulapp\.cn\/chat\/guide\/defaultWord url reject-dict
+^https:\/\/api-chat\.soulapp\.cn\/chat\/quick\/menu\/v2 url reject-dict
+^https:\/\/ssp\.soulapp\.cn\/api\/q url reject-dict

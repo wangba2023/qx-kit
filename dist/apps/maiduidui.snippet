@@ -1,0 +1,14 @@
+#!name=埋堆堆 去广告
+#!desc=10 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/sdk1xyajs\.data\.kuiniuca\.com url reject
+^https?:\/\/tower\.ubixioe\.com\/mob\/mediation url reject
+^https?:\/\/mobads-pre-config\.cdn\.bcebos\.com\/preload url reject-200
+^https?:\/\/mobads-pre-config\.cdn\.bcebos\.com\/preload\.php url reject-200
+^https?:\/\/t-dsp\.pinduoduo\.com url reject-200
+^https?:\/\/toblog\.ctobsnssdk\.com url reject-200
+^https?:\/\/conf-darwin\.xycdn\.com url reject-dict
+^https?:\/\/mob\.mddcloud\.com\.cn\/adApi\/advert\/(first|third)part\/advertList url reject-dict
+^https?:\/\/sfo\.mddcloud\.com\.cn\/api\/v\d\/sfo\/popup_displays url reject-dict
+^https?:\/\/sfo\.mddcloud\.com\.cn\/api\/v\d\/sfo\/popup_displays? url reject-dict

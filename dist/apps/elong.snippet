@@ -1,0 +1,8 @@
+#!name=艺龙 去广告
+#!desc=4 条重写 + 2 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/saad\.ms\.zhangyue\.net\/ad url reject
+^https?:\/\/webboot\.zhangyue\.com\/zycl\/api\/ad\/ url reject
+^https?:\/\/mobile-api2011\.elong\.com\/ad(?>v|gateway) url reject-200
+^https?:\/\/this-is-an-example\.com\/example\/ url reject-dict

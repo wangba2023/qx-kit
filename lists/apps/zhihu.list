@@ -1,0 +1,9 @@
+#!name=知乎 分流（自动生成）
+#!desc=6 条，由 build_apps.py 生成
+
+host, appcloud.zhihu.com, reject
+host, appcloud2.in.zhihu.com, reject
+host, crash2.zhihu.com, reject
+host, mqtt.zhihu.com, reject
+host, sugar.zhihu.com, reject
+ip-cidr, 118.89.204.198/32, reject, no-resolve

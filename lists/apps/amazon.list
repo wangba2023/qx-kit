@@ -1,0 +1,13 @@
+#!name=Amazon 分流（自动生成）
+#!desc=10 条，由 build_apps.py 生成
+
+host-suffix, airpushmarketing.s3.amazonaws.com, reject
+host-suffix, amazon-adsystem.com, reject
+host-suffix, epowernetworktrackerimages.s3.amazonaws.com, reject
+host-suffix, gateways.s3.amazonaws.com, reject
+host-suffix, kbnetworkz.s3.amazonaws.com, reject
+host-suffix, mads.amazon.com, reject
+host-suffix, sdb.amazonaws.com, reject
+host-suffix, secretmedia.s3.amazonaws.com, reject
+host-suffix, smblock.s3.amazonaws.com, reject
+host-suffix, whistleout.s3.amazonaws.com, reject

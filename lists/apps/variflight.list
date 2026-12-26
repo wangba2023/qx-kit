@@ -1,0 +1,6 @@
+#!name=飞常准 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host, adv-adlog.variflight.com, reject
+host, adv-ads.variflight.com, reject
+host, app-ad.variflight.com, reject

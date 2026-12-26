@@ -1,0 +1,6 @@
+#!name=机核网 去广告
+#!desc=2 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/www\.gcores\.com\/gapi\/v1\/app-start-pages\?page url reject-dict
+^https?:\/\/www\.gcores\.com\/gapi\/v\d\/app-start-pages\?page url reject-dict

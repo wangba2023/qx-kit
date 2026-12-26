@@ -1,0 +1,11 @@
+#!name=驾校一点通 去广告
+#!desc=7 条重写 + 3 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.jxedt\.com\/ad\/ url reject
+^https?:\/\/richmanrules\.ksedt\.com\/intellectWaterfall(Bidding)?\/find url reject
+^https?:\/\/richmanapi\.jxedt\.com\/api\/(ad|adplus|banadplus)\/ url reject-200
+^https?:\/\/gouche\.ksedt\.com\/config\/popup\/ url reject-dict
+^https?:\/\/op\.ksedt\.com\/jxedtLive\/liveIntroduceResource url reject-dict
+^https?:\/\/api\.jxedt\.com\/jump\/EMiCcDNp url reject-img
+^https?:\/\/richmanmain\.jxedt\.com\/advertisement\/fallback url reject-img

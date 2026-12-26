@@ -1,0 +1,10 @@
+#!name=网易严选 去广告
+#!desc=6 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https://support.you.163.com/appversync/check.do url reject
+^https?:\/\/m\.you\.163\.com\/activity\/popWindow url reject
+^https?:\/\/support\.you\.163\.com\/appversync\/check url reject
+^https?:\/\/yanxuan\.nosdn\.127\.net\/.*\.mp4 url reject
+^https?:\/\/support\.you\.163\.com\/xhr\/boot\/getBootMedia url reject-200
+^https?:\/\/support\.you\.163\.com\/xhr\/boot\/getBootMedia\.json url reject-200

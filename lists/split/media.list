@@ -1,0 +1,57 @@
+# qx-kit 分流 · 自建影音
+# Emby 这类自建媒体库
+# 51 条，来自 1 个上游（blackmatrix7/ios_rule_script）
+# 策略统一写 direct；想落到自己的策略组，导入时加 force-policy=你的组名
+# 由 scripts/build_lists.py 生成，请勿手工编辑
+
+HOST,emby.enjoyit.eu.org,direct
+HOST,emby.lcloud.wiki,direct
+HOST,notnetflix.cos.cat,direct
+HOST-SUFFIX,123456.al,direct
+HOST-SUFFIX,285286.xyz,direct
+HOST-SUFFIX,agahk1.jmsooo.com,direct
+HOST-SUFFIX,agajp1.jmsooo.com,direct
+HOST-SUFFIX,agasg1.jmsooo.com,direct
+HOST-SUFFIX,aws.jmsooo.com,direct
+HOST-SUFFIX,cf1.jmsooo.com,direct
+HOST-SUFFIX,cristiamo.xyz,direct
+HOST-SUFFIX,emby.cjpc.cc,direct
+HOST-SUFFIX,emby.cjpc.tv,direct
+HOST-SUFFIX,emby.cjpc.xyz,direct
+HOST-SUFFIX,emby.cristiamo.top,direct
+HOST-SUFFIX,emby.flowercloud.yt,direct
+HOST-SUFFIX,emby.immtel.com,direct
+HOST-SUFFIX,emby.maying.club,direct
+HOST-SUFFIX,emby.mcwy.me,direct
+HOST-SUFFIX,emby.mdss.cloud,direct
+HOST-SUFFIX,emby.neko.edu.rs,direct
+HOST-SUFFIX,emby.nexitally.com,direct
+HOST-SUFFIX,emby.nyancat.net,direct
+HOST-SUFFIX,emby.ok.edu.hk,direct
+HOST-SUFFIX,emby.paoche.ooo,direct
+HOST-SUFFIX,emby.prprcloud.com,direct
+HOST-SUFFIX,emby.wtf,direct
+HOST-SUFFIX,emby.xeton.dev,direct
+HOST-SUFFIX,emby.ytoo.li,direct
+HOST-SUFFIX,embymv.tk,direct
+HOST-SUFFIX,embyplus.org,direct
+HOST-SUFFIX,embyserver.ga,direct
+HOST-SUFFIX,hinet.jmsooo.com,direct
+HOST-SUFFIX,imetyou.top,direct
+HOST-SUFFIX,jellyfin.asia,direct
+HOST-SUFFIX,jellyfin.xeton.dev,direct
+HOST-SUFFIX,line.emby.men,direct
+HOST-SUFFIX,mickeycloud.com,direct
+HOST-SUFFIX,movie.xeton.dev,direct
+HOST-SUFFIX,ntt1.jmsooo.com,direct
+HOST-SUFFIX,ohhhh.org,direct
+HOST-SUFFIX,peachmv.me,direct
+HOST-SUFFIX,pilipiliultra.com,direct
+HOST-SUFFIX,plusmedia.site,direct
+HOST-SUFFIX,poloemby.xyz,direct
+HOST-SUFFIX,pornemby.club,direct
+HOST-SUFFIX,servers.xeton.dev,direct
+HOST-SUFFIX,xmsl.org,direct
+HOST-KEYWORD,emby.wtf,direct
+HOST-KEYWORD,jmsooo,direct
+HOST-KEYWORD,odysseyplus,direct

@@ -1,0 +1,5 @@
+#!name=chxm1023 · 傲软抠图
+#!desc=2 条重写；复刻自 chxm1023/Rewrite/aoruan.js、arqjt.js，上游更新 2025-01-08；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/.*\.aoscdn\.com\/base\/vip\/client\/authorizations url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/aoruan.js
+^https?:\/\/.*\.(aoscdn\.com|apsapp\.cn) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/arqjt.js

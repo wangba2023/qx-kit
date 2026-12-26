@@ -1,0 +1,6 @@
+#!name=51CTO学堂 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, gg.51cto.com, reject
+host-suffix, gg2.51cto.com, reject
+host-suffix, gg3.51cto.com, reject

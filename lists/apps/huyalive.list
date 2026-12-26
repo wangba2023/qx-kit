@@ -1,0 +1,10 @@
+#!name=虎牙直播 分流（自动生成）
+#!desc=7 条，由 build_apps.py 生成
+
+host, business.msstatic.com, reject
+host, huyafile.msstatic.com, reject
+host, livewebbs2.msstatic.com, reject
+host, livewebbs2pcdn.msstatic.com, reject
+host, pp-cdnfile2pcdn.msstatic.com, reject
+host-suffix, 3dm.huya.com, reject
+host-suffix, v1d.szbdyd.com, reject

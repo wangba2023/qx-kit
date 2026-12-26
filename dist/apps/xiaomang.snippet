@@ -1,0 +1,9 @@
+#!name=小芒 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https://mgesq.api.mgtv.com/v2/user/center/icon url reject-dict
+^https?:\/\/mgesq\.api\.mgtv\.com\/search\/goods\/rank url reject-dict
+^https?:\/\/mgesq\.api\.mgtv\.com\/user\/center\/config url reject-dict
+^https?:\/\/mgesq\.api\.mgtv\.com\/v2\/goods\/guess_you_like url reject-dict
+^https://mgesq.api.mgtv.com/dsl/index.+ url script-response-body https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/xmApp.js

@@ -1,0 +1,17 @@
+#!name=高德地图 分流（自动生成）
+#!desc=14 条，由 build_apps.py 生成
+
+host, aboard.apilocate.amap.com, reject
+host, apiinit.amap.com, reject
+host, icloud-amap.com, reject
+host, logs.amap.com, reject
+host, optimus-ads.amap.com, reject
+host, optimus-ads.amap.com.w.alikunlun.com, reject
+host, u51.me, reject
+host-suffix, adiu.amap.com, reject
+host-suffix, dualstack-logs.amap.com, reject
+host-suffix, logs.amap.com, reject
+host-suffix, optimus-ads.amap.com, reject
+host-suffix, page.amap.com, reject
+host-suffix, shouji.sougou.com, reject
+host-suffix, u51.me, reject

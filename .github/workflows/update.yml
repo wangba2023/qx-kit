@@ -1,0 +1,107 @@
+name: 每日全量更新
+
+# 七个模块串成一条：广告 → 银行 → Soul → 滴滴 → 中国移动 → App 分片/脚本 → 汇总自检 → 一次提交。
+# 之前是七条独立 workflow，共用 qx-write 并发组，同一次 push 触发的次要 run 会被顶成
+# cancelled（shields 显示 failing）——每天几封失败邮件。合并后一次 checkout、一次提交。
+
+on:
+  schedule:
+    # 北京时间每天 02:20（GitHub cron 用 UTC）
+    - cron: "20 18 * * *"
+  workflow_dispatch:            # 支持手动点「Run workflow」
+  push:
+    paths:                      # 只认真正的输入；dist/ 绝不进来，否则 CI 自己的提交会自触发死循环
+      - "sources.list"
+      - "local/**"
+      - "scripts/**"
+      - "adblock/**"
+      - "special/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qx-write
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 装图标处理依赖
+        run: pip install --quiet pillow
+
+      # 一份缓存管住全部上游副本（cache/ 下的 vendor、bank-repos、soul、didi、china-mobile）
+      # 某个源临时挂了就回退到上次成功的内容
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: qx-cache-${{ hashFiles('sources.list') }}-${{ github.run_id }}
+          restore-keys: |
+            qx-cache-${{ hashFiles('sources.list') }}-
+            qx-cache-
+
+      - name: 全量构建
+        id: build
+        run: bash scripts/build_all.sh
+        env:
+          # build_icons.py 要列 Qure 的图标目录，走 API；带上 token 才不会被 60 次/小时限住
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 提交变更
+        env:
+          BUILD_CMD: "bash scripts/build_all.sh && python3 scripts/stamp_readme.py"
+          ADD_PATHS: "dist adblock data lists vendor docs docs/icons README.md"
+        run: |
+          python3 scripts/stamp_readme.py
+          bash scripts/ci_commit.sh \
+            dist/merged.snippet dist/filters.snippet dist/hostname.txt dist/merged.conf dist/report.md \
+            dist/bank.snippet dist/bank-filter.list dist/bank-direct.list dist/bank-rules.csv \
+            dist/bank-report.md dist/bank-report.json data/bank-hosts.txt \
+            lists/soul.list dist/soul.snippet data/soul-hosts.txt \
+            lists/didi.list dist/didi.snippet data/didi-hosts.txt \
+            lists/china-mobile.list dist/china-mobile.snippet data/china-mobile-hosts.txt \
+            dist/apps lists/apps dist/apps-index.json dist/apps-index.md data/apps-hosts.txt \
+            lists/xiaomao-adaway.list lists/xiaomao-xhs.list data/xiaomao-domains.txt \
+            dist/scripts dist/scripts-index.json dist/scripts-index.md data/scripts-hosts.txt \
+            vendor/chxm1023 data/chxm-hosts.txt lists/chxm-fake.list lists/chxm-fanqiead.list \
+            adblock/adblock-mini.list adblock/adblock-standard.list adblock/adblock-full.list \
+            adblock/adblock-keywords.list adblock/合并报告.md docs/icon-library.json
+
+      - name: 输出摘要
+        if: always()
+        run: |
+          {
+            echo "### 全量更新结果"
+            echo ""
+            echo "| 指标 | 数量 |"
+            echo "|---|---|"
+            echo "| App 分片 | $(ls dist/apps/*.snippet 2>/dev/null | wc -l) |"
+            echo "| App 脚本 | $(ls dist/scripts/*.snippet 2>/dev/null | wc -l) |"
+            echo "| 其中 chxm1023 | $(ls dist/scripts/chxm-*.snippet 2>/dev/null | wc -l) |"
+            echo "| MITM 主机名 | $(grep -o ',' dist/hostname.txt 2>/dev/null | wc -l) |"
+            echo "| 广告极简/标准/全量 | $(grep -vc '^#' adblock/adblock-mini.list 2>/dev/null || echo 0) / $(grep -vc '^#' adblock/adblock-standard.list 2>/dev/null || echo 0) / $(grep -vc '^#' adblock/adblock-full.list 2>/dev/null || echo 0) |"
+            echo ""
+            if [ -n "${FAILED_STEPS:-}" ]; then
+              echo "> [!WARNING]"
+              echo "> 以下模块本次没跑通：${FAILED_STEPS}（用的是上次的产物，其余模块已正常更新）"
+            else
+              echo "全部模块正常。"
+            fi
+            echo ""
+            echo "<details><summary>合并报告</summary>"
+            echo ""
+            echo '```'
+            sed -n '1,12p' dist/report.md 2>/dev/null || echo "无报告"
+            echo '```'
+            echo ""
+            echo "</details>"
+          } >> $GITHUB_STEP_SUMMARY

@@ -1,0 +1,8 @@
+#!name=春秋航空 去广告
+#!desc=4 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/gaia\.ch\.com\/ECProduct\/homePageRevision\/queryRecommendInfo url reject
+^https?:\/\/gaia\.ch\.com\/ECProduct\/popupWindow url reject
+^https?:\/\/gaia\.ch\.com\/ECPromotion\/appFlash url reject
+^https?:\/\/appmedia\.springairlines\.com\/cmsstatic\/.*\.gif url reject-img

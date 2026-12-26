@@ -1,0 +1,7 @@
+#!name=星途 starway 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/app\.chinahxzq\.com\.cn:9302\/starway-api\/ad url reject-dict
+^https?:\/\/app\.chinahxzq\.com\.cn:\d+\/starway-api\/ad url reject-dict
+^https?:\/\/app\.chinahxzq\.com\.cn\/starway\/adShow url reject-dict

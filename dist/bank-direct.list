@@ -1,0 +1,210 @@
+# 银行 App 直连分流（走 direct，不经代理）
+# 自动生成，勿手改 ｜ 用法：filter_remote 引用，或贴在 [filter_local] 最前面
+
+# ---- 上海农商银行 ----
+host-suffix, srcb.com, direct   # Moli-X
+# ---- 上海银行 ----
+host-suffix, bankofshanghai.com, direct   # Moli-X
+# ---- 中信银行 ----
+host-suffix, citicbank.com, direct   # Moli-X
+host-suffix, citicbank.com.cn, direct   # Moli-X
+host-suffix, ecitic.com, direct   # Moli-X
+# ---- 中国银行 ----
+host-suffix, bank-of-china.com, direct   # blackmatrix7
+host-suffix, bankofchina.com, direct   # blackmatrix7
+host-suffix, boc.cn, direct   # blackmatrix7
+host-suffix, bocamchina.com, direct   # blackmatrix7
+host-suffix, bocaviation.com, direct   # blackmatrix7
+host-suffix, boccfc.cc, direct   # blackmatrix7
+host-suffix, boccfc.cn, direct   # blackmatrix7
+host-suffix, bocfullertonbank.com, direct   # blackmatrix7
+host-suffix, bocgi.com, direct   # blackmatrix7
+host-suffix, bocgins.com, direct   # blackmatrix7
+host-suffix, bochk.com, direct   # blackmatrix7
+host-suffix, bochkonline.com, direct   # blackmatrix7
+host-suffix, bocichina.cn, direct   # blackmatrix7
+host-suffix, bocichina.com, direct   # blackmatrix7
+host-suffix, bocichina.com.cn, direct   # blackmatrix7
+host-suffix, bocifunds.cn, direct   # blackmatrix7
+host-suffix, bocifunds.com, direct   # blackmatrix7
+host-suffix, bocifunds.com.cn, direct   # blackmatrix7
+host-suffix, bocigroup.com, direct   # blackmatrix7
+host-suffix, bocim.com, direct   # blackmatrix7
+host-suffix, bocservices.com.cn, direct   # blackmatrix7
+host-suffix, ftcwifi.com, direct   # blackmatrix7
+# ---- 交通银行 ----
+host-suffix, 95559.com.cn, direct   # blackmatrix7
+host-suffix, 95559.sh.cn, direct   # blackmatrix7
+host-suffix, bankcomm.com, direct   # blackmatrix7
+host-suffix, bankcomm.com.au, direct   # blackmatrix7
+host-suffix, bankcomm.com.mo, direct   # blackmatrix7
+host-suffix, bankcomm.com.tw, direct   # blackmatrix7
+# ---- 众邦银行 ----
+host-suffix, z-bank.com, direct   # Moli-X
+# ---- 信用卡工具 ----
+host-suffix, u51.com, direct   # Moli-X
+# ---- 光大银行 ----
+host-suffix, cebbank.com, direct   # blackmatrix7
+host-suffix, ceblease.com, direct   # blackmatrix7
+host-suffix, eb-ind.com, direct   # blackmatrix7
+host-suffix, ebasset.com, direct   # blackmatrix7
+host-suffix, ebchina.com, direct   # blackmatrix7
+host-suffix, ebchinaintl.com, direct   # blackmatrix7
+host-suffix, ebf.com.cn, direct   # blackmatrix7
+host-suffix, ebfcn.com, direct   # blackmatrix7
+host-suffix, ebfortune.com, direct   # blackmatrix7
+host-suffix, ebscn-am.com, direct   # blackmatrix7
+host-suffix, ebscn.com, direct   # blackmatrix7
+host-suffix, ebtrust.com, direct   # blackmatrix7
+host-suffix, everbright.com, direct   # blackmatrix7
+host-suffix, secec.com, direct   # blackmatrix7
+host-suffix, sunlife-everbright.com, direct   # blackmatrix7
+# ---- 兴业银行 ----
+host-suffix, cibfintech.com, direct   # Moli-X
+# ---- 农业银行 ----
+host-suffix, 95599.cn, direct   # blackmatrix7
+host-suffix, abchina.com, direct   # blackmatrix7
+host-suffix, abchina.com.cn, direct   # zqzess
+host-suffix, bscabank.com, direct   # blackmatrix7
+host-suffix, openaboc.cn, direct   # blackmatrix7
+host-suffix, openaboc.com, direct   # blackmatrix7
+host-suffix, openaboc.com.cn, direct   # blackmatrix7
+# ---- 工商银行 ----
+host-suffix, 95588.com, direct   # blackmatrix7
+host-suffix, 95588.com.cn, direct   # blackmatrix7
+host-suffix, dccnet.com.cn, direct   # blackmatrix7
+host-suffix, icbc, direct   # blackmatrix7
+host-suffix, icbc-at.com, direct   # blackmatrix7
+host-suffix, icbc-cz.com, direct   # blackmatrix7
+host-suffix, icbc-ltd.com, direct   # blackmatrix7
+host-suffix, icbc-uk.com, direct   # blackmatrix7
+host-suffix, icbc-us.com, direct   # blackmatrix7
+host-suffix, icbc.ae, direct   # blackmatrix7
+host-suffix, icbc.be, direct   # blackmatrix7
+host-suffix, icbc.co.id, direct   # blackmatrix7
+host-suffix, icbc.co.jp, direct   # blackmatrix7
+host-suffix, icbc.co.kr, direct   # blackmatrix7
+host-suffix, icbc.co.nl, direct   # blackmatrix7
+host-suffix, icbc.com.au, direct   # blackmatrix7
+host-suffix, icbc.com.cn, direct   # blackmatrix7
+host-suffix, icbc.com.es, direct   # blackmatrix7
+host-suffix, icbc.com.kh, direct   # blackmatrix7
+host-suffix, icbc.com.kw, direct   # blackmatrix7
+host-suffix, icbc.com.la, direct   # blackmatrix7
+host-suffix, icbc.com.mm, direct   # blackmatrix7
+host-suffix, icbc.com.mo, direct   # blackmatrix7
+host-suffix, icbc.com.mx, direct   # blackmatrix7
+host-suffix, icbc.com.pe, direct   # blackmatrix7
+host-suffix, icbc.com.pk, direct   # blackmatrix7
+host-suffix, icbc.com.qa, direct   # blackmatrix7
+host-suffix, icbc.com.sg, direct   # blackmatrix7
+host-suffix, icbc.com.vn, direct   # blackmatrix7
+host-suffix, icbc.de, direct   # blackmatrix7
+host-suffix, icbc.eu, direct   # blackmatrix7
+host-suffix, icbc.lu, direct   # blackmatrix7
+host-suffix, icbcalmaty.kz, direct   # blackmatrix7
+host-suffix, icbcasia.com, direct   # blackmatrix7
+host-suffix, icbcbr.com.br, direct   # blackmatrix7
+host-suffix, icbccs.com.cn, direct   # blackmatrix7
+host-suffix, icbccstz.com.cn, direct   # blackmatrix7
+host-suffix, icbci.com.hk, direct   # blackmatrix7
+host-suffix, icbcina.com, direct   # blackmatrix7
+host-suffix, icbcindia.com, direct   # blackmatrix7
+host-suffix, icbcit.com, direct   # blackmatrix7
+host-suffix, icbclondon.com, direct   # blackmatrix7
+host-suffix, icbcmanila.com.cn, direct   # blackmatrix7
+host-suffix, icbcme.ae, direct   # blackmatrix7
+host-suffix, icbcmoscow.ru, direct   # blackmatrix7
+host-suffix, icbcmy.com, direct   # blackmatrix7
+host-suffix, icbcnz.com, direct   # blackmatrix7
+host-suffix, icbcpanama.com, direct   # blackmatrix7
+host-suffix, icbcparis.fr, direct   # blackmatrix7
+host-suffix, icbcpl.com, direct   # blackmatrix7
+host-suffix, icbcstandard.com, direct   # blackmatrix7
+host-suffix, icbcstandardbank.com, direct   # blackmatrix7
+host-suffix, icbcstandardresources.com, direct   # blackmatrix7
+host-suffix, icbcstandardsecurities.com, direct   # blackmatrix7
+host-suffix, icbcswiss.com, direct   # blackmatrix7
+host-suffix, icbcthai.com, direct   # blackmatrix7
+host-suffix, icbkfs.com, direct   # blackmatrix7
+host-suffix, icbkus.com, direct   # blackmatrix7
+# ---- 平安壹钱包 ----
+host-suffix, 1qianbao.com, direct   # Moli-X
+# ---- 广发银行 ----
+host-suffix, 95508.com, direct   # blackmatrix7
+host-suffix, cgbchina.cn, direct   # blackmatrix7
+host-suffix, cgbchina.com.cn, direct   # blackmatrix7
+host-suffix, gdb.com.cn, direct   # blackmatrix7
+# ---- 广州农商银行 ----
+host-suffix, grcbank.com, direct   # Moli-X
+# ---- 建设银行 ----
+host-suffix, ccb-life.com.cn, direct   # blackmatrix7
+host-suffix, ccb.cn, direct   # blackmatrix7
+host-suffix, ccb.com, direct   # blackmatrix7
+host-suffix, ccb.com.cn, direct   # blackmatrix7
+host-suffix, ccbcos.com, direct   # blackmatrix7
+host-suffix, ccbfund.cn, direct   # blackmatrix7
+host-suffix, ccbfund.com, direct   # blackmatrix7
+host-suffix, ccbfund.com.cn, direct   # blackmatrix7
+host-suffix, ccbfutures.cn, direct   # blackmatrix7
+host-suffix, ccbfutures.com, direct   # blackmatrix7
+host-suffix, ccbhome.cn, direct   # blackmatrix7
+host-suffix, ccbhome.net, direct   # blackmatrix7
+host-suffix, ccbintl.com.hk, direct   # blackmatrix7
+host-suffix, ccbleasing.com, direct   # blackmatrix7
+host-suffix, ccblife-test.com.cn, direct   # blackmatrix7
+host-suffix, ccbseoul.com, direct   # blackmatrix7
+host-suffix, ccbtrust.com.cn, direct   # blackmatrix7
+host-suffix, ccbxt.com, direct   # blackmatrix7
+# ---- 招商银行 ----
+host-suffix, 8008205555.cn, direct   # blackmatrix7
+host-suffix, 8008205555.com, direct   # blackmatrix7
+host-suffix, bbf.org.cn, direct   # blackmatrix7
+host-suffix, bjsbnet.com, direct   # blackmatrix7
+host-suffix, chndoi.cn, direct   # blackmatrix7
+host-suffix, chndoi.com, direct   # blackmatrix7
+host-suffix, chndoi.com.cn, direct   # blackmatrix7
+host-suffix, chndoi.net, direct   # blackmatrix7
+host-suffix, chndoi.org, direct   # blackmatrix7
+host-suffix, cignacmb-ipmi.com, direct   # blackmatrix7
+host-suffix, cignacmb.com, direct   # blackmatrix7
+host-suffix, cignacmbamc.com, direct   # blackmatrix7
+host-suffix, cmb-leasing.com, direct   # blackmatrix7
+host-suffix, cmbchina.biz, direct   # blackmatrix7
+host-suffix, cmbchina.cn, direct   # blackmatrix7
+host-suffix, cmbchina.com, direct   # blackmatrix7
+host-suffix, cmbi.com.hk, direct   # blackmatrix7
+host-suffix, cmbimg.cn, direct   # blackmatrix7
+host-suffix, cmbimg.com, direct   # blackmatrix7
+host-suffix, cmbt.cn, direct   # blackmatrix7
+host-suffix, cmbuat.com, direct   # blackmatrix7
+host-suffix, cmburl.cn, direct   # blackmatrix7
+host-suffix, cmbwinglungbank.com, direct   # blackmatrix7
+host-suffix, cmf.biz, direct   # blackmatrix7
+host-suffix, cmf.ltd, direct   # blackmatrix7
+host-suffix, cmfchina.com, direct   # blackmatrix7
+host-suffix, cmfunds.cn, direct   # blackmatrix7
+host-suffix, cnki.net, direct   # blackmatrix7
+host-suffix, cnkidoi.cn, direct   # blackmatrix7
+host-suffix, cnkidoi.com, direct   # blackmatrix7
+host-suffix, cnkidoi.net, direct   # blackmatrix7
+host-suffix, cnkidoi.org, direct   # blackmatrix7
+host-suffix, test-cignacmb.com, direct   # blackmatrix7
+host-suffix, wuxizazhi.cn, direct   # blackmatrix7
+host-suffix, wuxizazhi.com, direct   # blackmatrix7
+host-suffix, wuxizazhi.com.cn, direct   # blackmatrix7
+host-suffix, wuxizazhi.net, direct   # blackmatrix7
+host-suffix, wuxizazhi.net.cn, direct   # blackmatrix7
+# ---- 浙商银行 ----
+host-suffix, czbank.com, direct   # Moli-X
+# ---- 浦发银行 ----
+host-suffix, spdbh5.com, direct   # Moli-X
+host-suffix, spdbuser.com, direct   # Moli-X
+# ---- 邮储银行 ----
+host-suffix, 95580.net, direct   # blackmatrix7
+host-suffix, psbc.com, direct   # blackmatrix7
+host-suffix, psbcoa.com.cn, direct   # blackmatrix7
+# ---- 银联 ----
+host-suffix, 95516.com, direct   # Moli-X
+host-suffix, unionpay.com, direct   # Moli-X
+host-suffix, unionpayintl.com, direct   # Moli-X

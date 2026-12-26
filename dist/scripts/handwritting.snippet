@@ -1,0 +1,4 @@
+#!name=HandWritting
+#!desc=1 条脚本重写；来自 XiaoMao QxScript（adapt/stash），由 build_xm_scripts.py 转换
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效，和 reject 型去广告分片是两回事
+^https:\/\/api\.(revenuecat|rc-backup)\.com\/v1\/(subscribers|receipts) url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hw.js

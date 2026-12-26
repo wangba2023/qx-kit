@@ -1,0 +1,10 @@
+#!name=全球购骑士卡 去广告
+#!desc=6 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/facade-api\.black-unique\.com\/advertise\/v1\/get\?.* url reject-dict
+^https?:\/\/facade-api\.black-unique\.com\/advertise\/v1\/get\?cityId=102923&positions=mine_popup url reject-dict
+^https?:\/\/facade-api\.black-unique\.com\/advertise\/v\d\/get\?.* url reject-dict
+^https?:\/\/facade-api\.black-unique\.com\/app\/v1\/startScreen\?.* url reject-dict
+^https?:\/\/facade-api\.black-unique\.com\/app\/v1\/startScreen\?cityId=102923&channelId=0&width=1170&height=2532 url reject-dict
+^https?:\/\/facade-api\.black-unique\.com\/app\/v\d\/startScreen\?.* url reject-dict

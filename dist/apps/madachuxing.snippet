@@ -1,0 +1,8 @@
+#!name=马达出行 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ebk\.17u\.cn\/tctrafficappversionadmin\/api\/getLatestVersionApp url reject-dict
+^https?:\/\/mada-travel\.17u\.cn\/mdapi\/config\/ads url reject-dict
+^https?:\/\/mada-travel\.17u\.cn\/mdapi\/config\/mine url reject-dict
+^https?:\/\/mada-travel\.17u\.cn\/mdapi\/config\/tabAct url reject-dict

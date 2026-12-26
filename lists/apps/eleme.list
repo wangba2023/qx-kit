@@ -1,0 +1,8 @@
+#!name=饿了么 分流（自动生成）
+#!desc=5 条，由 build_apps.py 生成
+
+host-suffix, app-monitor.ele.me, reject
+host-suffix, client-api.ele.me, reject
+host-suffix, grand.ele.me, reject
+host-suffix, mobile-pubt.ele.me, reject
+host-suffix, newton-api.ele.me, reject

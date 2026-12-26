@@ -1,0 +1,21 @@
+#!name=百度输入法 去广告
+#!desc=17 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/mime\.baidu\.com\/v5\/activity\/advertisementnonrealtime url reject
+^https?:\/\/mime\.baidu\.com\/v5\/hotpatch\/check\?hotpatch url reject
+^https?:\/\/mime\.baidu\.com\/v5\/start_screen_ads\/list url reject
+^https?:\/\/mime\.baidu\.com\/v\d\/activity\/advertisementnonrealtime url reject
+^https?:\/\/mime\.baidu\.com\/v\d\/hotpatch\/check\?hotpatch url reject
+^https?:\/\/mime\.baidu\.com\/v\d\/start_screen_ads\/list url reject
+^https?:\/\/r6\.mo\.baidu\.com\/res\/file/advertisement\/files\/.+\.jpg url reject
+^https?:\/\/res\.mi\.baidu\.com\/imeres\/ime-res\/advertisement\/files\/.+\.jpg url reject
+^https?:\/\/mbd\.baidu\.com\/ccs\/v1\/start\/confsync\?appname=baidu_input url reject-dict
+^https?:\/\/mbd\.baidu\.com\/ccs\/v\d\/start\/confsync\?appname=baidu_input url reject-dict
+^https?:\/\/mime\.baidu\.com\/commer\/pocket_api\/enterprise_list url reject-dict
+^https?:\/\/mime\.baidu\.com\/sapi\/v1\/circle\/joinedlist url reject-dict
+^https?:\/\/mime\.baidu\.com\/sapi\/v1\/lccorpus\/(applist|pannellist) url reject-dict
+^https?:\/\/mime\.baidu\.com\/sapi\/v\d\/circle\/joinedlist url reject-dict
+^https?:\/\/mime\.baidu\.com\/sapi\/v\d\/lccorpus\/(applist|pannellist) url reject-dict
+^https?:\/\/mime\.baidu\.com\/v5\/start_screen_ads/list url reject-dict
+^https?:\/\/mime\.baidu\.com\/v\d\/start_screen_ads/list url reject-dict

@@ -1,0 +1,7 @@
+#!name=逆向分析工具链（4 合 1）
+#!desc=4 条脚本重写；来自 XiaoMao QxScript（adapt/stash），由 build_xm_scripts.py 转换
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效，和 reject 型去广告分片是两回事
+^https?:\/\/ url script-request-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sign_lab.js
+^https?:\/\/ url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/resp_inspector.js
+^https?:\/\/ url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js
+^https?:\/\/ url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/vip_patch.js

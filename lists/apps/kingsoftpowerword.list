@@ -1,0 +1,11 @@
+#!name=金山词霸 分流（自动生成）
+#!desc=8 条，由 build_apps.py 生成
+
+host, ad-stat.ksosoft.com, reject
+host, counter.kingsoft.com, reject
+host, counter.ksosoft.com, reject
+host, img.auction-ads.wpscdn.cn, reject
+host, minfo.wps.cn, reject
+host, mobad.ijinshan.com, reject
+host, ups.ksmobile.net, reject
+host, ws.ksmobile.net, reject

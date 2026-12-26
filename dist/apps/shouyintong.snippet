@@ -1,0 +1,9 @@
+#!name=收银通商户端 去广告
+#!desc=5 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/m\.fqfin\.cn\/cls\/leshuapay\/preCredit\.json$ url reject-dict
+^https?:\/\/syt\.leshuazf\.com\/merchant\/merchant\/getBannerConfig$ url reject-dict
+^https?:\/\/syt\.leshuazf\.com\/merchant\/merchant\/showOpenScreenAd$ url reject-dict
+^https?:\/\/syt\.leshuazf\.com\/merchant\/messageCenter\/stationLetterList$ url reject-dict
+^https?:\/\/syt\.leshuazf\.com\/merchant\/popup\/getPopupInfo$ url reject-dict

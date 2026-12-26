@@ -1,0 +1,9 @@
+#!name=小蚕霸王餐 去广告
+#!desc=5 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/gw\.xiaocantech\.com\/g\/pa url reject-dict
+^https?:\/\/sdk\.1rtb\.net\/sdk\/req_ad\? url reject-dict
+^https?:\/\/web2\.realtech-inc\.com\/oss\/xc-app-assets\/configs\/common\/theme url reject-dict
+^https?:\/\/web2\.realtech-inc\.com\/oss\/xc-app-assets\/configs\/common\/theme\.json url reject-dict
+^https?:\/\/zlsdk\.1rtb\.net\/sdk\/req_ad url reject-dict

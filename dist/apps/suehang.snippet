@@ -1,0 +1,10 @@
+#!name=苏e行 去广告
+#!desc=6 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.bwton\.com\/bas\/ad url reject-200
+^https?:\/\/ad\.shunchangzhixing\.com\/getAd url reject-dict
+^https?:\/\/api\.bwton\.com\/bff\/app\/h5\/v1\/station\/goods url reject-dict
+^https?:\/\/api\.bwton\.com\/bff\/app\/h5\/v\d\/station\/goods url reject-dict
+^https?:\/\/api\.bwton\.com\/bff\/app\/index\/goods url reject-dict
+^https?:\/\/api\.bwton\.com\/bff\/app\/index\/recommend url reject-dict

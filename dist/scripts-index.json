@@ -1,0 +1,8123 @@
+{
+ "count": 892,
+ "generated": "2026-12-26 19:37",
+ "items": [
+  {
+   "slug": "chxm-zhuishushenqi",
+   "name": "追书神器",
+   "rules": 10,
+   "hosts": 10,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhuishushenqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhuishushenqi.js",
+   "date": "2024-05-12",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-kwyy",
+   "name": "酷我音乐",
+   "rules": 7,
+   "hosts": 3,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-kwyy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/kwyy.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-fuli",
+   "name": "fuli",
+   "rules": 6,
+   "hosts": 4,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fuli.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fuli.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-fileball",
+   "name": "Fileball",
+   "rules": 4,
+   "hosts": 3,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fileball.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fileball.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "reversetools",
+   "name": "逆向分析工具链（4 合 1）",
+   "rules": 4,
+   "hosts": 0,
+   "src": "XiaoMao",
+   "file": "dist/scripts/reversetools.snippet"
+  },
+  {
+   "slug": "chxm-cloudfront",
+   "name": "FT中文网",
+   "rules": 3,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-cloudfront.snippet",
+   "vendor": "vendor/chxm1023/rewrite/FT.js、vendor/chxm1023/rewrite/cloudfront.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-caiyuntianqi",
+   "name": "彩云天气-净化/解锁SVIP",
+   "rules": 3,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-caiyuntianqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/caiyuntianqi.js",
+   "date": "2024-09-28",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-context",
+   "name": "Context",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-context.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Context.js",
+   "date": "2025-08-13",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-dayone",
+   "name": "DayOne",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dayone.snippet",
+   "vendor": "vendor/chxm1023/rewrite/DayOne.js",
+   "date": "2026-05-14",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-linearitycurve",
+   "name": "LinearityCurve",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-linearitycurve.snippet",
+   "vendor": "vendor/chxm1023/rewrite/LinearityCurve.js",
+   "date": "2026-02-02",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-mixgram",
+   "name": "Mixgram",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mixgram.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Mixgram.js",
+   "date": "2026-01-26",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-moneythings",
+   "name": "MoneyThings-记账",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-moneythings.snippet",
+   "vendor": "vendor/chxm1023/rewrite/MoneyThings.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-reheji",
+   "name": "Revenuecat系列解锁合集",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-reheji.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Reheji.js",
+   "date": "2026-12-15",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-smartgym",
+   "name": "SmartGym",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-smartgym.snippet",
+   "vendor": "vendor/chxm1023/rewrite/SmartGym.js",
+   "date": "2025-03-14",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-tripsy-248",
+   "name": "Tripsy-旅行规划者",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tripsy-248.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Tripsy.js、vendor/chxm1023/rewrite/tripsy.js",
+   "date": "2025-03-20",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-iscreenfz",
+   "name": "iScreen-小组件-辅助解锁",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-iscreenfz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/iscreenfz.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-zyyad",
+   "name": "zyyad",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zyyad.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zyyad.js",
+   "date": "2026-07-11",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-arqjt",
+   "name": "傲软抠图",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-arqjt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/aoruan.js、vendor/chxm1023/rewrite/arqjt.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-dualsub",
+   "name": "媒体流字幕翻译",
+   "rules": 2,
+   "hosts": 12,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dualsub.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Dualsub.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-caiyun",
+   "name": "彩云天气/彩云天气Pro",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-caiyun.snippet",
+   "vendor": "vendor/chxm1023/rewrite/caiyun.js",
+   "date": "2024-02-07",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "caiyunweather",
+   "name": "彩云天气Svip+彩云天气prosv…",
+   "rules": 2,
+   "hosts": 7,
+   "src": "XiaoMao",
+   "file": "dist/scripts/caiyunweather.snippet"
+  },
+  {
+   "slug": "kuaidui",
+   "name": "快对会员+pdf捕获+图片捕获",
+   "rules": 2,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kuaidui.snippet"
+  },
+  {
+   "slug": "chxm-duitang",
+   "name": "推糖-壁纸头像美图社区",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-duitang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/duitang.js、vendor/chxm1023/rewrite/duitang2.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-zhinengzhushou",
+   "name": "智能助手",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhinengzhushou.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhinengzhushou.js",
+   "date": "2023-12-14",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xcx-hmqsy",
+   "name": "海绵去水印/功夫去水印",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xcx-hmqsy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xcx/hmqsy.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-lanjiyin",
+   "name": "蓝基因-解锁付费功能",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lanjiyin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/lanjiyin.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "yanju",
+   "name": "言橘 解锁AD内容 增加图片链接捕获",
+   "rules": 2,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yanju.snippet"
+  },
+  {
+   "slug": "sdxjc",
+   "name": "闪动星剧场",
+   "rules": 2,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sdxjc.snippet"
+  },
+  {
+   "slug": "chxm-yglwy",
+   "name": "阳光老挝语",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yglwy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gylwy.js、vendor/chxm1023/rewrite/yglwy.js",
+   "date": "2024-07-07",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "alisignreward",
+   "name": "阿里云盘签到+奖励领取",
+   "rules": 2,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/alisignreward.snippet"
+  },
+  {
+   "slug": "chxm-liangjihui",
+   "name": "靓机汇(APP+小程序)",
+   "rules": 2,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-liangjihui.snippet",
+   "vendor": "vendor/chxm1023/rewrite/liangjihui.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-fk-txj",
+   "name": "饭卡 - 记录饮食热量卡路里",
+   "rules": 2,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fk-txj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fk_txj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-13geapp",
+   "name": "13个APP解锁全家桶",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-13geapp.snippet",
+   "vendor": "vendor/chxm1023/rewrite/13geapp.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-yueqi",
+   "name": "17个App合集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yueqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yueqi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "1blocker",
+   "name": "1Blocker尊享版终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/1blocker.snippet"
+  },
+  {
+   "slug": "chxm-360xj",
+   "name": "360相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-360xj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/360xj.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-scanner",
+   "name": "3D Scanner-绘制/测量平面图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-scanner.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Scanner.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "3dmeditation",
+   "name": "3DMeditation",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/3dmeditation.snippet"
+  },
+  {
+   "slug": "7minuteworkout",
+   "name": "7MinuteWorkout pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/7minuteworkout.snippet"
+  },
+  {
+   "slug": "chxm-artgo",
+   "name": "ARTGO 个性水印",
+   "rules": 1,
+   "hosts": 0,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-artgo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/artgo.js",
+   "date": "2025-03-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "accountit",
+   "name": "Accountit",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/accountit.snippet"
+  },
+  {
+   "slug": "chxm-adguard",
+   "name": "AdGuard-Safari浏览器扩展",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-adguard.snippet",
+   "vendor": "vendor/chxm1023/rewrite/AdGuard.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "adapt",
+   "name": "Adapt Standard",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/adapt.snippet"
+  },
+  {
+   "slug": "chxm-adapty",
+   "name": "Adapty-合集",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-adapty.snippet",
+   "vendor": "vendor/chxm1023/rewrite/adapty.js",
+   "date": "2026-11-21",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "aesthetics",
+   "name": "Aesthetics premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aesthetics.snippet"
+  },
+  {
+   "slug": "chxm-agenda",
+   "name": "Agenda-当笔记遇见日历",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-agenda.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Agenda.js",
+   "date": "2025-01-11",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "agenda",
+   "name": "Agenda会员权限",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/agenda.snippet"
+  },
+  {
+   "slug": "chxm-artify",
+   "name": "Ai-Artify",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-artify.snippet",
+   "vendor": "vendor/chxm1023/rewrite/artify.js",
+   "date": "2024-02-01",
+   "author": "@David_Hex01"
+  },
+  {
+   "slug": "aibot",
+   "name": "AiBot premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aibot.snippet"
+  },
+  {
+   "slug": "aifill",
+   "name": "AiFill Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aifill.snippet"
+  },
+  {
+   "slug": "aifitnesscoach",
+   "name": "AiFitnessCoach",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aifitnesscoach.snippet"
+  },
+  {
+   "slug": "ainotes",
+   "name": "AiNotes pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ainotes.snippet"
+  },
+  {
+   "slug": "aispeech",
+   "name": "AiSpeech plus",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aispeech.snippet"
+  },
+  {
+   "slug": "aistampidentifier",
+   "name": "AiStampIdentifier",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aistampidentifier.snippet"
+  },
+  {
+   "slug": "aimly",
+   "name": "Aimly pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aimly.snippet"
+  },
+  {
+   "slug": "airearbuds",
+   "name": "AirEarbuds premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/airearbuds.snippet"
+  },
+  {
+   "slug": "chxm-airdroid",
+   "name": "Airdroid Cast-无线投屏助手",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-airdroid.snippet",
+   "vendor": "vendor/chxm1023/rewrite/airdroid.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "aisten",
+   "name": "Aisten 永久pro订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aisten.snippet"
+  },
+  {
+   "slug": "alfredcamera",
+   "name": "AlfredCamera premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/alfredcamera.snippet"
+  },
+  {
+   "slug": "chxm-aliya",
+   "name": "Aliya",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-aliya.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Aliya.js",
+   "date": "2026-09-04",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "allareameasurement",
+   "name": "AllAreaMeasurement lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/allareameasurement.snippet"
+  },
+  {
+   "slug": "allmybatteries",
+   "name": "AllMyBatteries个人永久订阅解锁 ipad iphone m…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/allmybatteries.snippet"
+  },
+  {
+   "slug": "amiiboguide",
+   "name": "AmiiboGuide pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/amiiboguide.snippet"
+  },
+  {
+   "slug": "animecalendar",
+   "name": "AnimeCalendar pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/animecalendar.snippet"
+  },
+  {
+   "slug": "aphrodite",
+   "name": "Aphrodite Pro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/aphrodite.snippet"
+  },
+  {
+   "slug": "apollo",
+   "name": "Apollo Pro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/apollo.snippet"
+  },
+  {
+   "slug": "appblocker",
+   "name": "AppBlocker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/appblocker.snippet"
+  },
+  {
+   "slug": "appraven",
+   "name": "AppRaven 解锁会员权限 内购限免嘎",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/appraven.snippet"
+  },
+  {
+   "slug": "appspree",
+   "name": "Appspree 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/appspree.snippet"
+  },
+  {
+   "slug": "atomic",
+   "name": "Atomic lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/atomic.snippet"
+  },
+  {
+   "slug": "audioconverter",
+   "name": "AudioConverter",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/audioconverter.snippet"
+  },
+  {
+   "slug": "audioextractor",
+   "name": "AudioExtractor",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/audioextractor.snippet"
+  },
+  {
+   "slug": "auditman",
+   "name": "Auditman pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/auditman.snippet"
+  },
+  {
+   "slug": "auroraforecast",
+   "name": "AuroraForecast",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/auroraforecast.snippet"
+  },
+  {
+   "slug": "authenticator2",
+   "name": "Authenticator lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/authenticator2.snippet"
+  },
+  {
+   "slug": "authenticator3",
+   "name": "Authenticator lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/authenticator3.snippet"
+  },
+  {
+   "slug": "authenticator",
+   "name": "AuthenticatorPro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/authenticator.snippet"
+  },
+  {
+   "slug": "kaji",
+   "name": "B612咔叽相机vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kaji.snippet"
+  },
+  {
+   "slug": "bhpro",
+   "name": "BH Pro 解锁调研Go数据解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bhpro.snippet"
+  },
+  {
+   "slug": "babycare",
+   "name": "BabyCare",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/babycare.snippet"
+  },
+  {
+   "slug": "barometer",
+   "name": "Barometer",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/barometer.snippet"
+  },
+  {
+   "slug": "beast",
+   "name": "Beast",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/beast.snippet"
+  },
+  {
+   "slug": "billshare",
+   "name": "BillShare pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/billshare.snippet"
+  },
+  {
+   "slug": "billstobudget",
+   "name": "BillsToBudget",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/billstobudget.snippet"
+  },
+  {
+   "slug": "birthdays",
+   "name": "Birthdays pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/birthdays.snippet"
+  },
+  {
+   "slug": "blackout",
+   "name": "Blackout premium终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/blackout.snippet"
+  },
+  {
+   "slug": "blank",
+   "name": "Blank",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/blank.snippet"
+  },
+  {
+   "slug": "bloodpressure",
+   "name": "BloodPressure",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bloodpressure.snippet"
+  },
+  {
+   "slug": "bloodpressure2",
+   "name": "BloodPressure",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bloodpressure2.snippet"
+  },
+  {
+   "slug": "bluescan",
+   "name": "BlueScan",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bluescan.snippet"
+  },
+  {
+   "slug": "chxm-boom",
+   "name": "Boom",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-boom.snippet",
+   "vendor": "vendor/chxm1023/rewrite/boom.js",
+   "date": "2023-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-boring",
+   "name": "Boring Day 壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-boring.snippet",
+   "vendor": "vendor/chxm1023/rewrite/boring.js",
+   "date": "2025-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "bossai",
+   "name": "BossAI lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bossai.snippet"
+  },
+  {
+   "slug": "bowlingmate",
+   "name": "Bowlingmate pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bowlingmate.snippet"
+  },
+  {
+   "slug": "boxingtimer",
+   "name": "BoxingTimer",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/boxingtimer.snippet"
+  },
+  {
+   "slug": "boymath",
+   "name": "BoyMath pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/boymath.snippet"
+  },
+  {
+   "slug": "bridekit",
+   "name": "BrideKit pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bridekit.snippet"
+  },
+  {
+   "slug": "brink",
+   "name": "Brink pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/brink.snippet"
+  },
+  {
+   "slug": "broomcleaner",
+   "name": "BroomCleaner Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/broomcleaner.snippet"
+  },
+  {
+   "slug": "bubblelevel",
+   "name": "BubbleLevel",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bubblelevel.snippet"
+  },
+  {
+   "slug": "budgetflow",
+   "name": "Budget Flow 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/budgetflow.snippet"
+  },
+  {
+   "slug": "budget",
+   "name": "Budget pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/budget.snippet"
+  },
+  {
+   "slug": "budgetify",
+   "name": "Budgetify Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/budgetify.snippet"
+  },
+  {
+   "slug": "buoywatch",
+   "name": "Buoywatch pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/buoywatch.snippet"
+  },
+  {
+   "slug": "ctrl",
+   "name": "CTRL TV Remote Smart Control Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ctrl.snippet"
+  },
+  {
+   "slug": "chxm-calendars-103",
+   "name": "Calendars 日历/计划",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-calendars-103.snippet",
+   "vendor": "vendor/chxm1023/rewrite/calendars.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-calendars",
+   "name": "Calendars-井井有条日历",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-calendars.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Calendars.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "calmbabysleep",
+   "name": "CalmBabySleep",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/calmbabysleep.snippet"
+  },
+  {
+   "slug": "calorimeter",
+   "name": "Calorimeter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/calorimeter.snippet"
+  },
+  {
+   "slug": "capymood",
+   "name": "CapyMood 永久会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/capymood.snippet"
+  },
+  {
+   "slug": "carai",
+   "name": "CarAI pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/carai.snippet"
+  },
+  {
+   "slug": "cardashboard",
+   "name": "CarDashboard pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cardashboard.snippet"
+  },
+  {
+   "slug": "carbcounter",
+   "name": "CarbCounter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/carbcounter.snippet"
+  },
+  {
+   "slug": "chxm-cardify",
+   "name": "Cardify",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-cardify.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Cardify.js",
+   "date": "2026-07-31",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "catidentifier",
+   "name": "CatIdentifier",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/catidentifier.snippet"
+  },
+  {
+   "slug": "charge",
+   "name": "Charge",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/charge.snippet"
+  },
+  {
+   "slug": "charger",
+   "name": "Charger",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/charger.snippet"
+  },
+  {
+   "slug": "checklist",
+   "name": "CheckList pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/checklist.snippet"
+  },
+  {
+   "slug": "citygeoguesser",
+   "name": "CityGeoGuesser Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/citygeoguesser.snippet"
+  },
+  {
+   "slug": "cleancut",
+   "name": "CleanCut pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cleancut.snippet"
+  },
+  {
+   "slug": "cleanly",
+   "name": "Cleanly pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cleanly.snippet"
+  },
+  {
+   "slug": "clipyboard",
+   "name": "ClipyBoard",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/clipyboard.snippet"
+  },
+  {
+   "slug": "clockin",
+   "name": "ClockIn pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/clockin.snippet"
+  },
+  {
+   "slug": "cobweb",
+   "name": "Cobweb pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cobweb.snippet"
+  },
+  {
+   "slug": "codescanner",
+   "name": "CodeScanner pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/codescanner.snippet"
+  },
+  {
+   "slug": "chxm-collart",
+   "name": "Collart",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-collart.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Collart.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "coloridentifier",
+   "name": "ColorIdentifier",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/coloridentifier.snippet"
+  },
+  {
+   "slug": "chromephoto",
+   "name": "Coloroid pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/chromephoto.snippet"
+  },
+  {
+   "slug": "consumable",
+   "name": "Consumable",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/consumable.snippet"
+  },
+  {
+   "slug": "contact",
+   "name": "Contact pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/contact.snippet"
+  },
+  {
+   "slug": "cookai",
+   "name": "CookAI premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cookai.snippet"
+  },
+  {
+   "slug": "chxm-cookiejz",
+   "name": "Cookie-记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-cookiejz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Cookiejz.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "coolz",
+   "name": "Coolz pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/coolz.snippet"
+  },
+  {
+   "slug": "copied",
+   "name": "Copied pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/copied.snippet"
+  },
+  {
+   "slug": "countdownwigdet",
+   "name": "CountDownWigdet",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/countdownwigdet.snippet"
+  },
+  {
+   "slug": "countdowtimer",
+   "name": "CountdowTimer pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/countdowtimer.snippet"
+  },
+  {
+   "slug": "counter",
+   "name": "Counter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/counter.snippet"
+  },
+  {
+   "slug": "countrybeen",
+   "name": "CountryBeen pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/countrybeen.snippet"
+  },
+  {
+   "slug": "chxm-craft",
+   "name": "Craft-文件笔记编辑器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-craft.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Craft.js",
+   "date": "2024-10-15",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "creativit",
+   "name": "Creativit",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/creativit.snippet"
+  },
+  {
+   "slug": "cryptopro",
+   "name": "CryptoPro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cryptopro.snippet"
+  },
+  {
+   "slug": "chxm-cb",
+   "name": "Cubox-收藏阅读",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-cb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Cb.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "currency",
+   "name": "Currency Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/currency.snippet"
+  },
+  {
+   "slug": "currencyconverter",
+   "name": "CurrencyConverter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/currencyconverter.snippet"
+  },
+  {
+   "slug": "chxm-dailyart",
+   "name": "DailyArt(每日艺术)",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dailyart.snippet",
+   "vendor": "vendor/chxm1023/rewrite/DailyArt.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "dailyart",
+   "name": "DailyArt年度赞助人",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dailyart.snippet"
+  },
+  {
+   "slug": "dailytodolist",
+   "name": "DailyToDoList premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dailytodolist.snippet"
+  },
+  {
+   "slug": "dailywallpaper",
+   "name": "DailyWallpaper",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dailywallpaper.snippet"
+  },
+  {
+   "slug": "daisyfaceyoga",
+   "name": "DaisyFaceYoga premium",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/daisyfaceyoga.snippet"
+  },
+  {
+   "slug": "dayful",
+   "name": "DayFul pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dayful.snippet"
+  },
+  {
+   "slug": "daylight",
+   "name": "DayLight",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/daylight.snippet"
+  },
+  {
+   "slug": "chxm-daymore",
+   "name": "DayMore-时尚日记本",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-daymore.snippet",
+   "vendor": "vendor/chxm1023/rewrite/daymore.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "daylog",
+   "name": "Daylog",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/daylog.snippet"
+  },
+  {
+   "slug": "dayssince",
+   "name": "DaysSince 终身会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dayssince.snippet"
+  },
+  {
+   "slug": "chxm-deepfaker",
+   "name": "DeepFaker",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-deepfaker.snippet",
+   "vendor": "vendor/chxm1023/rewrite/DeepFaker.js",
+   "date": "2023-11-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-diarly",
+   "name": "Diarly",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-diarly.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Diarly.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "dietpal",
+   "name": "DietPal",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dietpal.snippet"
+  },
+  {
+   "slug": "docviewer",
+   "name": "DocViewer",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/docviewer.snippet"
+  },
+  {
+   "slug": "documa",
+   "name": "Documa Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/documa.snippet"
+  },
+  {
+   "slug": "doneit",
+   "name": "Doneit",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/doneit.snippet"
+  },
+  {
+   "slug": "dopewallpapers",
+   "name": "DopeWallpapers",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dopewallpapers.snippet"
+  },
+  {
+   "slug": "chxm-drafts",
+   "name": "Drafts",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-drafts.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Drafts.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "drainn",
+   "name": "Drainn pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/drainn.snippet"
+  },
+  {
+   "slug": "dressika",
+   "name": "Dressika premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dressika.snippet"
+  },
+  {
+   "slug": "drinkally",
+   "name": "Drinkally pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/drinkally.snippet"
+  },
+  {
+   "slug": "drops",
+   "name": "Drops premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/drops.snippet"
+  },
+  {
+   "slug": "duplete",
+   "name": "Duplete Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/duplete.snippet"
+  },
+  {
+   "slug": "efhello",
+   "name": "EF Hello Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/efhello.snippet"
+  },
+  {
+   "slug": "chxm-elsa",
+   "name": "ELSA Speak",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-elsa.snippet",
+   "vendor": "vendor/chxm1023/rewrite/elsa.js",
+   "date": "2024-11-16",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "easyfast",
+   "name": "EasyFast pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/easyfast.snippet"
+  },
+  {
+   "slug": "echo",
+   "name": "Echo",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/echo.snippet"
+  },
+  {
+   "slug": "emojigenerator",
+   "name": "EmojiGenerator",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/emojigenerator.snippet"
+  },
+  {
+   "slug": "emphasis",
+   "name": "Emphasis pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/emphasis.snippet"
+  },
+  {
+   "slug": "encryptor",
+   "name": "Encryptor pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/encryptor.snippet"
+  },
+  {
+   "slug": "chxm-endel",
+   "name": "Endel",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-endel.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Endel.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "englishchecker",
+   "name": "EnglishChecker",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/englishchecker.snippet"
+  },
+  {
+   "slug": "envelopes",
+   "name": "Envelopes",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/envelopes.snippet"
+  },
+  {
+   "slug": "epic",
+   "name": "Epic",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/epic.snippet"
+  },
+  {
+   "slug": "estimateinvocie",
+   "name": "EstimateInvocie pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/estimateinvocie.snippet"
+  },
+  {
+   "slug": "chxm-everyday",
+   "name": "Everyday-习惯养成",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-everyday.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Everyday.js",
+   "date": "2025-01-24",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "exifiptc",
+   "name": "Exif Metadata Editor & IPTC PRO",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/exifiptc.snippet"
+  },
+  {
+   "slug": "expensereport",
+   "name": "ExpenseReport pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/expensereport.snippet"
+  },
+  {
+   "slug": "expenses",
+   "name": "Expenses lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/expenses.snippet"
+  },
+  {
+   "slug": "expensesmanager",
+   "name": "ExpensesManager pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/expensesmanager.snippet"
+  },
+  {
+   "slug": "ezicode",
+   "name": "EziCode VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ezicode.snippet"
+  },
+  {
+   "slug": "chxm-facelab",
+   "name": "FaceLab",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-facelab.snippet",
+   "vendor": "vendor/chxm1023/rewrite/FaceLab.js",
+   "date": "2024-02-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "facepause",
+   "name": "FacePause pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/facepause.snippet"
+  },
+  {
+   "slug": "chxm-faceswapper",
+   "name": "FaceSwapper-AI换脸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-faceswapper.snippet",
+   "vendor": "vendor/chxm1023/rewrite/FaceSwapper.js",
+   "date": "2024-07-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "familylocator",
+   "name": "FamilyLocator premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/familylocator.snippet"
+  },
+  {
+   "slug": "fastingtrackerforwomen",
+   "name": "FastingTrackerForWomen pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fastingtrackerforwomen.snippet"
+  },
+  {
+   "slug": "feedback",
+   "name": "FeedBack premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/feedback.snippet"
+  },
+  {
+   "slug": "chxm-felo",
+   "name": "Felo实时翻译",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-felo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Felo.js",
+   "date": "2023-12-06",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "filemanagers",
+   "name": "FileManagers",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/filemanagers.snippet"
+  },
+  {
+   "slug": "filepip",
+   "name": "FilePiP Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/filepip.snippet"
+  },
+  {
+   "slug": "filmnoir",
+   "name": "FilmNoir 长期plus订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/filmnoir.snippet"
+  },
+  {
+   "slug": "chxm-filmicpro",
+   "name": "Filmic Pro相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-filmicpro.snippet",
+   "vendor": "vendor/chxm1023/rewrite/filmicpro.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-filmix",
+   "name": "Filmix",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-filmix.snippet",
+   "vendor": "vendor/chxm1023/rewrite/filmix.js",
+   "date": "2024-03-08",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-fimo",
+   "name": "Fimo-复古胶片相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fimo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fimo.js",
+   "date": "2025-01-16",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "fin",
+   "name": "Fin Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fin.snippet"
+  },
+  {
+   "slug": "findble",
+   "name": "FindBLE",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/findble.snippet"
+  },
+  {
+   "slug": "findmycar",
+   "name": "FindMyCar pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/findmycar.snippet"
+  },
+  {
+   "slug": "findphonebyclap",
+   "name": "FindPhoneByClap",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/findphonebyclap.snippet"
+  },
+  {
+   "slug": "fishidentifier",
+   "name": "FishIdentifier",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fishidentifier.snippet"
+  },
+  {
+   "slug": "fitwoody",
+   "name": "FitWoody premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fitwoody.snippet"
+  },
+  {
+   "slug": "fitenium",
+   "name": "Fitenium Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fitenium.snippet"
+  },
+  {
+   "slug": "fitnessprep",
+   "name": "FitnessPrep Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fitnessprep.snippet"
+  },
+  {
+   "slug": "fitnessstats",
+   "name": "FitnessStats pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fitnessstats.snippet"
+  },
+  {
+   "slug": "flighttracker",
+   "name": "FlightTracker",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/flighttracker.snippet"
+  },
+  {
+   "slug": "flipo",
+   "name": "Flipo",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/flipo.snippet"
+  },
+  {
+   "slug": "floweridentifier",
+   "name": "FlowerIdentifier pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/floweridentifier.snippet"
+  },
+  {
+   "slug": "chxm-focos",
+   "name": "Focos相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-focos.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Focos.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "focustimer",
+   "name": "FocusTimer lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/focustimer.snippet"
+  },
+  {
+   "slug": "fokus",
+   "name": "Fokus",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fokus.snippet"
+  },
+  {
+   "slug": "fontflex",
+   "name": "FontFlex",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fontflex.snippet"
+  },
+  {
+   "slug": "fooddiary",
+   "name": "FoodDiary pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fooddiary.snippet"
+  },
+  {
+   "slug": "chxm-4gexj",
+   "name": "Foodie/轻图/B612相机/甜盐相机",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-4gexj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/4gexj.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "frame",
+   "name": "Frame",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/frame.snippet"
+  },
+  {
+   "slug": "futurebaby",
+   "name": "FutureBaby pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/futurebaby.snippet"
+  },
+  {
+   "slug": "fuze",
+   "name": "Fuze pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/fuze.snippet"
+  },
+  {
+   "slug": "gif",
+   "name": "GIF表情包动图制作 高级版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gif.snippet"
+  },
+  {
+   "slug": "gptalk",
+   "name": "GPTalk pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gptalk.snippet"
+  },
+  {
+   "slug": "chxm-gemini",
+   "name": "Gemini Photos",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gemini.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Gemini.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "gemstoneidentifier",
+   "name": "GemstoneIdentifier pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gemstoneidentifier.snippet"
+  },
+  {
+   "slug": "genk",
+   "name": "Genk pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/genk.snippet"
+  },
+  {
+   "slug": "gigabody",
+   "name": "GigaBody pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gigabody.snippet"
+  },
+  {
+   "slug": "chxm-glass",
+   "name": "Glass",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-glass.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Glass.js",
+   "date": "2026-08-27",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "glucolog",
+   "name": "Glucolo pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/glucolog.snippet"
+  },
+  {
+   "slug": "goaltracker",
+   "name": "GoalTracker premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/goaltracker.snippet"
+  },
+  {
+   "slug": "gobble",
+   "name": "Gobble pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gobble.snippet"
+  },
+  {
+   "slug": "grainlab",
+   "name": "GrainLab pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/grainlab.snippet"
+  },
+  {
+   "slug": "chxm-grammarly",
+   "name": "Grammarly-移动输入法",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-grammarly.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Grammarly.js",
+   "date": "2024-01-18",
+   "author": "@David_Hex01"
+  },
+  {
+   "slug": "greennoise",
+   "name": "GreenNoise premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/greennoise.snippet"
+  },
+  {
+   "slug": "heictojpg",
+   "name": "HEIC to JPG Converter Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/heictojpg.snippet"
+  },
+  {
+   "slug": "habitbot",
+   "name": "HabitBot",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitbot.snippet"
+  },
+  {
+   "slug": "habitbreaker",
+   "name": "HabitBreaker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitbreaker.snippet"
+  },
+  {
+   "slug": "habitdone",
+   "name": "HabitDone Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitdone.snippet"
+  },
+  {
+   "slug": "habitgenius",
+   "name": "HabitGenius",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitgenius.snippet"
+  },
+  {
+   "slug": "habitradar",
+   "name": "HabitRadar",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitradar.snippet"
+  },
+  {
+   "slug": "habitrewards",
+   "name": "HabitRewards pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habitrewards.snippet"
+  },
+  {
+   "slug": "habittracker",
+   "name": "HabitTracker",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habittracker.snippet"
+  },
+  {
+   "slug": "habittracker2",
+   "name": "HabitTracker",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habittracker2.snippet"
+  },
+  {
+   "slug": "habits",
+   "name": "Habits",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/habits.snippet"
+  },
+  {
+   "slug": "handwritting",
+   "name": "HandWritting",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/handwritting.snippet"
+  },
+  {
+   "slug": "handsupreborn",
+   "name": "HandsUpReborn pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/handsupreborn.snippet"
+  },
+  {
+   "slug": "haps",
+   "name": "Haps premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/haps.snippet"
+  },
+  {
+   "slug": "hashtagai",
+   "name": "HashtagAi pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hashtagai.snippet"
+  },
+  {
+   "slug": "healthcoin",
+   "name": "HealthCoin pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/healthcoin.snippet"
+  },
+  {
+   "slug": "heartery",
+   "name": "Heartery pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/heartery.snippet"
+  },
+  {
+   "slug": "hermes",
+   "name": "Hermes 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hermes.snippet"
+  },
+  {
+   "slug": "hiddencameradetectorai",
+   "name": "HiddenCameraDetectorAi",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hiddencameradetectorai.snippet"
+  },
+  {
+   "slug": "hidem",
+   "name": "Hidem",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hidem.snippet"
+  },
+  {
+   "slug": "historicalstepcounter",
+   "name": "HistoricalStepCounter",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/historicalstepcounter.snippet"
+  },
+  {
+   "slug": "historygeoguesser",
+   "name": "HistoryGeoGuesser Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/historygeoguesser.snippet"
+  },
+  {
+   "slug": "homedesignai",
+   "name": "HomeDesignAi pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/homedesignai.snippet"
+  },
+  {
+   "slug": "homeremediesforhaircare",
+   "name": "HomeRemediesForHairCare pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/homeremediesforhaircare.snippet"
+  },
+  {
+   "slug": "hourstracker",
+   "name": "HoursTracker",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hourstracker.snippet"
+  },
+  {
+   "slug": "chxm-hydra",
+   "name": "Hydra相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hydra.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Hydra.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "hydrocoash",
+   "name": "HydroCoash pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hydrocoash.snippet"
+  },
+  {
+   "slug": "chxm-hyperweb",
+   "name": "Hyperweb Safari浏览器扩展",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hyperweb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Hyperweb.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ifttt",
+   "name": "IFTTT-工作流程和智能家居自动化",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ifttt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/IFTTT.js",
+   "date": "2025-03-17",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-yonekura",
+   "name": "Icon Killer",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yonekura.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yonekura.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "imngl",
+   "name": "ImNGL premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imngl.snippet"
+  },
+  {
+   "slug": "imagecompressor",
+   "name": "ImageCompressor premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imagecompressor.snippet"
+  },
+  {
+   "slug": "imagecompressor2",
+   "name": "ImageCompressor2",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imagecompressor2.snippet"
+  },
+  {
+   "slug": "imageresizer",
+   "name": "ImageResizer",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imageresizer.snippet"
+  },
+  {
+   "slug": "imagetranslator",
+   "name": "ImageTranslator",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imagetranslator.snippet"
+  },
+  {
+   "slug": "chxm-imagex",
+   "name": "Imagex-AI图片放大改善图片画质",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-imagex.snippet",
+   "vendor": "vendor/chxm1023/rewrite/imagex.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "incue",
+   "name": "InCue",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/incue.snippet"
+  },
+  {
+   "slug": "instaborder",
+   "name": "InstaBorder pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/instaborder.snippet"
+  },
+  {
+   "slug": "instapaper",
+   "name": "Instapaper 199年会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/instapaper.snippet"
+  },
+  {
+   "slug": "inventory",
+   "name": "Inventory pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/inventory.snippet"
+  },
+  {
+   "slug": "invoicegenerator",
+   "name": "InvoiceGenerator pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/invoicegenerator.snippet"
+  },
+  {
+   "slug": "jpegtopng",
+   "name": "JPEG to PNG Converter Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jpegtopng.snippet"
+  },
+  {
+   "slug": "chxm-javdb",
+   "name": "JavDB-净化/解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-javdb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/JavDB.js",
+   "date": "2024-07-30",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "jobstracker",
+   "name": "JobsTracker Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jobstracker.snippet"
+  },
+  {
+   "slug": "joiplanner",
+   "name": "JoiPlanner",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/joiplanner.snippet"
+  },
+  {
+   "slug": "justdice",
+   "name": "JustDice",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/justdice.snippet"
+  },
+  {
+   "slug": "kettlebellcrafttraining",
+   "name": "KettlebellCraftTraining lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kettlebellcrafttraining.snippet"
+  },
+  {
+   "slug": "chxm-koan",
+   "name": "Koan-提问日记",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-koan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/koan.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "kocowidgets",
+   "name": "KocoWidgets",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kocowidgets.snippet"
+  },
+  {
+   "slug": "krono",
+   "name": "Krono",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/krono.snippet"
+  },
+  {
+   "slug": "kylin",
+   "name": "Kylin pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kylin.snippet"
+  },
+  {
+   "slug": "languagelearning",
+   "name": "LanguageLearning pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/languagelearning.snippet"
+  },
+  {
+   "slug": "launchbuddy",
+   "name": "LaunchBuddy pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/launchbuddy.snippet"
+  },
+  {
+   "slug": "launchx",
+   "name": "LaunchX",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/launchx.snippet"
+  },
+  {
+   "slug": "leicalux",
+   "name": "LeicaLUX pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/leicalux.snippet"
+  },
+  {
+   "slug": "chxm-zhitu",
+   "name": "Lens智图-画质增强&二次元AI作画",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhitu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhitu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-lento",
+   "name": "Lento-壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lento.snippet",
+   "vendor": "vendor/chxm1023/rewrite/lento.js",
+   "date": "2024-08-06",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "letmeknow",
+   "name": "LetMeKnow pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/letmeknow.snippet"
+  },
+  {
+   "slug": "limit",
+   "name": "Limit",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/limit.snippet"
+  },
+  {
+   "slug": "limory",
+   "name": "Limory premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/limory.snippet"
+  },
+  {
+   "slug": "lingopic",
+   "name": "LingoPic pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lingopic.snippet"
+  },
+  {
+   "slug": "chxm-lingvist",
+   "name": "Lingvist-学习语言",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lingvist.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Lingvist.js",
+   "date": "2024-07-25",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "lito",
+   "name": "Lito",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lito.snippet"
+  },
+  {
+   "slug": "lockmyapps",
+   "name": "LockMyApps pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lockmyapps.snippet"
+  },
+  {
+   "slug": "locknload",
+   "name": "Locknload Pro终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/locknload.snippet"
+  },
+  {
+   "slug": "logomaker",
+   "name": "LogoMaker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/logomaker.snippet"
+  },
+  {
+   "slug": "louder",
+   "name": "Louder lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/louder.snippet"
+  },
+  {
+   "slug": "lumi",
+   "name": "Lumi pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lumi.snippet"
+  },
+  {
+   "slug": "lumoon",
+   "name": "Lumoon",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lumoon.snippet"
+  },
+  {
+   "slug": "chxm-mix",
+   "name": "MIX-滤镜大师",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mix.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mix.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "mp3zhuanhuanqi",
+   "name": "MP3转换器 premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mp3zhuanhuanqi.snippet"
+  },
+  {
+   "slug": "magicboard",
+   "name": "MagicBoard Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/magicboard.snippet"
+  },
+  {
+   "slug": "magicbook",
+   "name": "MagicBook",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/magicbook.snippet"
+  },
+  {
+   "slug": "magicshot",
+   "name": "MagicShot pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/magicshot.snippet"
+  },
+  {
+   "slug": "mainspring",
+   "name": "Mainspring pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mainspring.snippet"
+  },
+  {
+   "slug": "mangaai",
+   "name": "MangaAI pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mangaai.snippet"
+  },
+  {
+   "slug": "chxm-mate",
+   "name": "Mate-翻译神器 解锁订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mate.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mate.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "mealaiplanner",
+   "name": "MealAIPlanner pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mealaiplanner.snippet"
+  },
+  {
+   "slug": "mealplanner",
+   "name": "MealPlanner pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mealplanner.snippet"
+  },
+  {
+   "slug": "medicationlist",
+   "name": "MedicationList pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/medicationlist.snippet"
+  },
+  {
+   "slug": "memokit",
+   "name": "Memokit pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/memokit.snippet"
+  },
+  {
+   "slug": "memz",
+   "name": "Memz pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/memz.snippet"
+  },
+  {
+   "slug": "milestone",
+   "name": "MileStone",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/milestone.snippet"
+  },
+  {
+   "slug": "mindbreath",
+   "name": "MindBreath 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mindbreath.snippet"
+  },
+  {
+   "slug": "miraa",
+   "name": "Miraa",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/miraa.snippet"
+  },
+  {
+   "slug": "mirrorfit",
+   "name": "MirrorFit premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mirrorfit.snippet"
+  },
+  {
+   "slug": "mix",
+   "name": "Mix VIP年度会员+净化",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mix.snippet"
+  },
+  {
+   "slug": "mix2",
+   "name": "Mix2 会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mix2.snippet"
+  },
+  {
+   "slug": "chxm-mizframa",
+   "name": "Mizframa",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mizframa.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Mizframa.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-moises",
+   "name": "Moises-音乐人应用",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-moises.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Moises.js",
+   "date": "2024-10-13",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-mojics",
+   "name": "Moji辞书-日语学习词典",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mojics.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mojics.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "money",
+   "name": "Money",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/money.snippet"
+  },
+  {
+   "slug": "moneythings",
+   "name": "MoneyThings终身会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/moneythings.snippet"
+  },
+  {
+   "slug": "moneywise",
+   "name": "MoneyWise pro 永久订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/moneywise.snippet"
+  },
+  {
+   "slug": "moneymate",
+   "name": "Moneymate",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/moneymate.snippet"
+  },
+  {
+   "slug": "moodcan",
+   "name": "MoodCan",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/moodcan.snippet"
+  },
+  {
+   "slug": "moodscriber",
+   "name": "MoodScriber lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/moodscriber.snippet"
+  },
+  {
+   "slug": "mortgagecalc",
+   "name": "MortgageCalc",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mortgagecalc.snippet"
+  },
+  {
+   "slug": "motidayt",
+   "name": "Motidayt lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/motidayt.snippet"
+  },
+  {
+   "slug": "motivation2",
+   "name": "Motivation lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/motivation2.snippet"
+  },
+  {
+   "slug": "multitimer",
+   "name": "MultiTimer pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/multitimer.snippet"
+  },
+  {
+   "slug": "musclemate",
+   "name": "Musclemate",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/musclemate.snippet"
+  },
+  {
+   "slug": "musicdownload",
+   "name": "MusicDownload",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/musicdownload.snippet"
+  },
+  {
+   "slug": "musicmate",
+   "name": "MusicMate 永久Premium会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/musicmate.snippet"
+  },
+  {
+   "slug": "musictag",
+   "name": "MusicTag pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/musictag.snippet"
+  },
+  {
+   "slug": "mytime",
+   "name": "MyTime Pro长期会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mytime.snippet"
+  },
+  {
+   "slug": "myvinyl",
+   "name": "MyVinyl pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/myvinyl.snippet"
+  },
+  {
+   "slug": "nasctl",
+   "name": "NASCTL 永久订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/nasctl.snippet"
+  },
+  {
+   "slug": "nymf",
+   "name": "NYMF Pro图片 视频 故事 模特资源解锁 去除马赛克 # 小版本更…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/nymf.snippet"
+  },
+  {
+   "slug": "newbing",
+   "name": "NewBing 模拟内核",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/newbing.snippet"
+  },
+  {
+   "slug": "chxm-nicegram",
+   "name": "Nicegram(兼容新老旧版)",
+   "rules": 1,
+   "hosts": 3,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-nicegram.snippet",
+   "vendor": "vendor/chxm1023/rewrite/nicegram.js",
+   "date": "2026-02-17",
+   "author": "ddm1023"
+  },
+  {
+   "slug": "notreattoday",
+   "name": "NoTreatToday premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/notreattoday.snippet"
+  },
+  {
+   "slug": "chxm-notability",
+   "name": "Notability:笔记,PDF",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-notability.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Notability.js",
+   "date": "2025-02-24",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-noted",
+   "name": "Noted",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-noted.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Noted.js",
+   "date": "2025-05-12",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "noted",
+   "name": "Noted Plus长期订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/noted.snippet"
+  },
+  {
+   "slug": "notedrafts",
+   "name": "Notedrafts",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/notedrafts.snippet"
+  },
+  {
+   "slug": "notezy",
+   "name": "Notezy",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/notezy.snippet"
+  },
+  {
+   "slug": "offlinemusic",
+   "name": "OfflineMusic pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/offlinemusic.snippet"
+  },
+  {
+   "slug": "ohms",
+   "name": "Ohms",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ohms.snippet"
+  },
+  {
+   "slug": "oneyear",
+   "name": "OneYear",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/oneyear.snippet"
+  },
+  {
+   "slug": "ooga",
+   "name": "Ooga lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ooga.snippet"
+  },
+  {
+   "slug": "opengpt",
+   "name": "OpenGPT",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/opengpt.snippet"
+  },
+  {
+   "slug": "chxm-otterlife",
+   "name": "OtterLife",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-otterlife.snippet",
+   "vendor": "vendor/chxm1023/rewrite/otterlife.js",
+   "date": "2024-08-06",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "otterlife",
+   "name": "OtterLife vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/otterlife.snippet"
+  },
+  {
+   "slug": "pdfconverter",
+   "name": "PDFConverter",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdfconverter.snippet"
+  },
+  {
+   "slug": "pdfnstamp",
+   "name": "PDFnStamp pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdfnstamp.snippet"
+  },
+  {
+   "slug": "pdftojpg",
+   "name": "PDFtoJPG",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdftojpg.snippet"
+  },
+  {
+   "slug": "pdfconvertor",
+   "name": "PDF转换器 永久VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdfconvertor.snippet"
+  },
+  {
+   "slug": "chxm-ps",
+   "name": "PSExpress-图片编辑",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ps.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Ps.js",
+   "date": "2023-12-15",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "packagetracker",
+   "name": "PackageTracker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/packagetracker.snippet"
+  },
+  {
+   "slug": "packy",
+   "name": "Packy pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/packy.snippet"
+  },
+  {
+   "slug": "pandora",
+   "name": "Pandora 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pandora.snippet"
+  },
+  {
+   "slug": "chxm-pandora",
+   "name": "Pandora-管理订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-pandora.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Pandora.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "pantrycheck",
+   "name": "PantryCheck pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pantrycheck.snippet"
+  },
+  {
+   "slug": "paraphraserai",
+   "name": "ParaphraserAi pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/paraphraserai.snippet"
+  },
+  {
+   "slug": "parkfee",
+   "name": "ParkFee",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/parkfee.snippet"
+  },
+  {
+   "slug": "passwallet",
+   "name": "PassWallet",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/passwallet.snippet"
+  },
+  {
+   "slug": "passportid",
+   "name": "PassportID Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/passportid.snippet"
+  },
+  {
+   "slug": "pathora",
+   "name": "Pathora",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pathora.snippet"
+  },
+  {
+   "slug": "pdfconverter2",
+   "name": "PdfConverter2",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdfconverter2.snippet"
+  },
+  {
+   "slug": "pdfreadaloud",
+   "name": "PdfReadAloud",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdfreadaloud.snippet"
+  },
+  {
+   "slug": "pdose",
+   "name": "Pdose",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pdose.snippet"
+  },
+  {
+   "slug": "penbook",
+   "name": "Penbook pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/penbook.snippet"
+  },
+  {
+   "slug": "percento",
+   "name": "Percento完整版本",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/percento.snippet"
+  },
+  {
+   "slug": "photoqr",
+   "name": "Percento完整版本",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photoqr.snippet"
+  },
+  {
+   "slug": "chxm-perfect365",
+   "name": "Perfect365",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-perfect365.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Perfect365.js",
+   "date": "2024-03-02",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "phoenix",
+   "name": "Phoenix premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/phoenix.snippet"
+  },
+  {
+   "slug": "pholorize",
+   "name": "Pholorize",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pholorize.snippet"
+  },
+  {
+   "slug": "phomo",
+   "name": "Phomo",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/phomo.snippet"
+  },
+  {
+   "slug": "chxm-photoretouch",
+   "name": "Photo Retouch",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-photoretouch.snippet",
+   "vendor": "vendor/chxm1023/rewrite/PhotoRetouch.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "photoblur",
+   "name": "PhotoBlur pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photoblur.snippet"
+  },
+  {
+   "slug": "photocaptiongeneratorai",
+   "name": "PhotoCaptionGeneratorAi pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photocaptiongeneratorai.snippet"
+  },
+  {
+   "slug": "chxm-photodance",
+   "name": "PhotoDance",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-photodance.snippet",
+   "vendor": "vendor/chxm1023/rewrite/photodance.js",
+   "date": "2024-05-24",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "photodedup",
+   "name": "PhotoDedup pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photodedup.snippet"
+  },
+  {
+   "slug": "photography",
+   "name": "PhotoGraphy pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photography.snippet"
+  },
+  {
+   "slug": "chxm-photogrid",
+   "name": "PhotoGrid",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-photogrid.snippet",
+   "vendor": "vendor/chxm1023/rewrite/PhotoGrid.js",
+   "date": "2026-03-29",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "photoroute",
+   "name": "PhotoRoute Pro永久会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photoroute.snippet"
+  },
+  {
+   "slug": "chxm-zpqlds",
+   "name": "PhotoSlip-照片清理大师",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zpqlds.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zpqlds.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "photovault",
+   "name": "PhotoVault premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photovault.snippet"
+  },
+  {
+   "slug": "picloom",
+   "name": "PicLoom premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/picloom.snippet"
+  },
+  {
+   "slug": "picsweepaicleaner",
+   "name": "PicSweepAiCleaner",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/picsweepaicleaner.snippet"
+  },
+  {
+   "slug": "chxm-picsart",
+   "name": "Picsart美易",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-picsart.snippet",
+   "vendor": "vendor/chxm1023/rewrite/picsart.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "pinkpikodiary",
+   "name": "PinkPikoDiary premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pinkpikodiary.snippet"
+  },
+  {
+   "slug": "piximagine",
+   "name": "PixImagine lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/piximagine.snippet"
+  },
+  {
+   "slug": "pixelpic",
+   "name": "PixelPic pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pixelpic.snippet"
+  },
+  {
+   "slug": "chxm-pixelup",
+   "name": "Pixelup AI照片增强器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-pixelup.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Pixelup.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "placesbe",
+   "name": "PlacesBe",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/placesbe.snippet"
+  },
+  {
+   "slug": "planner",
+   "name": "Planner",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/planner.snippet"
+  },
+  {
+   "slug": "podai",
+   "name": "PodAI pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/podai.snippet"
+  },
+  {
+   "slug": "pomodorotime",
+   "name": "PomodoroTime pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pomodorotime.snippet"
+  },
+  {
+   "slug": "chxm-pomodorotodo",
+   "name": "PomodoroToDo",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-pomodorotodo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/PomodoroToDo.js",
+   "date": "2026-09-19",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "pooplog",
+   "name": "PoopLog lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pooplog.snippet"
+  },
+  {
+   "slug": "portfoliox",
+   "name": "PortfolioX",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/portfoliox.snippet"
+  },
+  {
+   "slug": "positude",
+   "name": "Positude premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/positude.snippet"
+  },
+  {
+   "slug": "postureletics",
+   "name": "PostureLetics pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/postureletics.snippet"
+  },
+  {
+   "slug": "praxis",
+   "name": "Praxis",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/praxis.snippet"
+  },
+  {
+   "slug": "procamera",
+   "name": "ProCamera Up会员年度订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/procamera.snippet"
+  },
+  {
+   "slug": "proknockout",
+   "name": "ProKnockOut永久会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/proknockout.snippet"
+  },
+  {
+   "slug": "progresssnapshot",
+   "name": "ProgressSnapshot",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/progresssnapshot.snippet"
+  },
+  {
+   "slug": "propel",
+   "name": "Propel pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/propel.snippet"
+  },
+  {
+   "slug": "photoswiper",
+   "name": "PtotoSwiper pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/photoswiper.snippet"
+  },
+  {
+   "slug": "pumpingtracker",
+   "name": "PumpingTracker",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pumpingtracker.snippet"
+  },
+  {
+   "slug": "pure",
+   "name": "Pure 家庭版终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pure.snippet"
+  },
+  {
+   "slug": "purelibro",
+   "name": "PureLibro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/purelibro.snippet"
+  },
+  {
+   "slug": "purgo",
+   "name": "Purgo",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/purgo.snippet"
+  },
+  {
+   "slug": "chxm-putapp",
+   "name": "PutApp-应用收集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-putapp.snippet",
+   "vendor": "vendor/chxm1023/rewrite/PutApp.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "puuush",
+   "name": "Puuush pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/puuush.snippet"
+  },
+  {
+   "slug": "pwrlog",
+   "name": "Pwrlog lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pwrlog.snippet"
+  },
+  {
+   "slug": "qrgenie",
+   "name": "QRGenie",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/qrgenie.snippet"
+  },
+  {
+   "slug": "qrscanner",
+   "name": "QRScanner",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/qrscanner.snippet"
+  },
+  {
+   "slug": "chxm-qonversion",
+   "name": "Qonversion-合集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qonversion.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qonversion.js",
+   "date": "2024-08-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "quazzl",
+   "name": "Quazzl pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/quazzl.snippet"
+  },
+  {
+   "slug": "quitsmoking2",
+   "name": "QuitSmoking pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/quitsmoking2.snippet"
+  },
+  {
+   "slug": "quitsmoking",
+   "name": "QuitVaping pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/quitsmoking.snippet"
+  },
+  {
+   "slug": "quotivate",
+   "name": "Quotivate premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/quotivate.snippet"
+  },
+  {
+   "slug": "rlt",
+   "name": "RLT premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/rlt.snippet"
+  },
+  {
+   "slug": "racewidgets",
+   "name": "RaceWidgets premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/racewidgets.snippet"
+  },
+  {
+   "slug": "chxm-rainviewer",
+   "name": "RainViewer天气预报",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-rainviewer.snippet",
+   "vendor": "vendor/chxm1023/rewrite/RainViewer.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "rarzip",
+   "name": "RarZip Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/rarzip.snippet"
+  },
+  {
+   "slug": "ratepunks",
+   "name": "RatePunks pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ratepunks.snippet"
+  },
+  {
+   "slug": "ratsproject",
+   "name": "RatsProject",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ratsproject.snippet"
+  },
+  {
+   "slug": "raven",
+   "name": "Raven",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/raven.snippet"
+  },
+  {
+   "slug": "chxm-rawpix",
+   "name": "RawPix",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-rawpix.snippet",
+   "vendor": "vendor/chxm1023/rewrite/RawPix.js",
+   "date": "2026-05-02",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "raywatermark",
+   "name": "RayWatermark",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/raywatermark.snippet"
+  },
+  {
+   "slug": "redo",
+   "name": "ReDo gold",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/redo.snippet"
+  },
+  {
+   "slug": "readbay",
+   "name": "ReadBay Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/readbay.snippet"
+  },
+  {
+   "slug": "readtracker",
+   "name": "ReadTracker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/readtracker.snippet"
+  },
+  {
+   "slug": "readingtracker",
+   "name": "ReadingTracker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/readingtracker.snippet"
+  },
+  {
+   "slug": "recap",
+   "name": "Recap pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/recap.snippet"
+  },
+  {
+   "slug": "receiptsnap",
+   "name": "ReceiptSnap pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/receiptsnap.snippet"
+  },
+  {
+   "slug": "receiptix",
+   "name": "ReceiptiX",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/receiptix.snippet"
+  },
+  {
+   "slug": "remotecontroltv",
+   "name": "RemoteControlTv",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/remotecontroltv.snippet"
+  },
+  {
+   "slug": "removex",
+   "name": "Removex Pro终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/removex.snippet"
+  },
+  {
+   "slug": "chxm-replica",
+   "name": "Replica-屏幕镜像",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-replica.snippet",
+   "vendor": "vendor/chxm1023/rewrite/replica.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "resumemaker",
+   "name": "ResumeMaker Pro 终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/resumemaker.snippet"
+  },
+  {
+   "slug": "ringaway",
+   "name": "RingaWay premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ringaway.snippet"
+  },
+  {
+   "slug": "rollymoneytracker",
+   "name": "RollyMoneyTracker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/rollymoneytracker.snippet"
+  },
+  {
+   "slug": "runjs",
+   "name": "RunJS Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/runjs.snippet"
+  },
+  {
+   "slug": "rushlist",
+   "name": "RushList pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/rushlist.snippet"
+  },
+  {
+   "slug": "chxm-snow",
+   "name": "SNOW-系列解锁",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-snow.snippet",
+   "vendor": "vendor/chxm1023/rewrite/snow.js",
+   "date": "2024-12-06",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-soda",
+   "name": "SODA-相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-soda.snippet",
+   "vendor": "vendor/chxm1023/rewrite/soda.js",
+   "date": "2024-03-26",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "sagalife",
+   "name": "SagaLife pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sagalife.snippet"
+  },
+  {
+   "slug": "samsmarttv",
+   "name": "SamSmartTv Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/samsmarttv.snippet"
+  },
+  {
+   "slug": "scanpdf",
+   "name": "ScanPDF",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/scanpdf.snippet"
+  },
+  {
+   "slug": "scansphere",
+   "name": "ScanSphere premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/scansphere.snippet"
+  },
+  {
+   "slug": "sceneescape",
+   "name": "SceneEscape pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sceneescape.snippet"
+  },
+  {
+   "slug": "schoolify",
+   "name": "Schoolify pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/schoolify.snippet"
+  },
+  {
+   "slug": "scory",
+   "name": "Scory",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/scory.snippet"
+  },
+  {
+   "slug": "screenmaker",
+   "name": "ScreenMaker premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/screenmaker.snippet"
+  },
+  {
+   "slug": "screenshotlink",
+   "name": "ScreenshotLink pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/screenshotlink.snippet"
+  },
+  {
+   "slug": "seasons",
+   "name": "Seasons pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/seasons.snippet"
+  },
+  {
+   "slug": "sharedfamilyshoppinglist",
+   "name": "SharedFamilyShoppingList pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sharedfamilyshoppinglist.snippet"
+  },
+  {
+   "slug": "shipmode",
+   "name": "ShipMode pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/shipmode.snippet"
+  },
+  {
+   "slug": "shodowworkjournal",
+   "name": "Shodow Work Journal lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/shodowworkjournal.snippet"
+  },
+  {
+   "slug": "shooz",
+   "name": "Shooz pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/shooz.snippet"
+  },
+  {
+   "slug": "simplesign",
+   "name": "SimpleSign",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/simplesign.snippet"
+  },
+  {
+   "slug": "simuflight",
+   "name": "SimuFlight 会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/simuflight.snippet"
+  },
+  {
+   "slug": "sintelly",
+   "name": "Sintelly pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sintelly.snippet"
+  },
+  {
+   "slug": "skyradar",
+   "name": "SkyRadar",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/skyradar.snippet"
+  },
+  {
+   "slug": "skyremote",
+   "name": "SkyRemote pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/skyremote.snippet"
+  },
+  {
+   "slug": "sleepfan",
+   "name": "SleepFan",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sleepfan.snippet"
+  },
+  {
+   "slug": "sleepin",
+   "name": "SleepIn pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sleepin.snippet"
+  },
+  {
+   "slug": "sleepjournal",
+   "name": "SleepJournal",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sleepjournal.snippet"
+  },
+  {
+   "slug": "sleepmaster",
+   "name": "SleepMaster premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sleepmaster.snippet"
+  },
+  {
+   "slug": "slice",
+   "name": "Slice pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/slice.snippet"
+  },
+  {
+   "slug": "chxm-slidebox",
+   "name": "Slidebox相册清理",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-slidebox.snippet",
+   "vendor": "vendor/chxm1023/rewrite/slidebox.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "slobrownnoise",
+   "name": "SloBrownNoise",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/slobrownnoise.snippet"
+  },
+  {
+   "slug": "chxm-slopes",
+   "name": "Slopes",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-slopes.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Slopes.js",
+   "date": "",
+   "author": "ios151"
+  },
+  {
+   "slug": "smartbudget",
+   "name": "SmartBudget pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/smartbudget.snippet"
+  },
+  {
+   "slug": "smartstyle",
+   "name": "SmartStyle",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/smartstyle.snippet"
+  },
+  {
+   "slug": "snakeidentifier",
+   "name": "SnakeIdentifier pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/snakeidentifier.snippet"
+  },
+  {
+   "slug": "snapit",
+   "name": "SnapIt",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/snapit.snippet"
+  },
+  {
+   "slug": "chxm-snapery",
+   "name": "Snapery",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-snapery.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Snapery.js",
+   "date": "2026-11-26",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "snor",
+   "name": "Snor",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/snor.snippet"
+  },
+  {
+   "slug": "chxm-soar",
+   "name": "Soar",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-soar.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Soar.js",
+   "date": "2026-11-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "spamoff",
+   "name": "SpamOff Plus",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/spamoff.snippet"
+  },
+  {
+   "slug": "spideridentifier",
+   "name": "SpiderIdentifier pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/spideridentifier.snippet"
+  },
+  {
+   "slug": "spinthewheel",
+   "name": "Spin the Wheel lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/spinthewheel.snippet"
+  },
+  {
+   "slug": "chxm-splice",
+   "name": "Splice",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-splice.snippet",
+   "vendor": "vendor/chxm1023/rewrite/splice.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "sponder",
+   "name": "Sponder",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sponder.snippet"
+  },
+  {
+   "slug": "spoonme",
+   "name": "SpoonMe pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/spoonme.snippet"
+  },
+  {
+   "slug": "stardewvalleyguide",
+   "name": "StardewValleyGuide premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stardewvalleyguide.snippet"
+  },
+  {
+   "slug": "stayoff",
+   "name": "StayOff pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stayoff.snippet"
+  },
+  {
+   "slug": "stepup",
+   "name": "StepUp premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stepup.snippet"
+  },
+  {
+   "slug": "stepper",
+   "name": "Stepper pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stepper.snippet"
+  },
+  {
+   "slug": "stickerbook",
+   "name": "StickerBook premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stickerbook.snippet"
+  },
+  {
+   "slug": "stickermaker",
+   "name": "StickerMaker pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stickermaker.snippet"
+  },
+  {
+   "slug": "storagecleaner",
+   "name": "StorageCleaner终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/storagecleaner.snippet"
+  },
+  {
+   "slug": "storia",
+   "name": "Storia lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/storia.snippet"
+  },
+  {
+   "slug": "stresswatch",
+   "name": "StressWatch终身会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stresswatch.snippet"
+  },
+  {
+   "slug": "stripewidgets",
+   "name": "StripeWidgets pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/stripewidgets.snippet"
+  },
+  {
+   "slug": "styleupai",
+   "name": "StyleUpAI",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/styleupai.snippet"
+  },
+  {
+   "slug": "subtracky",
+   "name": "Subtracky pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/subtracky.snippet"
+  },
+  {
+   "slug": "successly",
+   "name": "Successly pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/successly.snippet"
+  },
+  {
+   "slug": "sunsafe",
+   "name": "SunSafe premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sunsafe.snippet"
+  },
+  {
+   "slug": "swipephoto",
+   "name": "SwipePhoto pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/swipephoto.snippet"
+  },
+  {
+   "slug": "swipey",
+   "name": "Swipey lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/swipey.snippet"
+  },
+  {
+   "slug": "chxm-syjsq",
+   "name": "Symbolab (需要登录)",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-syjsq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Syjsq.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "tldl",
+   "name": "TLDL",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tldl.snippet"
+  },
+  {
+   "slug": "takeastep",
+   "name": "TakeAStep pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/takeastep.snippet"
+  },
+  {
+   "slug": "tallycounter",
+   "name": "Tally Counter lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tallycounter.snippet"
+  },
+  {
+   "slug": "taro",
+   "name": "Taro",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/taro.snippet"
+  },
+  {
+   "slug": "teadoku",
+   "name": "TeaDoKu",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/teadoku.snippet"
+  },
+  {
+   "slug": "tebi",
+   "name": "Tebi",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tebi.snippet"
+  },
+  {
+   "slug": "teleprompter",
+   "name": "TelePrompter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/teleprompter.snippet"
+  },
+  {
+   "slug": "teleprompterx",
+   "name": "TeleprompterX pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/teleprompterx.snippet"
+  },
+  {
+   "slug": "chxm-tenpercent",
+   "name": "TenPercent",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tenpercent.snippet",
+   "vendor": "vendor/chxm1023/rewrite/TenPercent.js",
+   "date": "2023-12-24",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "testcamera",
+   "name": "TestCamera pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/testcamera.snippet"
+  },
+  {
+   "slug": "textmask",
+   "name": "TextMask",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/textmask.snippet"
+  },
+  {
+   "slug": "texttoaudioconverter",
+   "name": "TextToAudioConverter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/texttoaudioconverter.snippet"
+  },
+  {
+   "slug": "textwiseai",
+   "name": "TextWiseAI pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/textwiseai.snippet"
+  },
+  {
+   "slug": "thatgirl",
+   "name": "That Girl pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/thatgirl.snippet"
+  },
+  {
+   "slug": "thoughts",
+   "name": "Thoughts premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/thoughts.snippet"
+  },
+  {
+   "slug": "timeflow",
+   "name": "TimeFlow",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/timeflow.snippet"
+  },
+  {
+   "slug": "timepal",
+   "name": "TimePal lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/timepal.snippet"
+  },
+  {
+   "slug": "chxm-timetree",
+   "name": "TimeTree日历",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-timetree.snippet",
+   "vendor": "vendor/chxm1023/rewrite/TimeTree.js",
+   "date": "2026-01-21",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "timetable",
+   "name": "Timetable premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/timetable.snippet"
+  },
+  {
+   "slug": "tizipizi",
+   "name": "Tizipizi premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tizipizi.snippet"
+  },
+  {
+   "slug": "tjime",
+   "name": "Tjime Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tjime.snippet"
+  },
+  {
+   "slug": "todayapp",
+   "name": "TodayApp premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/todayapp.snippet"
+  },
+  {
+   "slug": "chxm-today",
+   "name": "Today日记",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-today.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Today.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "todoable",
+   "name": "Todoable pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/todoable.snippet"
+  },
+  {
+   "slug": "trackhabits",
+   "name": "TrackHabits pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/trackhabits.snippet"
+  },
+  {
+   "slug": "tractorgps",
+   "name": "TractorGPS premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tractorgps.snippet"
+  },
+  {
+   "slug": "tractorgps2",
+   "name": "Tractorgps pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tractorgps2.snippet"
+  },
+  {
+   "slug": "tradesbud",
+   "name": "TradesBud pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tradesbud.snippet"
+  },
+  {
+   "slug": "trainai",
+   "name": "TrainAi",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/trainai.snippet"
+  },
+  {
+   "slug": "trainer",
+   "name": "Trainer premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/trainer.snippet"
+  },
+  {
+   "slug": "chxm-trancy",
+   "name": "Trancy",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-trancy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/trancy.js",
+   "date": "2024-06-02",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "treeidentifier",
+   "name": "TreeIdentifier pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/treeidentifier.snippet"
+  },
+  {
+   "slug": "triotoday",
+   "name": "TrioToday pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/triotoday.snippet"
+  },
+  {
+   "slug": "truebp",
+   "name": "Truebp pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/truebp.snippet"
+  },
+  {
+   "slug": "tunerone",
+   "name": "TunerOne Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tunerone.snippet"
+  },
+  {
+   "slug": "unds",
+   "name": "UNDS pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/unds.snippet"
+  },
+  {
+   "slug": "unitconverter",
+   "name": "UnitConverter pto",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/unitconverter.snippet"
+  },
+  {
+   "slug": "chxm-vn",
+   "name": "VN-视频剪辑",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-vn.snippet",
+   "vendor": "vendor/chxm1023/rewrite/vn.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-vsco",
+   "name": "VSCO Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-vsco.snippet",
+   "vendor": "vendor/chxm1023/rewrite/vsco.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "vsco",
+   "name": "VSCO Pro长期会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vsco.snippet"
+  },
+  {
+   "slug": "videotomp3",
+   "name": "Video to MP3 Converter Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/videotomp3.snippet"
+  },
+  {
+   "slug": "video2photo",
+   "name": "Video2Photo",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/video2photo.snippet"
+  },
+  {
+   "slug": "videotoaudio",
+   "name": "VideoToAudio",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/videotoaudio.snippet"
+  },
+  {
+   "slug": "vis",
+   "name": "Vis",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vis.snippet"
+  },
+  {
+   "slug": "chxm-vista",
+   "name": "Vista看天下",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-vista.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Vista.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "visus",
+   "name": "Visus premium终身",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/visus.snippet"
+  },
+  {
+   "slug": "vocable",
+   "name": "Vocable pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vocable.snippet"
+  },
+  {
+   "slug": "vocamtranslator",
+   "name": "VocamTranslator",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vocamtranslator.snippet"
+  },
+  {
+   "slug": "wodtimer",
+   "name": "WOD Timer Pro Max Ultra",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wodtimer.snippet"
+  },
+  {
+   "slug": "chxm-wps",
+   "name": "WPS Office",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wps.snippet",
+   "vendor": "vendor/chxm1023/rewrite/WPS.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "wake",
+   "name": "Wake",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wake.snippet"
+  },
+  {
+   "slug": "wallshift",
+   "name": "WallShift premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wallshift.snippet"
+  },
+  {
+   "slug": "chxm-wall",
+   "name": "Wallcraft-动态壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wall.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Wall.js",
+   "date": "2025-03-21",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "watchly",
+   "name": "Watchly",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/watchly.snippet"
+  },
+  {
+   "slug": "watereject",
+   "name": "WaterEject premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/watereject.snippet"
+  },
+  {
+   "slug": "watermark",
+   "name": "WaterMark pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/watermark.snippet"
+  },
+  {
+   "slug": "watermark2",
+   "name": "WaterMark pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/watermark2.snippet"
+  },
+  {
+   "slug": "waternow",
+   "name": "WaterNow lifetime",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/waternow.snippet"
+  },
+  {
+   "slug": "watertracker",
+   "name": "WaterTracker",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/watertracker.snippet"
+  },
+  {
+   "slug": "weanie",
+   "name": "Weanie",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/weanie.snippet"
+  },
+  {
+   "slug": "wearfitpro",
+   "name": "WearfitPro vip",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wearfitpro.snippet"
+  },
+  {
+   "slug": "weathergo",
+   "name": "WeatherGo",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/weathergo.snippet"
+  },
+  {
+   "slug": "weatherscope",
+   "name": "WeatherScope premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/weatherscope.snippet"
+  },
+  {
+   "slug": "wellness",
+   "name": "Wellness pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wellness.snippet"
+  },
+  {
+   "slug": "whatdinner",
+   "name": "WhatDinner pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/whatdinner.snippet"
+  },
+  {
+   "slug": "whatsgoingon",
+   "name": "WhatsGoingOn premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/whatsgoingon.snippet"
+  },
+  {
+   "slug": "whisperr",
+   "name": "Whisperr",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/whisperr.snippet"
+  },
+  {
+   "slug": "widgetart",
+   "name": "WidgetArt Pro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/widgetart.snippet"
+  },
+  {
+   "slug": "chxm-mtxl",
+   "name": "Wink-像修图一样修视频",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mtxl.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mtxl.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-wlingua",
+   "name": "Wlingua",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wlingua.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wlingua.js",
+   "date": "2024-10-13",
+   "author": "@David_Hex01"
+  },
+  {
+   "slug": "wordsnap",
+   "name": "WordSnap pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wordsnap.snippet"
+  },
+  {
+   "slug": "xmind",
+   "name": "XMind vip 自定义 需登录解锁，失效请重新登录",
+   "rules": 1,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xmind.snippet"
+  },
+  {
+   "slug": "chxm-xmind",
+   "name": "Xmind-思维导图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xmind.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Xmind.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "xone",
+   "name": "Xone",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xone.snippet"
+  },
+  {
+   "slug": "yardsale",
+   "name": "YardSale pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yardsale.snippet"
+  },
+  {
+   "slug": "yata",
+   "name": "Yata pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yata.snippet"
+  },
+  {
+   "slug": "yearvana",
+   "name": "Yearvana",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yearvana.snippet"
+  },
+  {
+   "slug": "yosum",
+   "name": "Yosum Premium订阅",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yosum.snippet"
+  },
+  {
+   "slug": "youcan",
+   "name": "YouCan premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/youcan.snippet"
+  },
+  {
+   "slug": "yzyfit",
+   "name": "YzyFIT",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yzyfit.snippet"
+  },
+  {
+   "slug": "zikirmatik",
+   "name": "Zikirmatik pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/zikirmatik.snippet"
+  },
+  {
+   "slug": "zones",
+   "name": "Zones",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/zones.snippet"
+  },
+  {
+   "slug": "zoomable",
+   "name": "Zoomable pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/zoomable.snippet"
+  },
+  {
+   "slug": "adblock",
+   "name": "ad_block",
+   "rules": 1,
+   "hosts": 0,
+   "src": "XiaoMao",
+   "file": "dist/scripts/adblock.snippet"
+  },
+  {
+   "slug": "adblockpro",
+   "name": "adblockpro 终身订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/adblockpro.snippet"
+  },
+  {
+   "slug": "chxm-aidoucang",
+   "name": "aidoucang",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-aidoucang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/aidoucang.js",
+   "date": "2026-08-10",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "alarmy",
+   "name": "alarmy 199年高级订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/alarmy.snippet"
+  },
+  {
+   "slug": "chxm-apphud",
+   "name": "apphud合集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-apphud.snippet",
+   "vendor": "vendor/chxm1023/rewrite/apphud.js",
+   "date": "2025-03-31",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-bending",
+   "name": "bending合集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bending.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bending.js",
+   "date": "2024-09-04",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-chaojizhitu",
+   "name": "chaojizhitu",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-chaojizhitu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/chaojizhitu.js",
+   "date": "2026-07-28",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chatpdf",
+   "name": "chatPDF premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/chatpdf.snippet"
+  },
+  {
+   "slug": "chatai",
+   "name": "chatai永久订阅（最大性能）",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/chatai.snippet"
+  },
+  {
+   "slug": "chxm-chongrichang",
+   "name": "chongrichang",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-chongrichang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/chongrichang.js",
+   "date": "2026-02-22",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "circletime",
+   "name": "circle time Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/circletime.snippet"
+  },
+  {
+   "slug": "chxm-dbmeterpro",
+   "name": "dB Meter-分贝仪 解锁Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dbmeterpro.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dbmeterpro.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-doka",
+   "name": "doka",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-doka.snippet",
+   "vendor": "vendor/chxm1023/rewrite/doka.js",
+   "date": "2026-06-14",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-dsxys",
+   "name": "dsxys",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dsxys.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dsxys.js",
+   "date": "2026-07-02",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-exping",
+   "name": "exping地图标记",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-exping.snippet",
+   "vendor": "vendor/chxm1023/rewrite/exping.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "filmix",
+   "name": "filmix vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/filmix.snippet"
+  },
+  {
+   "slug": "chxm-fitread",
+   "name": "fitread",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fitread.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fitread.js",
+   "date": "2026-10-24",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-flowkey",
+   "name": "flowkey流琴-自学钢琴",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-flowkey.snippet",
+   "vendor": "vendor/chxm1023/rewrite/flowkey.js",
+   "date": "2026-10-20",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-hyzm",
+   "name": "hyzm",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hyzm.snippet",
+   "vendor": "vendor/chxm1023/rewrite/hyzm.js",
+   "date": "2026-08-22",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "ihabits",
+   "name": "iHabits pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ihabits.snippet"
+  },
+  {
+   "slug": "chxm-ilove",
+   "name": "iLove PDF",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ilove.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ilove.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "iprinter",
+   "name": "iPrinter pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/iprinter.snippet"
+  },
+  {
+   "slug": "chxm-itranslate",
+   "name": "iTranslate 翻译",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-itranslate.snippet",
+   "vendor": "vendor/chxm1023/rewrite/itranslate.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-itunes",
+   "name": "iTunes-系列解锁合集",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-itunes.snippet",
+   "vendor": "vendor/chxm1023/rewrite/iTunes.js",
+   "date": "2026-12-23",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "iwatchpdf",
+   "name": "iWatchPDF premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/iwatchpdf.snippet"
+  },
+  {
+   "slug": "imgplay",
+   "name": "imgplay 年度会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/imgplay.snippet"
+  },
+  {
+   "slug": "chxm-insight",
+   "name": "insight",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-insight.snippet",
+   "vendor": "vendor/chxm1023/rewrite/insight.js",
+   "date": "2026-10-07",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "intolive",
+   "name": "intolive 年度会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/intolive.snippet"
+  },
+  {
+   "slug": "chxm-iyftv",
+   "name": "iyf.tv影视",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-iyftv.snippet",
+   "vendor": "vendor/chxm1023/rewrite/iyftv.js",
+   "date": "2024-04-21",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jzwnl",
+   "name": "jzwnl",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jzwnl.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jzwnl.js",
+   "date": "2026-01-17",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "limicam",
+   "name": "limicam 专业版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/limicam.snippet"
+  },
+  {
+   "slug": "chxm-lispod",
+   "name": "lispod",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lispod.snippet",
+   "vendor": "vendor/chxm1023/rewrite/lispod.js",
+   "date": "2026-10-24",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-meirikaisang",
+   "name": "meirikaisang",
+   "rules": 1,
+   "hosts": 0,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-meirikaisang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/meirikaisang.js",
+   "date": "2026-04-26",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-mmbf",
+   "name": "mmbf",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mmbf.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mmbf.js",
+   "date": "2025-12-31",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "motivation",
+   "name": "motivaltion 长期订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/motivation.snippet"
+  },
+  {
+   "slug": "myjumplab",
+   "name": "my jump lab 终生用户",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/myjumplab.snippet"
+  },
+  {
+   "slug": "chxm-myj",
+   "name": "myj",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-myj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/myj.js",
+   "date": "2026-06-06",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "nightvision",
+   "name": "night vision 年度长期会员Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/nightvision.snippet"
+  },
+  {
+   "slug": "notboring",
+   "name": "notboring系列-weathertimebibeshabit…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/notboring.snippet"
+  },
+  {
+   "slug": "openlove",
+   "name": "openlove ziwei解锁",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/openlove.snippet"
+  },
+  {
+   "slug": "chxm-paibanrili",
+   "name": "paibanrili",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-paibanrili.snippet",
+   "vendor": "vendor/chxm1023/rewrite/paibanrili.js",
+   "date": "2026-09-02",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "picsew",
+   "name": "picsew标准版&专业版解锁",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/picsew.snippet"
+  },
+  {
+   "slug": "pillow",
+   "name": "pillow永久年度订阅",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pillow.snippet"
+  },
+  {
+   "slug": "pix",
+   "name": "pix pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/pix.snippet"
+  },
+  {
+   "slug": "chxm-prettya",
+   "name": "prettyUp视频P图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-prettya.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Prettya.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-qifu",
+   "name": "qifu",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qifu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qifu.js",
+   "date": "2026-10-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "singai",
+   "name": "singai premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/singai.snippet"
+  },
+  {
+   "slug": "sleepcycle",
+   "name": "sleep cycle 高级版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/sleepcycle.snippet"
+  },
+  {
+   "slug": "spotify",
+   "name": "spotify自动歌词翻译",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/spotify.snippet"
+  },
+  {
+   "slug": "chxm-uua",
+   "name": "uua涩涩视频",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-uua.snippet",
+   "vendor": "vendor/chxm1023/rewrite/uua.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "vdit",
+   "name": "vdit 年度会员订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vdit.snippet"
+  },
+  {
+   "slug": "vippatch",
+   "name": "vip_patch",
+   "rules": 1,
+   "hosts": 0,
+   "src": "XiaoMao",
+   "file": "dist/scripts/vippatch.snippet"
+  },
+  {
+   "slug": "chxm-wenzhenbazi",
+   "name": "wenzhenbazi",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wenzhenbazi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wenzhenbazi.js",
+   "date": "2026-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "wps",
+   "name": "wpsvip 稻壳会员 超级会员 wps会员 云空间容量自定义超级会员p…",
+   "rules": 1,
+   "hosts": 8,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wps.snippet"
+  },
+  {
+   "slug": "chxm-xbyj",
+   "name": "xbyj",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xbyj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xbyj.js",
+   "date": "2026-04-17",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xtdcfx",
+   "name": "xtdcfx",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xtdcfx.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xtdcfx.js",
+   "date": "2026-09-17",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xzimu",
+   "name": "xzimu",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xzimu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xzimu.js",
+   "date": "2026-04-21",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-yffxzs",
+   "name": "yffxzs",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yffxzs.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yffxzs.js",
+   "date": "2026-10-13",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-znqdq",
+   "name": "znqdq",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-znqdq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/znqdq.js",
+   "date": "2025-05-18",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-yitianyuedu",
+   "name": "一天阅读 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yitianyuedu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yitianyuedu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yimuqingdan",
+   "name": "一木清单",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yimuqingdan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yimuqingdan.js",
+   "date": "2024-05-09",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yimujizhang",
+   "name": "一木记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yimujizhang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yimujizhang.js",
+   "date": "2026-10-19",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-yiyujizhang",
+   "name": "一羽记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yiyujizhang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yiyujizhang.js",
+   "date": "2024-05-04",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yiyan",
+   "name": "一言 解锁会员/净化广告",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yiyan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yiyan.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yiqilianqin",
+   "name": "一起练琴",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yiqilianqin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yiqilianqin.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yijiankoutu",
+   "name": "一键扣图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yijiankoutu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yijiankoutu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yifeijizhang",
+   "name": "一飞记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yifeijizhang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yifeijizhang.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-wannianli",
+   "name": "万年历",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wannianli.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wannianli.js",
+   "date": "2024-01-05",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "zhongyitong",
+   "name": "中医通 题库解锁 、 课程解锁 、 会员共享 # 小版本更新请查看更新日…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/zhongyitong.snippet"
+  },
+  {
+   "slug": "chinaprice",
+   "name": "中国房价行情 解锁部分能力",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/chinaprice.snippet"
+  },
+  {
+   "slug": "chxm-lepai",
+   "name": "乐拍",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lepai.snippet",
+   "vendor": "vendor/chxm1023/rewrite/lepai.js",
+   "date": "2024-06-15",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xgqd",
+   "name": "习惯清单 解锁高级版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xgqd.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xgqd.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-ysxz",
+   "name": "云上写作",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ysxz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ysxz.js",
+   "date": "2024-09-25",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yunting",
+   "name": "云听 全国电台/有声听书",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yunting.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yunting.js",
+   "date": "2024-02-11",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jd-price-lite",
+   "name": "京东比价-弹窗版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jd-price-lite.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jd_price_lite.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-qqjsq",
+   "name": "亲戚计算器",
+   "rules": 1,
+   "hosts": 0,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qqjsq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qqjsq.js",
+   "date": "2025-01-30",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-renrenshipin",
+   "name": "人人视频",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-renrenshipin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/renrenshipin.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "todayhotlist",
+   "name": "今日热榜vip自定义+广告移除+新增订阅摘要展示+新增追踪摘要展示+新增…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/todayhotlist.snippet"
+  },
+  {
+   "slug": "jinrijieyou",
+   "name": "今日解忧Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jinrijieyou.snippet"
+  },
+  {
+   "slug": "chxm-tizhongxiaoben",
+   "name": "体重小本 解锁永久VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tizhongxiaoben.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tizhongxiaoben.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-shimingshizhong",
+   "name": "使命时钟",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shimingshizhong.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shimingshizhong.js",
+   "date": "2025-01-23",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-dsjnr",
+   "name": "倒数纪念日 解锁终身会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dsjnr.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dsjnr.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xsdg",
+   "name": "像素蛋糕",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xsdg.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xsdg.js",
+   "date": "2023-12-13",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-gybk",
+   "name": "光影边框",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gybk.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gybk.js",
+   "date": "2024-07-04",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "gkld",
+   "name": "公考雷达 星钻+净化部分解锁",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/gkld.snippet"
+  },
+  {
+   "slug": "chxm-yjb",
+   "name": "养基宝",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yjb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yjb.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-mingxiangxingqiu",
+   "name": "冥想星球",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mingxiangxingqiu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mingxiangxingqiu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-fanyingangqin",
+   "name": "凡音钢琴",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fanyingangqin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fanyingangqin.js",
+   "date": "2023-12-18",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-shuashuati",
+   "name": "刷刷题",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shuashuati.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shuashuati.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "jianhua",
+   "name": "剪画 无限时长",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jianhua.snippet"
+  },
+  {
+   "slug": "chxm-guwendao",
+   "name": "古文岛",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-guwendao.snippet",
+   "vendor": "vendor/chxm1023/rewrite/guwendao.js",
+   "date": "2024-11-14",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "jizhen",
+   "name": "吉真万年历 会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jizhen.snippet"
+  },
+  {
+   "slug": "chxm-jzzwds",
+   "name": "吉真紫微斗数",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jzzwds.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jzzwds.js",
+   "date": "2024-07-26",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "card",
+   "name": "名片 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/card.snippet"
+  },
+  {
+   "slug": "chxm-tingshuzhushou",
+   "name": "听书助手",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tingshuzhushou.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tingshuzhushou.js",
+   "date": "2024-04-15",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-zyqmds",
+   "name": "周易起名大师",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zyqmds.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zyqmds.js",
+   "date": "2024-09-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "hexun",
+   "name": "和讯财经 解锁Plus P X会员内容",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/hexun.snippet"
+  },
+  {
+   "slug": "respinspector",
+   "name": "响应体分析器（逆向辅助）",
+   "rules": 1,
+   "hosts": 0,
+   "src": "XiaoMao",
+   "file": "dist/scripts/respinspector.snippet"
+  },
+  {
+   "slug": "enbei",
+   "name": "嗯背 premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/enbei.snippet"
+  },
+  {
+   "slug": "tuling",
+   "name": "图凌 终身vip + 图源篡改",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tuling.snippet"
+  },
+  {
+   "slug": "chxm-ttqjt",
+   "name": "图图记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ttqjt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ttqjt.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-tuzhitong",
+   "name": "图纸通",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tuzhitong.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tuzhitong.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-tuqu",
+   "name": "图趣AI",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tuqu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tuqu.js",
+   "date": "2024-04-02",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-dzyj",
+   "name": "地震预警",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dzyj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dzyj.js",
+   "date": "2024-04-29",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "duitang",
+   "name": "堆糖svip、去除部分广告、去除部分推广去开屏广告",
+   "rules": 1,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/duitang.snippet"
+  },
+  {
+   "slug": "chxm-mojitianqi",
+   "name": "墨迹天气",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mojitianqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mojitianqi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-bizhi",
+   "name": "壁纸-高清墙纸/背景主题",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bizhi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bizhi.js",
+   "date": "2023-11-20",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-dashibiji",
+   "name": "大师笔记",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dashibiji.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dashibiji.js",
+   "date": "2024-12-24",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-dssy",
+   "name": "大神水印",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dssy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dssy.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-kuake",
+   "name": "夸克",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-kuake.snippet",
+   "vendor": "vendor/chxm1023/rewrite/kuake.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-qiyou",
+   "name": "奇游加速器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qiyou.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qiyou.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-rq",
+   "name": "如期",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-rq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/rq.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-hlj",
+   "name": "婚礼纪",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hlj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/hlj.js",
+   "date": "2024-01-27",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-zhhst",
+   "name": "字画幻术图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhhst.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhhst.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "xuekewang",
+   "name": "学科网 部分功能解锁",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xuekewang.snippet"
+  },
+  {
+   "slug": "chxm-axjjb",
+   "name": "安心记加班",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-axjjb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/axjjb.js",
+   "date": "2025-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-ssfyg",
+   "name": "实时翻译官",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ssfyg.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ssfyg.js",
+   "date": "2024-1-23",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xxg",
+   "name": "小习惯-打卡App 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xxg.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xxg.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xcx-xiaodaka",
+   "name": "小打卡 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xcx-xiaodaka.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xcx/xiaodaka.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xiaoshishang",
+   "name": "小时尚 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xiaoshishang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xiaoshishang.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xdkt",
+   "name": "小滴课堂",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xdkt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xdkt.js",
+   "date": "2024-07-03",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xxbzdq",
+   "name": "小熊壁纸大全",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xxbzdq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xxbzdq.js",
+   "date": "2024-03-14",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "xiaobaidayin",
+   "name": "小白学习打印 svip 图片捕获",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xiaobaidayin.snippet"
+  },
+  {
+   "slug": "xiaoshuimian",
+   "name": "小睡眠亮标+净化",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xiaoshuimian.snippet"
+  },
+  {
+   "slug": "xiaohongshu",
+   "name": "小红书高清图片捕获 + 去广告",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xiaohongshu.snippet"
+  },
+  {
+   "slug": "chxm-xzjhz",
+   "name": "小组件盒子 解锁永久VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xzjhz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xzjhz.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "xiaoyu",
+   "name": "小鱼短信 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/xiaoyu.snippet"
+  },
+  {
+   "slug": "chxm-xiaomaizaixian",
+   "name": "小麦在线",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xiaomaizaixian.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xiaomaizaixian.js",
+   "date": "2024-03-27",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jjyc",
+   "name": "尽简衣橱",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jjyc.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jjyc.js",
+   "date": "2024-05-01",
+   "author": "chxm1023/@Sheepfj"
+  },
+  {
+   "slug": "chxm-shanqiuyuedu",
+   "name": "山丘阅读",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shanqiuyuedu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shanqiuyuedu.js",
+   "date": "2024-06-03",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "bian",
+   "name": "币安Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bian.snippet"
+  },
+  {
+   "slug": "chxm-bdsp",
+   "name": "布丁锁屏/布丁锁屏壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bdsp.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bdsp.js",
+   "date": "2025-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-shuaika",
+   "name": "帅卡",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shuaika.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shuaika.js",
+   "date": "2025-01-14",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-nianlun3",
+   "name": "年轮3",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-nianlun3.snippet",
+   "vendor": "vendor/chxm1023/rewrite/nianlun3.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "huanxiu",
+   "name": "幻休SVIP+去除部分广告及按钮",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/huanxiu.snippet"
+  },
+  {
+   "slug": "chxm-jgjsq",
+   "name": "建工计算器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jgjsq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jgjsq.js",
+   "date": "2024-08-05",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-videoshow",
+   "name": "录屏",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-videoshow.snippet",
+   "vendor": "vendor/chxm1023/rewrite/VideoShow.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-luyin",
+   "name": "录音",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-luyin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/luyin.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-luyinpro",
+   "name": "录音专业版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-luyinpro.snippet",
+   "vendor": "vendor/chxm1023/rewrite/luyinpro.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-luyinzhuanjia",
+   "name": "录音专家",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-luyinzhuanjia.snippet",
+   "vendor": "vendor/chxm1023/rewrite/luyinzhuanjia.js",
+   "date": "2023-12-26",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-caiyun-svip",
+   "name": "彩云天气 解锁SVIP(旧版)",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-caiyun-svip.snippet",
+   "vendor": "vendor/chxm1023/rewrite/caiyun_svip.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "cywtokenget",
+   "name": "彩云天气个人token捕获",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cywtokenget.snippet"
+  },
+  {
+   "slug": "chxm-dejianxiaoshuo",
+   "name": "得间小说 解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dejianxiaoshuo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dejianxiaoshuo.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-wxts",
+   "name": "微信听书",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wxts.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wxts.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "smallsign",
+   "name": "微信小程序小小签到薅金币",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/smallsign.snippet"
+  },
+  {
+   "slug": "weibo",
+   "name": "微博+微博轻享版 国际版 解锁全部会员图标、限时图标 解锁部分个性小尾巴…",
+   "rules": 1,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/weibo.snippet"
+  },
+  {
+   "slug": "chxm-weishangbiji",
+   "name": "微商笔记 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-weishangbiji.snippet",
+   "vendor": "vendor/chxm1023/rewrite/WeiShangBiJi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xinzang",
+   "name": "心脏+",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xinzang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xinzang.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "kuaizhitubiao",
+   "name": "快制图表 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kuaizhitubiao.snippet"
+  },
+  {
+   "slug": "chxm-kuaidi100",
+   "name": "快递100收件",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-kuaidi100.snippet",
+   "vendor": "vendor/chxm1023/rewrite/kuaidi100.js",
+   "date": "2024-09-20",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-kuaisushuiyin",
+   "name": "快速水印",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-kuaisushuiyin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/kuaisushuiyin.js",
+   "date": "2024-05-30",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "lianaijianpan",
+   "name": "恋爱键盘vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/lianaijianpan.snippet"
+  },
+  {
+   "slug": "chxm-wfzy",
+   "name": "悟饭掌悦 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wfzy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wfzy.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yjhh",
+   "name": "意间Ai绘画",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yjhh.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yjhh.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "jiezhiriqi",
+   "name": "截止日期 Infinite",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jiezhiriqi.snippet"
+  },
+  {
+   "slug": "chxm-zhfqjt",
+   "name": "手机扫描",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhfqjt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhfqjt.js",
+   "date": "2023-12-01",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-sjql",
+   "name": "手机清理 解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-sjql.snippet",
+   "vendor": "vendor/chxm1023/rewrite/sjql.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "cpumonitor",
+   "name": "手机硬件管理终身会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cpumonitor.snippet"
+  },
+  {
+   "slug": "chxm-camscanner",
+   "name": "扫描全能王 解锁黄金会员",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-camscanner.snippet",
+   "vendor": "vendor/chxm1023/rewrite/CamScanner.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "scanningalmighty",
+   "name": "扫描全能王vip 至尊用户",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/scanningalmighty.snippet"
+  },
+  {
+   "slug": "chxm-douchacha",
+   "name": "抖查查-直播短视频电商数据",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-douchacha.snippet",
+   "vendor": "vendor/chxm1023/rewrite/douchacha.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ptj",
+   "name": "拼图酱",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ptj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ptj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "naniejiakao",
+   "name": "拿捏驾考",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/naniejiakao.snippet"
+  },
+  {
+   "slug": "chxm-zjsg",
+   "name": "指尖时光",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zjsg.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zjsg.js",
+   "date": "2024-01-28",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-wacaijizhang",
+   "name": "挖财记账",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wacaijizhang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wacaijizhang.js",
+   "date": "2024-07-08",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-tjzs",
+   "name": "推剧助手",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tjzs.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tjzs.js",
+   "date": "2024-04-01",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-soutu",
+   "name": "搜图神器 (先登录账号)",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-soutu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/soutu.js",
+   "date": "2023-11-30",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xcx-slhh",
+   "name": "搜罗好货",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xcx-slhh.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xcx/slhh.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "shuzimingpian",
+   "name": "数字名片 premiumVip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/shuzimingpian.snippet"
+  },
+  {
+   "slug": "chxm-wordios",
+   "name": "文档表格编辑 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wordios.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wordios.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ltsst",
+   "name": "旅途随身听(APP+小程序)",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ltsst.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ltsst.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-rljq",
+   "name": "日历假期",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-rljq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/rljq.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "riza",
+   "name": "日杂相机Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/riza.snippet"
+  },
+  {
+   "slug": "chxm-lgxj",
+   "name": "日杂相机，Fomz相机",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-lgxj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/lgxj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-shiguangxu",
+   "name": "时光序-日程备忘清单",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shiguangxu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shiguangxu.js",
+   "date": "2024-08-15",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-sjrz",
+   "name": "时间日志",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-sjrz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/sjrz.js",
+   "date": "2024-06-27",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yijietu",
+   "name": "易截图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yijietu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yijietu.js",
+   "date": "2024-04-20",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-baozouptu",
+   "name": "暴走P图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-baozouptu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/baozouptu.js",
+   "date": "2025-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-youpume",
+   "name": "有谱么",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-youpume.snippet",
+   "vendor": "vendor/chxm1023/rewrite/youpume.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "youdao",
+   "name": "有道翻译接口",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/youdao.snippet"
+  },
+  {
+   "slug": "ip",
+   "name": "服务器 GEO 信息显示",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ip.snippet"
+  },
+  {
+   "slug": "chxm-mgbd",
+   "name": "木工宝典",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mgbd.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mgbd.js",
+   "date": "2024-11-04",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-zztx",
+   "name": "杂志天下",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zztx.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zztx.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-laihua",
+   "name": "来画",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-laihua.snippet",
+   "vendor": "vendor/chxm1023/rewrite/laihua.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-bandeng",
+   "name": "板凳音乐",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bandeng.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bandeng.js",
+   "date": "2024-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-jjsm",
+   "name": "极简扫描",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jjsm.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jjsm.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jijianhuilv",
+   "name": "极简汇率",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jijianhuilv.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jijianhuilv.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jssmy",
+   "name": "极速扫描仪",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jssmy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jssmy.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jjhl",
+   "name": "极速汇率",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jjhl.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jjhl.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ningmengqds",
+   "name": "柠檬轻断食",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ningmengqds.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ningmengqds.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "biaozhiphoto",
+   "name": "标志照片Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/biaozhiphoto.snippet"
+  },
+  {
+   "slug": "chxm-gszh",
+   "name": "格式转换",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gszh.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gszh.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-gezhi",
+   "name": "格志日记",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gezhi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gezhi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-aixiege",
+   "name": "歌歌AI写歌",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-aixiege.snippet",
+   "vendor": "vendor/chxm1023/rewrite/aixiege.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "meirikaigeer",
+   "name": "每日凯格尔Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/meirikaigeer.snippet"
+  },
+  {
+   "slug": "chxm-shuiyin",
+   "name": "水印宝/闪电水印/熊猫水印/水印全能王",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-shuiyin.snippet",
+   "vendor": "vendor/chxm1023/rewrite/shuiyin.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "qixiubaodian",
+   "name": "汽修宝典 解锁部分能力",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/qixiubaodian.snippet"
+  },
+  {
+   "slug": "dama",
+   "name": "沉浸式打码",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dama.snippet"
+  },
+  {
+   "slug": "chxm-bodian",
+   "name": "波点音乐",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bodian.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bodian.js",
+   "date": "2023-12-11",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-pola",
+   "name": "泼辣修图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-pola.snippet",
+   "vendor": "vendor/chxm1023/rewrite/pola.js",
+   "date": "2026-10-21",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "yangcong",
+   "name": "洋葱学园 会员 解锁会员 解锁课程",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yangcong.snippet"
+  },
+  {
+   "slug": "haitun",
+   "name": "海豚记账本vip+净化",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/haitun.snippet"
+  },
+  {
+   "slug": "chxm-xiaokaobao",
+   "name": "消考宝-不完整版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xiaokaobao.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xiaokaobao.js",
+   "date": "2024-10-21",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-xiaofangxing",
+   "name": "消防行",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xiaofangxing.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xiaofangxing.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-gdjp",
+   "name": "滚动截屏",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gdjp.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gdjp.js",
+   "date": "2024-04-28",
+   "author": "@Sheepfj"
+  },
+  {
+   "slug": "chxm-xcx-donghuatai",
+   "name": "漫画台Lite",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xcx-donghuatai.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xcx/donghuatai.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-mandu",
+   "name": "漫读-电子书阅读器",
+   "rules": 1,
+   "hosts": 0,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mandu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mandu.js",
+   "date": "2025-01-17",
+   "author": "@ddm1026"
+  },
+  {
+   "slug": "chxm-chaoxi",
+   "name": "潮汐",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-chaoxi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/chaoxi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "huohuotu",
+   "name": "火火兔刷激励广告",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/huohuotu.snippet"
+  },
+  {
+   "slug": "chxm-photocleaner",
+   "name": "照片清理工具Photo Cleaner",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-photocleaner.snippet",
+   "vendor": "vendor/chxm1023/rewrite/PhotoCleaner.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ajj",
+   "name": "爱剪辑",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ajj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ajj.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-aituiwen",
+   "name": "爱推文",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-aituiwen.snippet",
+   "vendor": "vendor/chxm1023/rewrite/aituiwen.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-aituhuihua",
+   "name": "爱涂绘画",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-aituhuihua.snippet",
+   "vendor": "vendor/chxm1023/rewrite/aituhuihua.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-hhllq",
+   "name": "狐猴浏览器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hhllq.snippet",
+   "vendor": "vendor/chxm1023/rewrite/hhllq.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-mtywj",
+   "name": "猫头鹰文件",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mtywj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mtywj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-dzhtyqy",
+   "name": "电子合同易签约",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dzhtyqy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dzhtyqy.js",
+   "date": "2024-08-03",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-diancigaoshou",
+   "name": "电磁高手-云解析",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-diancigaoshou.snippet",
+   "vendor": "vendor/chxm1023/rewrite/diancigaoshou.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-dsj",
+   "name": "电视家",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-dsj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/dsj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "tvremote",
+   "name": "电视遥控器 Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tvremote.snippet"
+  },
+  {
+   "slug": "chxm-changwan",
+   "name": "畅玩空间",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-changwan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/changwan.js",
+   "date": "2026-10-29",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-fanshuxiaoshuo",
+   "name": "番薯小说-解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-fanshuxiaoshuo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/fanshuxiaoshuo.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "ahcheckcookie",
+   "name": "登录状态监听 多登录态 Cookie 抓取",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/ahcheckcookie.snippet"
+  },
+  {
+   "slug": "baiyun",
+   "name": "白云天气永久订阅",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/baiyun.snippet"
+  },
+  {
+   "slug": "chxm-baimiao",
+   "name": "白描",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-baimiao.snippet",
+   "vendor": "vendor/chxm1023/rewrite/baimiao.js",
+   "date": "2023-12-05",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "baiducloud",
+   "name": "百度云盘svip + 去推广",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/baiducloud.snippet"
+  },
+  {
+   "slug": "chxm-bdcloud",
+   "name": "百度网盘",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bdcloud.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bdcloud.js",
+   "date": "2026-05-31",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "mubiaoditu",
+   "name": "目标地图Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mubiaoditu.snippet"
+  },
+  {
+   "slug": "chxm-zhiliao",
+   "name": "知了-RSS聚合阅读",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zhiliao.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zhiliao.js",
+   "date": "2024-05-20",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-miaojiexi",
+   "name": "秒解析",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-miaojiexi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/miaojiexi.js",
+   "date": "2024-03-30",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "signlab",
+   "name": "签名算法分析实验台（逆向辅助）",
+   "rules": 1,
+   "hosts": 0,
+   "src": "XiaoMao",
+   "file": "dist/scripts/signlab.snippet"
+  },
+  {
+   "slug": "chxm-tangguo",
+   "name": "糖果壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tangguo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tangguo.js",
+   "date": "2023-11-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "tangdou",
+   "name": "糖豆视频 会员解锁 付费视频解锁 会员视频解锁",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/tangdou.snippet"
+  },
+  {
+   "slug": "chxm-jjxrsl",
+   "name": "经济学人·商论",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jjxrsl.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jjxrsl.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-wywnds",
+   "name": "网易蜗牛读书",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wywnds.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wywnds.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-wsgj",
+   "name": "网速管家 解锁VIP（美区下载）",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wsgj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wsgj.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "baidutieba",
+   "name": "网页版百度贴吧解禁+路由获取",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/baidutieba.snippet"
+  },
+  {
+   "slug": "chxm-mtxx",
+   "name": "美图秀秀 解锁SVIP",
+   "rules": 1,
+   "hosts": 3,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mtxx.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mtxx.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-myxj",
+   "name": "美颜相机 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-myxj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/myxj.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "kaoshibao",
+   "name": "考试宝 部分功能解锁 广告拦截",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/kaoshibao.snippet"
+  },
+  {
+   "slug": "chxm-stomachbook",
+   "name": "胃之书",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-stomachbook.snippet",
+   "vendor": "vendor/chxm1023/rewrite/StomachBook.js",
+   "date": "2024-04-25",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "weizhishu",
+   "name": "胃之书 VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/weizhishu.snippet"
+  },
+  {
+   "slug": "djy",
+   "name": "脚本功能：赣鄱党建云满级 脚本作者：XiaoMao 下载地址：https…",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/djy.snippet"
+  },
+  {
+   "slug": "chxm-zidongdianjiqi",
+   "name": "自动点击器-Auto Clicker",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-zidongdianjiqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/zidongdianjiqi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-caipu",
+   "name": "菜谱大全",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-caipu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/caipu.js",
+   "date": "2025-01-10",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "luoge",
+   "name": "落格输入法标准版 标准功能",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/luoge.snippet"
+  },
+  {
+   "slug": "chxm-hulushike",
+   "name": "葫芦时刻-电子杂志",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-hulushike.snippet",
+   "vendor": "vendor/chxm1023/rewrite/hulushike.js",
+   "date": "2023-11-19",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "bohehealth",
+   "name": "薄荷健康 VIP",
+   "rules": 1,
+   "hosts": 4,
+   "src": "XiaoMao",
+   "file": "dist/scripts/bohehealth.snippet"
+  },
+  {
+   "slug": "chxm-bohejiankang",
+   "name": "薄荷健康-解锁超级会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-bohejiankang.snippet",
+   "vendor": "vendor/chxm1023/rewrite/bohejiankang.js",
+   "date": "2025-01-09",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-ccjt",
+   "name": "虫虫吉他",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ccjt.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ccjt.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-woniushuimian",
+   "name": "蜗牛睡眠",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-woniushuimian.snippet",
+   "vendor": "vendor/chxm1023/rewrite/woniushuimian.js",
+   "date": "2024-12-07",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "biaoxianriji",
+   "name": "表现日记 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/biaoxianriji.snippet"
+  },
+  {
+   "slug": "chxm-xijiangshici",
+   "name": "西江诗词 解锁高级版",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xijiangshici.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xijiangshici.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-litekrnavi",
+   "name": "视氪地图",
+   "rules": 1,
+   "hosts": 0,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-litekrnavi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/litekrnavi.js",
+   "date": "2025-03-01",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-flow",
+   "name": "视频&图片编辑套装",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-flow.snippet",
+   "vendor": "vendor/chxm1023/rewrite/Flow.js",
+   "date": "2024-09-16",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "videoscript",
+   "name": "视频脚本 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/videoscript.snippet"
+  },
+  {
+   "slug": "mp3converter",
+   "name": "视频转音频 premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/mp3converter.snippet"
+  },
+  {
+   "slug": "anatomist",
+   "name": "解剖大师模型解锁",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/anatomist.snippet"
+  },
+  {
+   "slug": "chxm-jsqhd",
+   "name": "计算器HD解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jsqhd.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jsqhd.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-40sishi",
+   "name": "计算器HD，万能播放器，万能变声器，塔罗牌，Art Widget(小组件)，memo(标签小组件)，NFC标签读写器工具",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-40sishi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/40sishi.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "dingyuedate",
+   "name": "订阅日期 pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/dingyuedate.snippet"
+  },
+  {
+   "slug": "jiyibei",
+   "name": "记一杯 Premium",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jiyibei.snippet"
+  },
+  {
+   "slug": "chxm-scjy",
+   "name": "诗词集韵",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-scjy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/scjy.js",
+   "date": "2024-03-11",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-huabenxiaoshuo",
+   "name": "话本小说",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-huabenxiaoshuo.snippet",
+   "vendor": "vendor/chxm1023/rewrite/huabenxiaoshuo.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-midisz",
+   "name": "谜底时钟-解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-midisz.snippet",
+   "vendor": "vendor/chxm1023/rewrite/midisz.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "miidii",
+   "name": "谜底时钟199年会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/miidii.snippet"
+  },
+  {
+   "slug": "avcode",
+   "name": "车牌影片搜索",
+   "rules": 1,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/avcode.snippet"
+  },
+  {
+   "slug": "chxm-qingtu",
+   "name": "轻图",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qingtu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qingtu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ddbqb",
+   "name": "逗逗表情包",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ddbqb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ddbqb.js",
+   "date": "2024-04-25",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yaowangbohe",
+   "name": "遥忘/薄荷壁纸",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yaowangbohe.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yaowangbohe.js",
+   "date": "2023-12-22",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-peiyinxiu",
+   "name": "配音秀 解锁会员",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-peiyinxiu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/peiyinxiu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "cool",
+   "name": "酷安数据爆表+绿标认证+去动态好物+去除头条值得买+去广告+去除开屏广告…",
+   "rules": 1,
+   "hosts": 5,
+   "src": "XiaoMao",
+   "file": "dist/scripts/cool.snippet"
+  },
+  {
+   "slug": "chxm-yeguoyuedu",
+   "name": "野果阅读-外区下载",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yeguoyuedu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yeguoyuedu.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "jinpaifanyiguan",
+   "name": "金牌翻译官 会员",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/jinpaifanyiguan.snippet"
+  },
+  {
+   "slug": "chxm-qianji",
+   "name": "钱迹-存钱记账小能手",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qianji.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qianji.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "wenzhenbazi",
+   "name": "问真八字钻石vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/wenzhenbazi.snippet"
+  },
+  {
+   "slug": "chxm-wenzhenpaipan",
+   "name": "问真排盘",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-wenzhenpaipan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/wenzhenpaipan.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yueduqi",
+   "name": "阅读器",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yueduqi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yueduqi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-yuedujilu",
+   "name": "阅读记录",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yuedujilu.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yuedujilu.js",
+   "date": "2024-04-22",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ydjl",
+   "name": "阅读记录 解锁VIP",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ydjl.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ydjl.js",
+   "date": "",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "yangguanglaowoyu",
+   "name": "阳光老挝语 vip",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yangguanglaowoyu.snippet"
+  },
+  {
+   "slug": "chxm-alidrive",
+   "name": "阿里云盘 净化/解锁SVIP",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-alidrive.snippet",
+   "vendor": "vendor/chxm1023/rewrite/alidrive.js",
+   "date": "2025-01-08",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "alicloud",
+   "name": "阿里云盘svip+部分优化+去广告+彩蛋+自定义+解锁所有图标 解锁倍率…",
+   "rules": 1,
+   "hosts": 5,
+   "src": "XiaoMao",
+   "file": "dist/scripts/alicloud.snippet"
+  },
+  {
+   "slug": "alisignauto2",
+   "name": "阿里云签到",
+   "rules": 1,
+   "hosts": 2,
+   "src": "XiaoMao",
+   "file": "dist/scripts/alisignauto2.snippet"
+  },
+  {
+   "slug": "chxm-luqijianggushi",
+   "name": "陆琪讲故事",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-luqijianggushi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/luqijianggushi.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-chentuan",
+   "name": "陈抟八字",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-chentuan.snippet",
+   "vendor": "vendor/chxm1023/rewrite/chentuan.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-suishouxie",
+   "name": "随手写",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-suishouxie.snippet",
+   "vendor": "vendor/chxm1023/rewrite/suishouxie.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ysgs",
+   "name": "雅俗共赏",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ysgs.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ysgs.js",
+   "date": "2024-06-29",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-qnsj",
+   "name": "青柠设计-P图抠图海报",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-qnsj.snippet",
+   "vendor": "vendor/chxm1023/rewrite/qnsj.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "musiccode",
+   "name": "音乐搜索",
+   "rules": 1,
+   "hosts": 3,
+   "src": "XiaoMao",
+   "file": "dist/scripts/musiccode.snippet"
+  },
+  {
+   "slug": "chxm-yinpinjianji",
+   "name": "音频剪辑",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-yinpinjianji.snippet",
+   "vendor": "vendor/chxm1023/rewrite/yinpinjianji.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "yinpintiqu",
+   "name": "音频提取 Pro",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/yinpintiqu.snippet"
+  },
+  {
+   "slug": "chxm-tiku",
+   "name": "题库大全",
+   "rules": 1,
+   "hosts": 10,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-tiku.snippet",
+   "vendor": "vendor/chxm1023/rewrite/tiku.js",
+   "date": "2023-12-18",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-ticaiku",
+   "name": "题材库",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-ticaiku.snippet",
+   "vendor": "vendor/chxm1023/rewrite/ticaiku.js",
+   "date": "2025-05-19",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "chxm-xiangyubizhi",
+   "name": "香芋壁纸",
+   "rules": 1,
+   "hosts": 2,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-xiangyubizhi.snippet",
+   "vendor": "vendor/chxm1023/rewrite/xiangyubizhi.js",
+   "date": "2024-05-03",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-jiakaobaodian",
+   "name": "驾考宝典",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-jiakaobaodian.snippet",
+   "vendor": "vendor/chxm1023/rewrite/jiakaobaodian.js",
+   "date": "",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-gkbb",
+   "name": "高考必备",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-gkbb.snippet",
+   "vendor": "vendor/chxm1023/rewrite/gkbb.js",
+   "date": "2024-03-21",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-mygf",
+   "name": "魔音工坊",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mygf.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mygf.js",
+   "date": "2024-01-30",
+   "author": "chxm1023"
+  },
+  {
+   "slug": "chxm-mppmfy",
+   "name": "麦片屏幕翻译",
+   "rules": 1,
+   "hosts": 1,
+   "src": "chxm1023",
+   "file": "dist/scripts/chxm-mppmfy.snippet",
+   "vendor": "vendor/chxm1023/rewrite/mppmfy.js",
+   "date": "2026-10-18",
+   "author": "@ddm1023"
+  },
+  {
+   "slug": "buttercamera",
+   "name": "黄油相机vip关注粉丝自定义 + 去信息流 + 去开屏 部分模版解锁需要…",
+   "rules": 1,
+   "hosts": 4,
+   "src": "XiaoMao",
+   "file": "dist/scripts/buttercamera.snippet"
+  },
+  {
+   "slug": "appledeveloper",
+   "name": "XiaoMao_Beta更新",
+   "rules": 1,
+   "hosts": 1,
+   "src": "XiaoMao",
+   "file": "dist/scripts/appledeveloper.snippet"
+  }
+ ],
+ "noentry": [
+  {
+   "file": "vendor/chxm1023/rewrite/Nicegram.js",
+   "why": "无 URL 入口"
+  },
+  {
+   "file": "vendor/chxm1023/rewrite/TikTok/Tiktok.js",
+   "why": "无 URL 入口"
+  },
+  {
+   "file": "vendor/chxm1023/rewrite/lofo.js",
+   "why": "无 URL 入口"
+  },
+  {
+   "file": "vendor/chxm1023/rewrite/sjyz.js",
+   "why": "无 URL 入口"
+  }
+ ]
+}

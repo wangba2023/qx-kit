@@ -1,0 +1,11 @@
+# 滴滴规则抓取源（一行一个 URL，build_didi.py 会挨个拉，只留滴滴相关的行）
+# 主源：ZenmoFeiShi 的 QX 原生滴滴去广告（24 条重写 + 主机名）
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Didichuxing.snippet
+# iAB0x00：Surge 版 DiDiClean，含 DOMAIN 拦截、5 条 body-jq、9 条 URL Rewrite、14 个主机名
+https://raw.githubusercontent.com/iAB0x00/ProxyRules/main/Rewrite/DiDiClean.sgmodule
+# fmz200：大杂烩，含滴滴打车 / 代驾 / 青桔三节
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet
+# BlueGrave：URL-REGEX 形式的 9 条接口拦截，会被转成 QuanX 重写
+https://raw.githubusercontent.com/BlueGrave/Surge/master/Module/WhiteList.sgmodule
+# LM-Firefly：滴滴域名全集（用于直连段）
+https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DiDi.list

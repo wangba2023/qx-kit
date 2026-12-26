@@ -1,0 +1,9 @@
+#!name=中国电信 分流（自动生成）
+#!desc=6 条，由 build_apps.py 生成
+
+host, ad.21cn.com, reject
+host, ad.k.21cn.com, reject
+host, admarket.21cn.com, reject
+host, adshows.21cn.com, reject
+ip-cidr, 122.229.29.89/32, reject, no-resolve
+ip-cidr, 122.229.8.47/32, reject, no-resolve

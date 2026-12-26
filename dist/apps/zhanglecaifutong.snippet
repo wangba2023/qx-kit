@@ -1,0 +1,10 @@
+#!name=涨乐财富通 去广告
+#!desc=6 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/119\.29\.29\.98\/d url reject-200
+^https?:\/\/119\.29\.29\.\d+\/d url reject-200
+^https?:\/\/geetest\.htsc\.com:8888\/pre_get_token url reject-200
+^https?:\/\/geetest\.htsc\.com:\d+\/pre_get_token url reject-200
+^https?:\/\/c\.zhangle\.com\/pic\/mktg\/diversity\/.+\.jpg$ url reject-dict
+^https?:\/\/live\.inst-service\.htsc\.com\/live url reject-dict

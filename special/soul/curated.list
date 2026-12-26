@@ -1,0 +1,42 @@
+# 人工校准过的 Soul 规则（合并脚本会与全网抓取结果去重合并）
+# 来源：lodepuly/vpn_tool 的 Soul 去广告覆写、2Gardon 广告 hosts、thNylHx Blockads、
+#      SunsetMkt anti-ip-attribution，逐条核对了策略方向。
+# 图片 CDN 与地理位置接口必须直连，误拦会导致头像/图片空白、属地判断异常
+host, china-img.soulapp.cn, direct
+host, img.soulapp.cn, direct
+host, media-service.soulapp.cn, direct
+ip-cidr, 8.210.3.170/32, direct
+ip-cidr, 47.75.72.47/32, direct
+# 广告下发域名
+host, ad-h5-cdn.soulapp.cn, reject
+host, ad-h5-station-cdn.soulapp.cn, reject
+host, ad-r.soulapp.cn, reject
+host, soul-ad.soulapp.cn, reject
+# 上面这些广告域名解析到的 IP，域名被漏拦时兜底
+ip-cidr, 47.56.131.76/32, reject
+ip-cidr, 47.97.215.55/32, reject
+ip-cidr, 47.99.42.29/32, reject
+ip-cidr, 47.110.187.87/32, reject
+ip-cidr, 47.243.147.125/32, reject
+ip-cidr, 120.27.235.201/32, reject
+ip-cidr, 121.196.197.147/32, reject
+# 服务端 IP：把这些走代理可以整体换出口（沿用旧清单，域名被 CDN 打散时兜底）
+ip-cidr, 43.231.145.10/32, PROXY
+ip-cidr, 47.96.7.91/32, PROXY
+ip-cidr, 47.96.11.46/32, PROXY
+ip-cidr, 47.96.20.45/32, PROXY
+ip-cidr, 47.98.54.106/32, PROXY
+ip-cidr, 47.98.137.249/32, PROXY
+ip-cidr, 114.215.255.94/32, PROXY
+ip-cidr, 116.62.47.28/32, PROXY
+ip-cidr, 116.62.97.84/32, PROXY
+ip-cidr, 116.62.108.43/32, PROXY
+ip-cidr, 116.62.247.96/32, PROXY
+ip-cidr, 118.31.7.235/32, PROXY
+ip-cidr, 118.31.112.221/32, PROXY
+ip-cidr, 120.55.55.115/32, PROXY
+ip-cidr, 120.55.62.124/32, PROXY
+ip-cidr, 120.26.40.187/32, PROXY
+ip-cidr, 121.40.189.58/32, PROXY
+ip-cidr, 121.43.161.107/32, PROXY
+ip-cidr, 121.196.203.183/32, PROXY

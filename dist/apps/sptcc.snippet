@@ -1,0 +1,8 @@
+#!name=上海交通卡 去广告
+#!desc=4 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/jiguang\.sptcc\.com\/smartop\/\d/getEvent url reject
+^https?:\/\/online\.sptcc\.com:\d+\/handapp_app\/(ActivityGetServlet|queryWebUrlConfig) url reject
+^https?:\/\/online\.sptcc\.com:\d+\/handapp_zx\/rss_info url reject
+^https?:\/\/online\.sptcc\.com:\d+\/handapp_update\/AppInfo url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/sptcc.js

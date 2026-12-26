@@ -1,0 +1,5 @@
+#!name=快对会员+pdf捕获+图片捕获
+#!desc=2 条脚本重写；来自 XiaoMao QxScript（adapt/stash），由 build_xm_scripts.py 转换
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效，和 reject 型去广告分片是两回事
+^http:\/\/kd02-1253445850\.file\.myqcloud\.com\/scanimg url script-request-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/kd.js
+^https:\/\/apivip\.kuaiduizuoye\.com url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/kd.js

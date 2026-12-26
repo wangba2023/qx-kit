@@ -1,0 +1,7 @@
+#!name=中国电信 去广告
+#!desc=3 条重写 + 6 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/cloud\.189\.cn\/include\/splash\/ url reject
+^https?:\/\/api\.cloud\.189\.cn\/guns\/img\/recommendedPosition url reject-dict
+^https?:\/\/zt-app\.go189\.cn\/zt-app\/welcome\/.*?Animation url reject-img

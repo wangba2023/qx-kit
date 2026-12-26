@@ -1,0 +1,2 @@
+# 无第三方依赖，只用 Python 3.9+ 标准库
+# 用法：python qx-adblock.py all

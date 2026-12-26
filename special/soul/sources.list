@@ -1,0 +1,6 @@
+# Soul 规则的全网来源：每行一个 URL，脚本会抓下来只保留 Soul 相关条目
+# 支持格式：QuanX snippet、Surge/Loon 模块、Clash/Surge 规则集、hosts、Stash overrides
+https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Soul.snippet
+https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/refs/heads/master/SMAdHosts
+https://raw.githubusercontent.com/thNylHx/Tools/refs/heads/main/Surge/Module/Blockads.sgmodule
+https://raw.githubusercontent.com/SunsetMkt/anti-ip-attribution/refs/heads/main/rules.yaml

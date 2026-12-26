@@ -1,0 +1,8 @@
+#!name=CSDN 去广告
+#!desc=4 条重写 + 5 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/app-gw\.csdn\.net\/abtesting\/v2\/getList? url reject
+^https?:\/\/app-gw\.csdn\.net\/abtesting\/v\d\/getList? url reject
+^https?:\/\/app-gw\.csdn\.net\/silkroad-api\/api\/v\d\/assemble\/list\/pub\/channel\/app_open_screen_ad url reject
+^https?:\/\/gw\.csdn\.net\/cms-app\/v\d+\/home_page\/open_advertisement url reject

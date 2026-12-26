@@ -1,0 +1,8 @@
+#!name=丰巢 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/consumer\.fcbox\.com\/v\d\/ad\/ url reject
+^https?:\/\/dsp\.fcbox\.com\/adSearch\/get\? url reject
+^https?:\/\/external\.fcbox\.com\/wxgw\/post\/suggestion\/query url reject
+^https?:\/\/rtm\.fcbox\.com\/rtsWeb\/api\/resource\/ad\/queryAd url reject

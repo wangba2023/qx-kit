@@ -1,0 +1,7 @@
+#!name=今日头条 去广告
+#!desc=3 条重写 + 21 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/p(b)?\d\.pstatp.com\/origin url reject
+^https?:\/\/p\d\.pstatp.com\/origin url reject
+^https?:\/\/pb\d\.pstatp.com\/origin url reject

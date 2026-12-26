@@ -1,0 +1,5 @@
+#!name=阿里云盘签到+奖励领取
+#!desc=2 条脚本重写；来自 XiaoMao QxScript（adapt/stash），由 build_xm_scripts.py 转换
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效，和 reject 型去广告分片是两回事
+^https:\/\/member\.aliyundrive\.com\/v1\/activity\/sign_in_reward url script-request-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoALiSignReward.js
+^https:\/\/(auth|aliyundrive)\.alipan\.com\/v2\/account\/token url script-request-body https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn.js

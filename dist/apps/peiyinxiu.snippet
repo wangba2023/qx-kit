@@ -1,0 +1,9 @@
+#!name=配音秀 去广告
+#!desc=5 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/iosapi\.peiyinxiu\.com\/Api\/Film\/GetConfigValue url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/DubbingShow/DubbingShow_remove_ads.js
+^https?:\/\/iosapi\.peiyinxiu\.com\/Api\/Friend\/GetRecommendUsers url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/DubbingShow/DubbingShow_remove_ads.js
+^https?:\/\/iosapi\.peiyinxiu\.com\/Api\/live\/LiveList url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/DubbingShow/DubbingShow_remove_ads.js
+^https?:\/\/iosapi\.peiyinxiu\.com\/api\/Union\/HomeData url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/DubbingShow/DubbingShow_remove_ads.js
+^https?:\/\/iosapi\.peiyinxiu\.com\/api\/live\/FollowList url script-response-body https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Resource/Script/DubbingShow/DubbingShow_remove_ads.js

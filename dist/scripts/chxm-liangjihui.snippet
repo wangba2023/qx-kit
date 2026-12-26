@@ -1,0 +1,5 @@
+#!name=chxm1023 · 靓机汇(APP+小程序)
+#!desc=2 条重写；复刻自 chxm1023/Rewrite/liangjihui.js；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/guapi\.liangjihui\.com\/(front\/(quote\/look.+|user\/memberInfo)|api) url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/liangjihui.js
+^https:\/\/ljh\.dianxiaoman\.com\/ljh\/api\/home\/getHomeList url reject

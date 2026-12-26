@@ -1,0 +1,6 @@
+#!name=同花顺 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host, adm.10jqka.com.cn, reject
+host, stat.10jqka.com.cn, reject
+host-suffix, ad.thsi.cn, reject

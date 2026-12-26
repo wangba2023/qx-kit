@@ -1,0 +1,9 @@
+#!name=省钱快报 去广告
+#!desc=5 条重写 + 0 条分流；来自 zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.17gwx\.com\/v\d\/mentor\/testflight\/getupgradereward url reject-200
+^https?:\/\/api\.17gwx\.com\/v\d\/growth\/popup\/remind url reject-dict
+^https?:\/\/api\.17gwx\.com\/v\d\/recommend\/feed\/list url reject-dict
+^https?:\/\/api\.17gwx\.com\/operate\/elements url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/sqkb.js
+^https?:\/\/api\.17gwx\.com\/v\d\/history\/remind\/listV url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/sqkb.js

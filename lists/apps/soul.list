@@ -1,0 +1,12 @@
+#!name=Soul 分流（自动生成）
+#!desc=9 条，由 build_apps.py 生成
+
+host, ad-r.soulapp.cn, reject
+host, ad-reward.soulapp.cn, reject
+host, soul-ad.soulapp.cn, reject
+host-suffix, cdn.soulapp.cn, reject
+ip-cidr, 120.27.235.201/32, reject, no-resolve
+ip-cidr, 121.196.197.147/32, reject, no-resolve
+ip-cidr, 47.56.131.76/32, reject, no-resolve
+ip-cidr, 47.97.215.55/32, reject, no-resolve
+ip-cidr, 47.99.42.29/32, reject, no-resolve

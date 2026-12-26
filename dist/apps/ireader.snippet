@@ -1,0 +1,8 @@
+#!name=掌阅 去广告
+#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/ih2\.ireader\.com\/zyapi\/bookstore\/ad\/ url reject-200
+^https?:\/\/ih2\.ireader\.com\/zyapi\/self\/screen\/ad url reject-200
+^https?:\/\/ih2\.ireader\.com\/zycl\/api\/ad\/ url reject-200
+^https?:\/\/book\.img\.ireader\.com\/group6\/M00 url reject-img

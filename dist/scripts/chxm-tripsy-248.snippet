@@ -1,0 +1,5 @@
+#!name=chxm1023 · Tripsy-旅行规划者
+#!desc=2 条重写；复刻自 chxm1023/Rewrite/Tripsy.js、tripsy.js，上游更新 2025-03-20；脚本原件见 vendor/chxm1023/rewrite/
+# 脚本型重写：需要 MITM 解密 + 脚本引擎才生效
+^https?:\/\/firstclass\.tripsy\.app\/api\/v\d\/receipt\/update url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/Tripsy.js
+^https?:\/\/firstclass\.tripsy\.app\/api\/.+\/receipt\/update url script-response-body https://raw.githubusercontent.com/wangba2023/qx-kit/qx/vendor/chxm1023/rewrite/tripsy.js

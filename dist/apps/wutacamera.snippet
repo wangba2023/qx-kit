@@ -1,0 +1,7 @@
+#!name=无他相机 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/res-release\.wuta-cam\.com\/json\/ads_component_cache url reject
+^https?:\/\/res-release\.wuta-cam\.com\/json\/ads_component_cache\.json url reject
+^https?:\/\/api-release\.wuta-cam\.com\/ad_tree url reject-200

@@ -1,0 +1,7 @@
+#!name=汽车之家 去广告
+#!desc=3 条重写 + 33 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/pcmx\.autohome\.com\.cn\/queryCreativeList url reject-dict
+^https?:\/\/adproxy\.autohome\.com\.cn\/AdvertiseService\/ url reject-img
+^https?:\/\/app2\.autoimg\.cn\/apppdfs\/ url reject-img

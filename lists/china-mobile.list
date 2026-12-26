@@ -1,0 +1,55 @@
+#!name=中国移动分流（自动生成）
+#!desc=广告拦截 8 条 / 自家域名直连 38 条；由 scripts/build_chinamobile.py 聚合全网来源，生成于 2026-12-26 19:37 (UTC+8)
+# 移动自家域名（10086.cn / chinamobile.com / migu / 139）走代理会变慢，也更容易被判异地，
+# 所以直连；只把广告分发与统计域名拦掉。
+# 顺序：拦截在前、直连在后。直连是 host-suffix 泛匹配，放前面会把下面的具体 host 拦截吃掉。
+
+# ---- 拦截：广告分发与统计（必须在前） ----
+host, 10086.cn.baidu.cdn.yiwk.com, reject
+host, ggadoffline.miguvideo.com, reject
+host, ggic03.miguvideo.com, reject
+host, ggmk.miguvideo.com, reject
+host, ggx03.miguvideo.com, reject
+host, go.10086.cn, reject
+host, navi.gd.chinamobile.com, reject
+host-suffix, migu.kssws.ks-cdn.com, reject
+
+# ---- 直连：中国移动自家域名 ----
+host-suffix, 10086.cn, direct
+host-suffix, 10086kuaixiu.com, direct
+host-suffix, 12530.com, direct
+host-suffix, 139.com, direct
+host-suffix, andfx.cn, direct
+host-suffix, andfx.net, direct
+host-suffix, chinamobile.com, direct
+host-suffix, chinamobiledevice.com, direct
+host-suffix, chinamobileltd.com, direct
+host-suffix, cmccb2b.com, direct
+host-suffix, cmdcl.cn, direct
+host-suffix, cmdcxls.com, direct
+host-suffix, cmecloud.cn, direct
+host-suffix, cmicrwx.cn, direct
+host-suffix, cmpassport.com, direct
+host-suffix, cmvideo.cn, direct
+host-suffix, cxzx10086.cn, direct
+host-suffix, ecpan.cn, direct
+host-suffix, fetion-portal.com, direct
+host-suffix, fetionpic.com, direct
+host-suffix, fxltsbl.com, direct
+host-suffix, lovev.cn, direct
+host-suffix, lovev.com, direct
+host-suffix, migu.cn, direct
+host-suffix, migucc.cn, direct
+host-suffix, migucdn.cn, direct
+host-suffix, migucloud.com, direct
+host-suffix, migufm.com, direct
+host-suffix, migugk.com, direct
+host-suffix, migutv.com, direct
+host-suffix, miguvideo.com, direct
+host-suffix, miguvideo.com.cn, direct
+host-suffix, mmarket.com, direct
+host-suffix, mmarket6.com, direct
+host-suffix, monternet.com, direct
+host-suffix, warmchina121.com, direct
+host-suffix, zdsdp.com, direct
+ip-cidr, 117.161.2.5/32, direct, no-resolve

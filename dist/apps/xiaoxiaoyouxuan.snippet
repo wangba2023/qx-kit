@@ -1,0 +1,13 @@
+#!name=晓晓优选 去广告
+#!desc=9 条重写 + 22 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/statistic\.live\.126\.net\/statics\/report\/common\/form url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/activity\/show url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/agent_ad url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/bottom_banner url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/client\/urban\/activity\/index\/data\?agentId=12 url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/get_big_module_bottom_ad url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/get_index_activity_list_ad url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/new_banner\? url reject
+^https?:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/vajra url reject-dict

@@ -1,0 +1,6 @@
+#!name=唯品会 分流（自动生成）
+#!desc=3 条，由 build_apps.py 生成
+
+host-suffix, api.union.vip.com, reject
+host-suffix, ms.vipstatic.com, reject
+host-suffix, n-st.vip.com, reject

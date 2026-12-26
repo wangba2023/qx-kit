@@ -1,0 +1,7 @@
+#!name=返利网 去广告
+#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/l\d\.51fanli\.net\/app\/images\/splash\/2022\/0[4-9]{1}\/.*.jpg url reject-200
+^https?:\/\/l\d\.51fanli\.net\/app\/images\/splash\/2022\/1[0-2]{1}\/.*.jpg url reject-200
+^https?:\/\/l\d\.51fanli\.net\/app\/images\/splash\/202\d\/\d{2}\/.*.jpg url reject-200

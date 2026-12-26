@@ -1,0 +1,11 @@
+#!name=咪咕视频 分流（自动生成）
+#!desc=8 条，由 build_apps.py 生成
+
+host, ggadoffline.miguvideo.com, reject
+host, ggc.cmvideo.cn, reject
+host, ggic03.miguvideo.com, reject
+host, ggmk.miguvideo.com, reject
+host, ggv.cmvideo.cn, reject
+host, ggx.cmvideo.cn, reject
+host, ggx03.miguvideo.com, reject
+host-suffix, ad.cmvideo.cn, reject

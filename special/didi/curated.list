@@ -1,0 +1,33 @@
+# 人工校准的滴滴分流（优先级高于抓取结果，顺序在生成时统一重排）
+# 直连：滴滴自家域名一律直连，走代理反而卡、且容易触发风控
+host-suffix, didi.cn, direct
+host-suffix, didi.xin, direct
+host-suffix, didi-food.com, direct
+host-suffix, didialift.com, direct
+host-suffix, didiapp.net.cn, direct
+host-suffix, didichuxing.com, direct
+host-suffix, didiglobal.com, direct
+host-suffix, didimobility.com, direct
+host-suffix, didimobility.co.jp, direct
+host-suffix, didiopenapi.com, direct
+host-suffix, didiqiche.com, direct
+host-suffix, didistatic.com, direct
+host-suffix, diditaxi.com, direct
+host-suffix, diditaxi.com.cn, direct
+host-suffix, didiwuxian.com, direct
+host-suffix, didiyun.com, direct
+host-suffix, didiyun.org, direct
+host-suffix, didiyunapi.com, direct
+host-suffix, udache.com, direct
+host-suffix, xiaojukeji.com, direct
+host-suffix, xiaojuchefu.cn, direct
+host-suffix, kuaidadi.com, direct
+host-suffix, apptaxi.com.cn, direct
+host-suffix, cxyule.com, direct
+host-suffix, juyanwenjuan.com, direct
+host-suffix, didiaustralia.blog, direct
+# 花小猪打车（滴滴系）
+host-suffix, hongyibo.com.cn, direct
+# 拦截：开屏与广告分发（若发现图片不显示，删掉 hd 这两行）
+host, hd.xiaojukeji.com, reject
+host, gwp.xiaojukeji.com, reject

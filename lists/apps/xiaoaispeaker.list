@@ -1,0 +1,4 @@
+#!name=小爱音箱 分流（自动生成）
+#!desc=1 条，由 build_apps.py 生成
+
+host, mistat.xiaomi.com, reject

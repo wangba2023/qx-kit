@@ -1,0 +1,16 @@
+#!name=盖得排行 去广告
+#!desc=12 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/ad\/listLaunchADByCity url reject
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/ad\/listLaunchADByCity\.do url reject
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/common\/getWeworkCategoryPromotionInfo url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/common\/getWeworkPromotionInfoBySceneType url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/manualOperationGoods\/pageManualOperationGoods url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/personal\/getPersonPageInfo url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/popUpAdCollection url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/specialSale\/listSpecialSalePageBanner url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/specialSale\/pageRecommendedItems url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/stockTaking\/pageStockTakingForHomePage url reject-dict
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/common\/getInitData url response-body SpecialSalePageMidTabConfig response-body random_body
+^https?:\/\/zone\.guiderank-app\.com\/guiderank-web\/app\/home\/getHomePageV url script-response-body https://raw.githubusercontent.com/zirawell/Ad-Cleaner/main/Collection/js/guiderank.js

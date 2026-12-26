@@ -1,0 +1,23 @@
+#!name=朴朴超市 去广告
+#!desc=19 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/j1\.pupuapi\.com\/client\/notification\/message_center\/unread_number url jsonjq-response-body .data = []
+^https?:\/\/101\.42\.130\.147\/httpdns\/resolve\/ url reject
+^https?:\/\/106\.55\.220\.18:8053\/httpdns\/ url reject
+^https?:\/\/139\.196\.12\.179:8053\/httpdns\/ url reject
+^https?:\/\/54\.222\.159\.138:8053\/httpdns\/ url reject
+^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/banner\/v\d\?position url reject
+^https?:\/\/j1\.pupuapi\.com\/client\/member_card\/index\/my url reject
+^https?:\/\/j1\.pupuapi\.com\/client\/assets\/discount\/order url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/advertisement\/ url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/advertisement\/search_input_ranking url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/channel\/global_redeem\/top_tip\/v2 url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/member_card\/premium\/user_center url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/recommendation\/hub\/interests\/products\/v2 url reject-dict
+^https?:\/\/j1\.pupuapi\.com\/client\/app_resource\/resource_preload\/list_h5_resource url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
+^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/advertisement\/v1 url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
+^https?:\/\/j1\.pupuapi\.com\/client\/order\/orders\/list\/v4 url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
+^https?:\/\/j1\.pupuapi\.com\/client\/order_settlement\/detail url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
+^https?:\/\/j1\.pupuapi\.com\/client\/search\/hot_keywords\/v3 url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
+^https?:\/\/j1\.pupuapi\.com\/client\/search\/hub\/search_box\/products\/v6 url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js
