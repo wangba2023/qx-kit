@@ -1,6 +1,6 @@
 # qx-kit 分流 · 游戏
 # Steam、主机商店，直连更省流量
-# 343 条，来自 7 个上游（blackmatrix7/ios_rule_script）
+# 301 条，来自 6 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 direct；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -117,48 +117,6 @@ HOST-SUFFIX,playstation.com,direct
 HOST-SUFFIX,playstation.net,direct
 HOST-SUFFIX,playstationnetwork.com,direct
 HOST-SUFFIX,sonyentertainmentnetwork.com,direct
-HOST,img-prod-cms-rt-microsoft-com.akamaized.net,direct
-HOST,login.live.com,direct
-HOST,logincdn.msauth.net,direct
-HOST,store-images.s-microsoft.com,direct
-HOST-SUFFIX,beth.games,direct
-HOST-SUFFIX,bethesda.net,direct
-HOST-SUFFIX,bethesdagamestudios.com,direct
-HOST-SUFFIX,bethsoft.com,direct
-HOST-SUFFIX,callersbane.com,direct
-HOST-SUFFIX,forzamotorsport.net,direct
-HOST-SUFFIX,forzaracingchampionship.com,direct
-HOST-SUFFIX,forzarc.com,direct
-HOST-SUFFIX,gamepass.com,direct
-HOST-SUFFIX,minecraft.net,direct
-HOST-SUFFIX,minecraftshop.com,direct
-HOST-SUFFIX,mojang.com,direct
-HOST-SUFFIX,msgamestudios.com,direct
-HOST-SUFFIX,orithegame.com,direct
-HOST-SUFFIX,renovacionxboxlive.com,direct
-HOST-SUFFIX,tellmewhygame.com,direct
-HOST-SUFFIX,xbox.co,direct
-HOST-SUFFIX,xbox.com,direct
-HOST-SUFFIX,xbox.eu,direct
-HOST-SUFFIX,xbox.org,direct
-HOST-SUFFIX,xbox360.co,direct
-HOST-SUFFIX,xbox360.com,direct
-HOST-SUFFIX,xbox360.eu,direct
-HOST-SUFFIX,xbox360.org,direct
-HOST-SUFFIX,xboxab.com,direct
-HOST-SUFFIX,xboxab.net,direct
-HOST-SUFFIX,xboxgamepass.com,direct
-HOST-SUFFIX,xboxgamestudios.com,direct
-HOST-SUFFIX,xboxlive.cn,direct
-HOST-SUFFIX,xboxlive.com,direct
-HOST-SUFFIX,xboxone.co,direct
-HOST-SUFFIX,xboxone.com,direct
-HOST-SUFFIX,xboxone.eu,direct
-HOST-SUFFIX,xboxplayanywhere.com,direct
-HOST-SUFFIX,xboxservice.com,direct
-HOST-SUFFIX,xboxservices.com,direct
-HOST-SUFFIX,xboxstudios.com,direct
-HOST-SUFFIX,xbx.lv,direct
 HOST-SUFFIX,100classicbooks.com,direct
 HOST-SUFFIX,ac-pocketcamp.com,direct
 HOST-SUFFIX,amiibo.com,direct

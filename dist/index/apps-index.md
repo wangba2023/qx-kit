@@ -1,6 +1,6 @@
 # App 去广告分片（386 个）
 
-自动生成于 2026-12-27 04:39 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
+自动生成于 2026-12-27 04:45 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
 
 | App | slug | 重写 | 分流 | 来源 |
 | :--- | :--- | ---: | ---: | :--- |
@@ -15,6 +15,7 @@
 | Line | `line` | 35 | 0 | fmz200/zirawell |
 | 闲鱼 | `xianyu` | 32 | 0 | fmz200/zirawell |
 | 高德地图 | `amap` | 29 | 14 | fmz200/zirawell |
+| 芒果TV | `mangotv` | 27 | 29 | fmz200/zirawell |
 | 美团 | `meituan` | 25 | 10 | fmz200/zirawell |
 | 大众点评 | `dianping` | 24 | 0 | fmz200/zirawell |
 | 薄荷健康 | `boohee` | 23 | 0 | fmz200/yfamilys/zirawell |
@@ -23,11 +24,10 @@
 | 雪球 | `xueqiu` | 22 | 1 | fmz200/zirawell |
 | 百度网盘 | `baidunetdisk` | 21 | 0 | fmz200/zirawell |
 | 番茄小说 | `fanqienovel` | 21 | 22 | fmz200/yfamilys/zirawell |
-| 小芒 | `xiaomang` | 21 | 0 | fmz200/zirawell |
+| 酷我音乐 | `kuwomusic` | 21 | 17 | fmz200/zirawell |
 | 滴滴出行 | `diditaxi` | 20 | 0 | fmz200/zirawell |
 | 快看漫画 | `kkmh` | 20 | 0 | zirawell |
 | 网易云音乐 | `neteasecloudmusic` | 20 | 0 | fmz200/zirawell |
-| 波点音乐 | `bodianmusic` | 19 | 0 | fmz200/yfamilys/zirawell |
 | 拼多多 | `pdd` | 19 | 0 | fmz200/zirawell |
 | 朴朴超市 | `pupusupermarket` | 19 | 0 | fmz200/zirawell |
 | 途虎养车 | `tuhuautocare` | 19 | 2 | fmz200/zirawell |
@@ -46,7 +46,6 @@
 | 哔哩哔哩漫画 | `bilibilicomics` | 14 | 0 | fmz200/zirawell |
 | 斗鱼直播 | `douyu` | 14 | 3 | fmz200/zirawell |
 | 搜狐 | `sohu` | 14 | 23 | fmz200/zirawell |
-| 芒果TV | `mangotv` | 13 | 29 | fmz200 |
 | 网易 | `netease` | 13 | 93 | fmz200 |
 | 前程无忧 51Job | `51job` | 12 | 0 | fmz200/zirawell |
 | 宝宝树 | `babytree` | 12 | 2 | fmz200/zirawell |
@@ -83,6 +82,7 @@
 | 万词王 | `wanciwang` | 8 | 0 | fmz200/zirawell |
 | 爱美剧 | `aimeiju` | 7 | 0 | fmz200/yfamilys/zirawell |
 | 百度地图 | `baidumaps` | 7 | 4 | fmz200/zirawell |
+| 波点音乐 | `bodianmusic` | 7 | 0 | fmz200/yfamilys |
 | 彩云天气 | `caiyunapp` | 7 | 0 | fmz200/yfamilys/zirawell |
 | 掌上生活 | `cmbcreditcard` | 7 | 0 | fmz200/zirawell |
 | 酷安 | `coolapk` | 7 | 0 | fmz200/zirawell |
@@ -107,7 +107,6 @@
 | 华住会 | `huazhuclub` | 6 | 0 | fmz200 |
 | 京东金融 | `jdfinance` | 6 | 0 | fmz200/zirawell |
 | 金山词霸 | `kingsoftpowerword` | 6 | 8 | fmz200/zirawell |
-| 酷我音乐 | `kuwomusic` | 6 | 17 | fmz200 |
 | 乐刻 | `leke` | 6 | 0 | fmz200/zirawell |
 | 网易严选 | `neteaseyanxuan` | 6 | 0 | fmz200/zirawell |
 | 平安口袋银行 | `sdb` | 6 | 0 | zirawell |
@@ -147,6 +146,7 @@
 | VVebo | `vvebo` | 5 | 0 | zirawell |
 | 小爱音箱 | `xiaoaispeaker` | 5 | 1 | fmz200/zirawell |
 | 小蚕霸王餐 | `xiaocanbawangcan` | 5 | 0 | fmz200/zirawell |
+| 小芒 | `xiaomang` | 5 | 0 | fmz200 |
 | 笑容加 | `xiaorongjia` | 5 | 0 | fmz200 |
 | 网易新闻 | `163news` | 4 | 0 | fmz200/zirawell |
 | 农业银行 | `abc` | 4 | 0 | fmz200/zirawell |
@@ -189,6 +189,7 @@
 | YouTube | `youtube` | 4 | 0 | fmz200/zirawell |
 | 掌上英雄联盟 | `zhangshanglol` | 4 | 0 | fmz200/zirawell |
 | 中通快递 | `zhongtongexpress` | 4 | 0 | fmz200 |
+| 最右 | `zuiyou` | 4 | 0 | fmz200/zirawell |
 | 网易邮箱大师 | `163mail` | 3 | 0 | zirawell |
 | 中国电信 | `189` | 3 | 6 | fmz200/zirawell |
 | 51信用卡管家 | `51creditcardmanager` | 3 | 0 | fmz200 |
@@ -216,7 +217,6 @@
 | 好奇心日报 | `haoqixindaily` | 3 | 0 | fmz200/zirawell |
 | 横店电影小程序 | `hengdiancinema` | 3 | 0 | fmz200 |
 | 同花顺 | `ifind` | 3 | 3 | fmz200/zirawell |
-| 皮皮搞笑 | `izuiyou` | 3 | 0 | fmz200/zirawell |
 | 京喜 | `jingxi` | 3 | 0 | fmz200/zirawell |
 | 今日头条 | `jinrongtoutiao` | 3 | 21 | fmz200/zirawell |
 | 吉祥航空 | `juneyaoair` | 3 | 0 | zirawell |
@@ -361,6 +361,7 @@
 | 腾讯体育 | `tencentsports` | 2 | 0 | fmz200/zirawell |
 | 天府通 | `tianfutong` | 2 | 0 | fmz200/zirawell |
 | 天猫精灵 | `tmallgenie` | 2 | 0 | fmz200/zirawell |
+| 掌上鹿城 | `tmuyun` | 2 | 0 | fmz200/zirawell |
 | 腾讯视频 | `txtv` | 2 | 0 | fmz200/zirawell |
 | udn news | `udnnews` | 2 | 0 | fmz200 |
 | 华尔街见闻 | `wallstreetcn` | 2 | 0 | fmz200/zirawell |
@@ -379,7 +380,7 @@
 | 西窗烛 | `xichuangzhu` | 2 | 0 | fmz200/zirawell |
 | 兴业生活 | `xingyeshenghuo` | 2 | 0 | fmz200/zirawell |
 | 新片场 | `xinpianchang` | 2 | 0 | fmz200/zirawell |
-| 西施眼 | `xishiyan` | 2 | 0 | fmz200/zirawell |
+| 西施眼 | `xishiyan` | 2 | 0 | fmz200 |
 | 易捷加油 | `yijiejiayou` | 2 | 0 | fmz200/zirawell |
 | 盈宝证券 | `yingbaosecurities` | 2 | 0 | fmz200/zirawell |
 | 一淘 | `yitao` | 2 | 0 | fmz200/zirawell |
@@ -388,5 +389,4 @@
 | 职工普惠 | `zhigongpuhui` | 2 | 0 | fmz200/zirawell |
 | 中油好客e站小程序 | `zhongyouhaokeestation` | 2 | 0 | fmz200 |
 | 住这儿 | `zhuzheer` | 2 | 0 | fmz200/zirawell |
-| 最右 | `zuiyou` | 2 | 0 | fmz200 |
 | 作业帮 | `zuoyebang` | 2 | 2 | fmz200/zirawell |
