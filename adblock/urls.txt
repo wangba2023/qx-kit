@@ -1,11 +1,6 @@
 https://yfamilys.com/rule/AntiAD.list
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf
 https://raw.githubusercontent.com/xingjiu29/Maoyan/refs/heads/main/Maoyan.list
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
-https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list
-https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
-https://raw.githubusercontent.com/scomper/surge-list/master/reject.list
 https://ruleset.skk.moe/List/domainset/reject.conf
 https://ruleset.skk.moe/List/non_ip/reject.conf
 https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf
@@ -14,10 +9,8 @@ https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/qx.list
 https://gitlab.com/ioshkj/quantumultx/-/raw/main/list/MyBlockAds.list
 https://raw.githubusercontent.com/NobyDa/ND-AD/master/QuantumultX/AD_Block.txt
 https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Advertising.list
-https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Hijacking.list
 https://raw.githubusercontent.com/NobyDa/ND-AD/master/QuantumultX/AD_Block_Plus.txt
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
 https://raw.githubusercontent.com/qq5460168/AD886/main/qx.list
 https://raw.githubusercontent.com/neishe321/ios_rule_script/refs/heads/main/rule/QuantumultX/fanqie.list
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/filter/filter.list

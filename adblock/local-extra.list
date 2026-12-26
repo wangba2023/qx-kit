@@ -115,3 +115,14 @@ IP-CIDR,81.69.105.47/32,REJECT
 IP-CIDR,81.69.105.56/32,REJECT
 IP-CIDR,81.69.116.33/32,REJECT
 IP-CIDR,81.69.204.21/32,REJECT
+HOST,anybest.host,REJECT
+HOST,mighbest.host,REJECT
+HOST,safebrowsing.googleapis-cn.com,REJECT
+HOST-KEYWORD,omgmtaw,REJECT
+HOST-SUFFIX,adserver.clix.pt,REJECT
+HOST-SUFFIX,aliadvert.ru,REJECT
+HOST-SUFFIX,kajads.com,REJECT
+HOST-SUFFIX,openx.jaktsidan.se,REJECT
+HOST-SUFFIX,partner.pladform.ru,REJECT
+HOST-SUFFIX,pictures.zooplus.com,REJECT
+HOST-SUFFIX,rpyztjadsbonh.store,REJECT

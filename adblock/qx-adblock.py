@@ -1376,7 +1376,7 @@ def merge_main():
         return n
 
     std = dump("adblock-standard.list", "去广告合集 · 标准版", 3)
-    mini = dump("adblock-mini.list", "去广告合集 · 极简版", 5)
+    mini = dump("adblock-mini.list", "去广告合集 · 极简版", 4)
     full = dump("adblock-full.list", "去广告合集 · 完整版", 1)
     kw = dump("adblock-keywords.list", "可选：关键词规则（需在 QX 中手动启用）", 99,
               keywords=True, ips=False, domains=False)
