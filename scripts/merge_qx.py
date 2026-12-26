@@ -285,16 +285,40 @@ def strip_quotes(s: str) -> str:
     return s
 
 
+def strip_wrap(s: str) -> str:
+    """只剥「整段被一对引号包住、内部不再有同种引号」的外壳。
+
+    不能直接用 strip_quotes：body 重写的 target 形如
+    `"popTitle":".+?" response-body "popTitle":"` 首尾恰好都是引号，
+    一律剥会把正则和替换串一起切坏。
+    """
+    s = s.strip()
+    if len(s) >= 2 and s[0] == s[-1] and s[0] in "'\"" and s[0] not in s[1:-1]:
+        return s[1:-1]
+    return s
+
+
 def parse_qx_rewrite(line: str):
-    """pattern url <type> [target]"""
-    t = tokens(line)
-    if len(t) < 3 or t[1].lower() != "url":
-        return None
-    pattern = strip_quotes(t[0])
-    typ = t[2].lower()
+    """pattern url <type> [target]
+
+    刻意不走 shlex：它把引号当语法，`"popTitle":".+?"` 会被拆成
+    `"popTitle"` 和 `:".+?"` 两段，拼回来中间多个空格，正则就匹配不到真实响应了。
+    这里按 ` url ` 做最小切分，target 原样保留。
+    """
+    m = re.match(r"^(\S+)\s+url\s+(\S+)(?:\s+(.*))?$", line, re.I)
+    if m:
+        pattern = strip_quotes(m.group(1))
+        typ = m.group(2).lower()
+        target = strip_wrap(m.group(3) or "")
+    else:                                                      # 正则里带空格等罕见写法
+        t = tokens(line)
+        if len(t) < 3 or t[1].lower() != "url":
+            return None
+        pattern = strip_quotes(t[0])
+        typ = t[2].lower()
+        target = strip_wrap(" ".join(t[3:])) if len(t) > 3 else ""
     if typ not in QX_URL_TYPES:
         return ("bad-type", line, f"未知重写类型 {typ}")
-    target = strip_quotes(" ".join(t[3:])) if len(t) > 3 else ""
     if typ in NEED_TARGET and not target:
         return ("bad-target", line, f"{typ} 缺少目标体")
     return (pattern, typ, target)
@@ -527,7 +551,8 @@ def load_excludes(path: Path) -> list:
 
 # 已有独立专项的 App：规则只在专项清单里出现，别处的同 App 规则一律不进合并结果。
 # 瑞幸走 data/special/luckin（lists/luckin.list + dist/luckin.snippet），
-# 上游 fmz200 / zirawell / yfamilys 里散落的同接口规则会被这里挡掉。
+# 上游 fmz200 / zirawell / yfamilys 里散落的同接口规则会被这里挡掉；
+# 挡掉之后由本文件末尾的「本地专项回灌」把专项版本补进 merged.snippet。
 DEDICATED_EXCLUDES = [re.compile(r"lkcoffee|luckincoffeecdn", re.I)]
 
 
@@ -658,6 +683,27 @@ def main() -> int:
                 host_set.add(d)
                 hosts.append((d, f"推导自 {tag}"))
                 derived.append(d)
+
+    # ---------- 本地专项回灌 ----------
+    # 专项有自己的清单（lists/luckin.list + dist/luckin.snippet），但只订 merged.snippet
+    # 的人不该漏掉它。上游散落的同 App 规则已被 DEDICATED_EXCLUDES 挡掉，
+    # 这里补进去的正好是唯一一份，不会重复。
+    INLINE_SPECIALS = [("dist/luckin.snippet", "qx-kit 瑞幸")]
+    for rel, tag in INLINE_SPECIALS:
+        fp = ROOT / rel
+        if not fp.exists():
+            print(f"  ! 本地专项缺失，跳过：{rel}")
+            continue
+        parsed = parse_resource(fp.read_text(encoding="utf-8"), tag)
+        added = 0
+        for pattern, typ, target, _t in parsed.rewrites:
+            key = (pattern, typ, target)
+            if key in seen_rw:
+                continue
+            seen_rw[key] = tag
+            rewrites.append((pattern, typ, target, tag))
+            added += 1
+        print(f"  + 本地专项 {rel}：并入 {added} 条重写")
 
     # 冲突检测：同一 pattern 出现多种重写类型
     by_pat = {}
