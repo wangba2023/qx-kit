@@ -1,6 +1,6 @@
 # App 脚本（892 个）
 
-自动生成于 2026-12-27 03:59 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
+自动生成于 2026-12-27 04:01 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
 
 | 脚本 | slug | 规则 | MITM | 来源 |
 | :--- | :--- | ---: | ---: | :--- |
