@@ -1,7 +1,6 @@
 #!name=网易蜗牛读书 去广告
-#!desc=3 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
+#!desc=2 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
 # 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
 
 ^https?:\/\/easyreadfs\.nosdn\.127\.net\/ad-material\/ url reject-200
 ^https?:\/\/p\.du\.163\.com\/ad\/ url reject-200
-^https?:\/\/p\.du\.163\.com\/gain\/readtime\/info\.json url script-response-body https://raw.githubusercontent.com/deezertidal/private/main/wnds.js
