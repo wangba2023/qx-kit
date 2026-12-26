@@ -1,6 +1,6 @@
 # qx-kit 分流 · AI 服务
 # OpenAI / Claude / Gemini 这些
-# 72 条，来自 5 个上游（blackmatrix7/ios_rule_script）
+# 58 条，来自 3 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 proxy；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -39,23 +39,9 @@ HOST-KEYWORD,openai,proxy
 IP-CIDR,24.199.123.28/32,proxy
 IP-CIDR,64.23.132.171/32,proxy
 IP-ASN,20473,proxy
-HOST,servd-anthropic-website.b-cdn.net,proxy
+HOST,cdn.usefathom.com,proxy
 HOST-SUFFIX,anthropic.com,proxy
 HOST-SUFFIX,claude.ai,proxy
-HOST,cdn.usefathom.com,proxy
-HOST,ai.google.dev,proxy
-HOST,alkalimakersuite-pa.clients6.google.com,proxy
-HOST,makersuite.google.com,proxy
-HOST-SUFFIX,bard.google.com,proxy
-HOST-SUFFIX,deepmind.com,proxy
-HOST-SUFFIX,deepmind.google,proxy
-HOST-SUFFIX,gemini.google.com,proxy
-HOST-SUFFIX,generativeai.google,proxy
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,proxy
-HOST-SUFFIX,apis.google.com,proxy
-HOST-KEYWORD,colab,proxy
-HOST-KEYWORD,developerprofiles,proxy
-HOST-KEYWORD,generativelanguage,proxy
 HOST,api.msn.com,proxy
 HOST,api.statsig.com,proxy
 HOST,assets.msn.com,proxy

@@ -1,6 +1,6 @@
 # qx-kit 分流 · 游戏
 # Steam、主机商店，直连更省流量
-# 343 条，来自 7 个上游（blackmatrix7/ios_rule_script）
+# 326 条，来自 6 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 direct；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -81,23 +81,6 @@ IP-CIDR,205.196.6.0/24,direct
 IP-CIDR,208.64.200.0/22,direct
 IP-CIDR,208.78.164.0/22,direct
 IP-CIDR,45.121.184.0/24,direct
-HOST,csgo.wmsj.cn,direct
-HOST,dl.steam.clngaa.com,direct
-HOST,dl.steam.ksyna.com,direct
-HOST,dota2.wmsj.cn,direct
-HOST,st.dl.bscstorage.net,direct
-HOST,st.dl.eccdnx.com,direct
-HOST,st.dl.pinyuncloud.com,direct
-HOST,steampipe.steamcontent.tnkjmec.com,direct
-HOST,steampowered.com.8686c.com,direct
-HOST,steamstatic.com.8686c.com,direct
-HOST,wmsjsteam.com,direct
-HOST,xz.pphimalayanrt.com,direct
-HOST-SUFFIX,cm.steampowered.com,direct
-HOST-SUFFIX,steamchina.com,direct
-HOST-SUFFIX,steamcontent.com,direct
-HOST-SUFFIX,steamserver.net,direct
-HOST-SUFFIX,steamusercontent.com,direct
 HOST-SUFFIX,battlebreakers.com,direct
 HOST-SUFFIX,eac-cdn.com,direct
 HOST-SUFFIX,easy.ac,direct
