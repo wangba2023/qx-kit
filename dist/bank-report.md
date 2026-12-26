@@ -1,6 +1,6 @@
 # 银行 App 规则自动构建报告
 
-- 构建时间：2026-12-26 19:45
+- 构建时间：2026-12-26 19:47
 - 机构：28 ｜ App：47 ｜ 规则：199（启用 197，默认关闭 2）
 - 域名拦截：39 条 ｜ MITM 主机：84 个 ｜ 直连域名：187 条
 
@@ -8,14 +8,14 @@
 
 | 仓库 | 状态 | 命中条目 |
 | --- | --- | --- |
-| zirawell/R-Store | cloned | 132 |
-| fmz200/wool_scripts | cloned | 85 |
-| blackmatrix7/ios_rule_script | cloned | 170 |
-| Moli-X/Resources | cloned | 44 |
-| zqzess/rule_for_quantumultX | cloned | 26 |
-| sve1r/Rules-For-Quantumult-X | cloned | 53 |
-| xiaomaoJT/QxScript | cloned | 33 |
-| deezertidal/QuantumultX-Rewrite | cloned | 6 |
+| zirawell/R-Store | updated | 132 |
+| fmz200/wool_scripts | updated | 85 |
+| blackmatrix7/ios_rule_script | updated | 170 |
+| Moli-X/Resources | updated | 44 |
+| zqzess/rule_for_quantumultX | updated | 26 |
+| sve1r/Rules-For-Quantumult-X | updated | 53 |
+| xiaomaoJT/QxScript | updated | 33 |
+| deezertidal/QuantumultX-Rewrite | updated | 6 |
 
 ## 覆盖明细
 
