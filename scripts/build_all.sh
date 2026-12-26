@@ -77,6 +77,9 @@ step "图标库" python3 scripts/build_icons.py
 # ⑦.6 分类分流：把黑名单规则按用途归成 12 组，产出 lists/split/*.list
 step "分类分流" python3 scripts/build_lists.py
 
+# ⑦.7 页面统计：把 index.html 顶部和每张卡片上写死的数字刷成本次构建的真实值
+step "页面统计" python3 scripts/stamp_stats.py
+
 # ⑧ 自检：QuanX 不认的类型会让整份清单被拒收
 critical "语法自检" python3 scripts/check_qx.py
 

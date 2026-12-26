@@ -11,7 +11,7 @@
 
 [![最后提交](https://img.shields.io/github/last-commit/wangba2023/qx-kit/qx?style=flat-square&label=%E6%9C%80%E5%90%8E%E6%9B%B4%E6%96%B0&color=7c3aed)](https://github.com/wangba2023/qx-kit/commits/qx) [![每日全量](https://img.shields.io/github/actions/workflow/status/wangba2023/qx-kit/update.yml?branch=qx&style=flat-square&label=%E6%AF%8F%E6%97%A5%E5%85%A8%E9%87%8F&color=7c3aed)](https://github.com/wangba2023/qx-kit/actions/workflows/update.yml) [![仓库大小](https://img.shields.io/github/repo-size/wangba2023/qx-kit?style=flat-square&label=%E4%BB%93%E5%BA%93&color=7c3aed)](https://github.com/wangba2023/qx-kit)
 
-![App 分片](https://img.shields.io/badge/App%20%E5%88%86%E7%89%87-394-6d28d9?style=flat-square) ![App 脚本](https://img.shields.io/badge/App%20%E8%84%9A%E6%9C%AC-892-6d28d9?style=flat-square) ![重写](https://img.shields.io/badge/%E9%87%8D%E5%86%99-6%2C189-7c3aed?style=flat-square) ![过滤](https://img.shields.io/badge/%E8%BF%87%E6%BB%A4-2%2C959-7c3aed?style=flat-square) ![主机名](https://img.shields.io/badge/%E4%B8%BB%E6%9C%BA%E5%90%8D-2%2C767-8b5cf6?style=flat-square) ![去广告](https://img.shields.io/badge/%E5%8E%BB%E5%B9%BF%E5%91%8A-48.7%20%E4%B8%87-8b5cf6?style=flat-square)
+![App 分片](https://img.shields.io/badge/App%20%E5%88%86%E7%89%87-386-6d28d9?style=flat-square) ![App 脚本](https://img.shields.io/badge/App%20%E8%84%9A%E6%9C%AC-892-6d28d9?style=flat-square) ![重写](https://img.shields.io/badge/%E9%87%8D%E5%86%99-6%2C184-7c3aed?style=flat-square) ![过滤](https://img.shields.io/badge/%E8%BF%87%E6%BB%A4-2%2C959-7c3aed?style=flat-square) ![主机名](https://img.shields.io/badge/%E4%B8%BB%E6%9C%BA%E5%90%8D-2%2C759-8b5cf6?style=flat-square) ![去广告](https://img.shields.io/badge/%E5%8E%BB%E5%B9%BF%E5%91%8A-48.7%20%E4%B8%87-8b5cf6?style=flat-square)
 
 </div>
 
