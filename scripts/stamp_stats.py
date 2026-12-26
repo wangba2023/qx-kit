@@ -182,6 +182,38 @@ BADGES = [
 ]
 
 
+def _replace_rows(text, var, label, arr, changes, note):
+    """替换 `if (X) rows([...], X, '标签');` 里内嵌的那串数据"""
+    body = json.dumps(arr, ensure_ascii=False, separators=(",", ":"))
+    pat = re.compile(r"(if \(" + var + r"\) rows\()(.*?)(, " + var + r", '" + label + r"'\);)", re.S)
+    m = pat.search(text)
+    if not m:
+        return text
+    old = m.group(2)
+    if old == body:
+        return text
+    changes.append(f"{note}: {old.count(chr(34) + 's' + chr(34) + ':')} → {len(arr)} 条")
+    return text[:m.start(2)] + body + text[m.end(2):]
+
+
+def stamp_lists(text: str, root: Path, changes: list) -> str:
+    """App 分片列表和脚本列表是内嵌在页面里的，删了分片它不会自己消失，
+    必须按索引文件重新生成，否则页面上会留着指向已删文件的死卡片。"""
+    fp = root / "dist" / "apps-index.json"
+    if fp.exists():
+        d = json.loads(fp.read_text(encoding="utf-8"))
+        arr = [{"s": a["slug"], "n": a["name"], "f": a["snippet"],
+                "m": f'{a["rewrites"]} 重写 · {a["rules"]} 分流'} for a in d["apps"]]
+        text = _replace_rows(text, "A", "App", arr, changes, "页面·App 分片列表")
+    fp = root / "dist" / "scripts-index.json"
+    if fp.exists():
+        d = json.loads(fp.read_text(encoding="utf-8"))
+        arr = [{"s": a["slug"], "n": a["name"], "f": a["file"],
+                "m": f'{a["rules"]} 条重写 · {a["src"]}'} for a in d["items"]]
+        text = _replace_rows(text, "S", "脚本", arr, changes, "页面·脚本列表")
+    return text
+
+
 def stamp_readme(text: str, s: dict) -> tuple[str, list]:
     changes = []
     for label, key in BADGES:
@@ -204,6 +236,7 @@ def main() -> int:
 
     idx = INDEX.read_text(encoding="utf-8")
     new_idx, ch = stamp_index(idx, s)
+    new_idx = stamp_lists(new_idx, ROOT, ch)
     rdm = README.read_text(encoding="utf-8")
     new_rdm, ch2 = stamp_readme(rdm, s)
     ch += ch2
