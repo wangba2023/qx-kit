@@ -1061,8 +1061,7 @@ def annotate_main():
 
     layer, owner_cnt = collections.Counter(), collections.Counter()
     summary = []
-    for name in ("adblock-keywords.list", "adblock-mini.list",
-                 "adblock-standard.list", "adblock-full.list"):
+    for name in ("adblock-keywords.list", "adblock-mini.list", "adblock-full.list"):
         src = os.path.join(args.srcdir, name)
         if not os.path.exists(src):
             print(f"跳过（不存在）：{src}", file=sys.stderr)
@@ -1086,9 +1085,9 @@ def annotate_main():
 
 # ======================= ⑤ 出表 =======================
 # 一条规则一行的全量注释表、关键词表、归属排行、统计摘要
-VER_ORDER = {"极简版": 0, "标准版": 1, "完整版": 2, "关键词规则": 3}
-FILES = (("adblock-mini.list", "极简版"), ("adblock-standard.list", "标准版"),
-         ("adblock-full.list", "完整版"), ("adblock-keywords.list", "关键词规则"))
+VER_ORDER = {"极简版": 0, "完整版": 1, "关键词规则": 2}
+FILES = (("adblock-mini.list", "极简版"), ("adblock-full.list", "完整版"),
+         ("adblock-keywords.list", "关键词规则"))
 
 
 def load(path, ver):
@@ -1117,8 +1116,7 @@ def table_main():
     p = lambda n: os.path.join(args.outdir, n)  # noqa: E731
 
     sets = {ver: load(os.path.join(args.srcdir, fn), ver) for fn, ver in FILES}
-    full, kw, mini, std = (sets["完整版"], sets["关键词规则"],
-                           sets["极简版"], sets["标准版"])
+    full, kw, mini = sets["完整版"], sets["关键词规则"], sets["极简版"]
     if not full:
         raise SystemExit("完整版 .list 缺失，先运行 merge_rules.py")
 
@@ -1144,8 +1142,6 @@ def table_main():
             vers = []
             if (kind, value) in mini:
                 vers.append("极简版")
-            if (kind, value) in std:
-                vers.append("标准版")
             if (kind, value) in full:
                 vers.append("完整版")
             if (kind, value) in kw:
@@ -1378,7 +1374,6 @@ def merge_main():
         print(f"{path}: {n} 条 / {os.path.getsize(path) / 1048576:.2f} MB", flush=True)
         return n
 
-    std = dump("adblock-standard.list", "去广告合集 · 标准版", 1)
     mini = dump("adblock-mini.list", "去广告合集 · 极简版", 2)
     full = dump("adblock-full.list", "去广告合集 · 完整版", 1)
     kw = dump("adblock-keywords.list", "可选：关键词规则（需在 QX 中手动启用）", 99,
@@ -1387,7 +1382,7 @@ def merge_main():
     print("HOST", len(rules["host"]), "SUF", len(rules["host-suffix"]),
           "IP", len(rules["ip-cidr"]), "IP6", len(rules["ip-cidr6"]),
           "KW", len(rules["host-keyword"]))
-    print("STD", std, "MINI", mini, "FULL", full, "KWset", kw)
+    print("MINI", mini, "FULL", full, "KWset", kw)
     print("SKIP", skipped)
 
 

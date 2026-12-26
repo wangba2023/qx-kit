@@ -40,7 +40,7 @@ RULE_SECTION = ("filter_local", "filter_remote")
 META = re.compile(r"^#!|^#|^;|^\s*$")
 
 
-PURE_LIST = ("filters.snippet", "adblock-mini.list", "adblock-standard.list",
+PURE_LIST = ("filters.snippet", "adblock-mini.list",
              "adblock-full.list", "adblock-keywords.list",
              "bank-direct.list", "bank-filter.list", "DouYin.list", "soul.list", "didi.list",
              "china-mobile.list", "xiaomao-adaway.list", "xiaomao-xhs.list",

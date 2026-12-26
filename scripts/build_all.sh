@@ -45,8 +45,8 @@ critical() {
 step "广告清单" bash -c '
   cd adblock &&
   python3 qx-adblock.py all &&
-  cp output/src/adblock-mini.list output/src/adblock-standard.list \
-     output/src/adblock-full.list output/src/adblock-keywords.list . &&
+  cp output/src/adblock-mini.list output/src/adblock-full.list \
+     output/src/adblock-keywords.list . &&
   sed -i "/^# 自动更新：/d" adblock-*.list
 '
 

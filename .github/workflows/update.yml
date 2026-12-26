@@ -73,7 +73,7 @@ jobs:
             lists/xiaomao-adaway.list lists/xiaomao-xhs.list data/xiaomao-domains.txt \
             dist/scripts dist/index/scripts-index.json dist/index/scripts-index.md data/hosts/scripts-hosts.txt \
             vendor/chxm1023 data/hosts/chxm-hosts.txt lists/chxm-fake.list lists/chxm-fanqiead.list \
-            adblock/adblock-mini.list adblock/adblock-standard.list adblock/adblock-full.list \
+            adblock/adblock-mini.list adblock/adblock-full.list \
             adblock/adblock-keywords.list
 
       - name: 输出摘要
@@ -88,7 +88,7 @@ jobs:
             echo "| App 脚本 | $(ls dist/scripts/*.snippet 2>/dev/null | wc -l) |"
             echo "| 其中 chxm1023 | $(ls dist/scripts/chxm-*.snippet 2>/dev/null | wc -l) |"
             echo "| MITM 主机名 | $(grep -o ',' dist/hostname.txt 2>/dev/null | wc -l) |"
-            echo "| 广告极简/标准/全量 | $(grep -vc '^#' adblock/adblock-mini.list 2>/dev/null || echo 0) / $(grep -vc '^#' adblock/adblock-standard.list 2>/dev/null || echo 0) / $(grep -vc '^#' adblock/adblock-full.list 2>/dev/null || echo 0) |"
+            echo "| 广告极简/全量 | $(grep -vc '^#' adblock/adblock-mini.list 2>/dev/null || echo 0) / $(grep -vc '^#' adblock/adblock-full.list 2>/dev/null || echo 0) |"
             echo ""
             if [ -n "${FAILED_STEPS:-}" ]; then
               echo "> [!WARNING]"
