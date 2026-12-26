@@ -1378,8 +1378,8 @@ def merge_main():
         print(f"{path}: {n} 条 / {os.path.getsize(path) / 1048576:.2f} MB", flush=True)
         return n
 
-    std = dump("adblock-standard.list", "去广告合集 · 标准版", 2)
-    mini = dump("adblock-mini.list", "去广告合集 · 极简版", 3)
+    std = dump("adblock-standard.list", "去广告合集 · 标准版", 1)
+    mini = dump("adblock-mini.list", "去广告合集 · 极简版", 2)
     full = dump("adblock-full.list", "去广告合集 · 完整版", 1)
     kw = dump("adblock-keywords.list", "可选：关键词规则（需在 QX 中手动启用）", 99,
               keywords=True, ips=False, domains=False)
