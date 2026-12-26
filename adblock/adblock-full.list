@@ -1,7 +1,7 @@
 # 去广告合集 · 完整版
 # 合并去重自 11 个规则源，共 488066 条
 # Quantumult X 原生 filter 语法
-# 自动更新：2026-12-26 20:16 UTC
+# 自动更新：2026-12-26 20:25 UTC
 
 host, 0.code.cotsta.ru, reject
 host, 00-gov.cn, reject
