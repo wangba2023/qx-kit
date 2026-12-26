@@ -1,6 +1,7 @@
 # 可选：关键词规则（需在 QX 中手动启用）
-# 合并去重自 11 个规则源，共 409 条
+# 合并去重自 8 个规则源，共 402 条
 # Quantumult X 原生 filter 语法
+# 自动更新：2026-12-26 20:33 UTC
 
 host-keyword, -ad-sign.byteimg.com, reject
 host-keyword, -ad.a.yximgs.com, reject
@@ -90,7 +91,6 @@ host-keyword, adserver, reject
 host-keyword, adservice, reject
 host-keyword, adservice.kugou.com, reject
 host-keyword, adsfilebssdlbig.ali.kugou.com, reject
-host-keyword, adsh, reject
 host-keyword, adshare.toutiao.com, reject
 host-keyword, adsmogo, reject
 host-keyword, adspace, reject
@@ -106,7 +106,6 @@ host-keyword, advertmarket, reject
 host-keyword, adwords, reject
 host-keyword, afpapi.alimama.com, reject
 host-keyword, allyes, reject
-host-keyword, analysis, reject
 host-keyword, analysys, reject
 host-keyword, analytics, reject
 host-keyword, analytics-cdn, reject
@@ -118,7 +117,6 @@ host-keyword, api.freed.so, reject
 host-keyword, api.sobot.com, reject
 host-keyword, apiinit.amap.com, reject
 host-keyword, apimg.qunliao.info, reject
-host-keyword, app-analytics, reject
 host-keyword, app-log, reject
 host-keyword, app.51y5.net, reject
 host-keyword, applog, reject
@@ -149,7 +147,6 @@ host-keyword, clk.gentags.net, reject
 host-keyword, cm-10-134.getui.com, reject
 host-keyword, cm-10-35.getui.com, reject
 host-keyword, cmpworker, reject
-host-keyword, cnzz, reject
 host-keyword, collectionpv.che168.com, reject
 host-keyword, config.51y5.net, reject
 host-keyword, config.y5en.com, reject
@@ -231,7 +228,6 @@ host-keyword, keplerapi.jd.com, reject
 host-keyword, kgipadstat.kugou.com, reject
 host-keyword, kgipadstatbak.kugou.com, reject
 host-keyword, kgstaticdlbssdlbig.tx.kugou.com, reject
-host-keyword, lianmeng, reject
 host-keyword, lieyou, reject
 host-keyword, lkme.cc, reject
 host-keyword, load.gtm, reject
@@ -264,7 +260,6 @@ host-keyword, mobaders, reject
 host-keyword, mobads.baidu.com, reject
 host-keyword, mobilead.kuwo.cn, reject
 host-keyword, mon.zijieapi.com, reject
-host-keyword, monitor, reject
 host-keyword, mpos-pic.helipay.com, reject
 host-keyword, mquic-, reject
 host-keyword, msadcenter, reject
@@ -387,7 +382,6 @@ host-keyword, uedas, reject
 host-keyword, umeng, reject
 host-keyword, umtrack, reject
 host-keyword, uop.umeng.com, reject
-host-keyword, uploadmobiledata, reject
 host-keyword, usage, reject
 host-keyword, utiq, reject
 host-keyword, utp-dmp.ucweb.com, reject
