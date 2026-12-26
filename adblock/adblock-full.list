@@ -1,5 +1,5 @@
 # 去广告合集 · 完整版
-# 合并去重自 39 个规则源，共 487971 条
+# 合并去重自 39 个规则源，共 487972 条
 # Quantumult X 原生 filter 语法
 
 host, 0.code.cotsta.ru, reject
@@ -272228,6 +272228,7 @@ host-suffix, manclub.fan, reject
 host-suffix, manclub.vin, reject
 host-suffix, manconohoch.guru, reject
 host-suffix, manconsider.com, reject
+host-suffix, mandalafairy.com, reject
 host-suffix, mandalamutt.cyou, reject
 host-suffix, mandantnutter.top, reject
 host-suffix, mandarin.net.au, reject

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 23:46",
- "count": 392,
+ "updated": "2026-12-26 23:50",
+ "count": 386,
  "apps": [
   {
    "slug": "adultramax",
@@ -79,20 +79,6 @@
    "list": "lists/apps/xima.list"
   },
   {
-   "slug": "amap",
-   "name": "高德地图",
-   "rewrites": 39,
-   "rules": 14,
-   "hosts": 6,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/amap.snippet",
-   "list": "lists/apps/amap.list"
-  },
-  {
    "slug": "weibo",
    "name": "微博",
    "rewrites": 38,
@@ -143,6 +129,19 @@
    ],
    "snippet": "dist/apps/xianyu.snippet",
    "list": null
+  },
+  {
+   "slug": "amap",
+   "name": "高德地图",
+   "rewrites": 29,
+   "rules": 14,
+   "hosts": 5,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/amap.snippet",
+   "list": "lists/apps/amap.list"
   },
   {
    "slug": "mgtv",
@@ -198,20 +197,6 @@
    "list": null
   },
   {
-   "slug": "soul",
-   "name": "Soul",
-   "rewrites": 23,
-   "rules": 9,
-   "hosts": 11,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/soul.snippet",
-   "list": "lists/apps/soul.list"
-  },
-  {
    "slug": "qidianreading",
    "name": "起点读书",
    "rewrites": 22,
@@ -223,6 +208,19 @@
    ],
    "snippet": "dist/apps/qidianreading.snippet",
    "list": null
+  },
+  {
+   "slug": "soul",
+   "name": "Soul",
+   "rewrites": 22,
+   "rules": 9,
+   "hosts": 11,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/soul.snippet",
+   "list": "lists/apps/soul.list"
   },
   {
    "slug": "xueqiu",
@@ -265,6 +263,19 @@
    "list": "lists/apps/fanqienovel.list"
   },
   {
+   "slug": "kuwomusic",
+   "name": "酷我音乐",
+   "rewrites": 21,
+   "rules": 17,
+   "hosts": 12,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/kuwomusic.snippet",
+   "list": "lists/apps/kuwomusic.list"
+  },
+  {
    "slug": "diditaxi",
    "name": "滴滴出行",
    "rewrites": 20,
@@ -300,20 +311,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/neteasecloudmusic.snippet",
-   "list": null
-  },
-  {
-   "slug": "kuwo",
-   "name": "波点音乐",
-   "rewrites": 19,
-   "rules": 0,
-   "hosts": 11,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/kuwo.snippet",
    "list": null
   },
   {
@@ -369,20 +366,6 @@
    "list": "lists/apps/iqiyi.list"
   },
   {
-   "slug": "keep",
-   "name": "Keep",
-   "rewrites": 18,
-   "rules": 3,
-   "hosts": 3,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/keep.snippet",
-   "list": "lists/apps/keep.list"
-  },
-  {
    "slug": "baiduinputmethod",
    "name": "百度输入法",
    "rewrites": 17,
@@ -394,6 +377,19 @@
    ],
    "snippet": "dist/apps/baiduinputmethod.snippet",
    "list": null
+  },
+  {
+   "slug": "keep",
+   "name": "Keep",
+   "rewrites": 17,
+   "rules": 3,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/keep.snippet",
+   "list": "lists/apps/keep.list"
   },
   {
    "slug": "kugou",
@@ -479,7 +475,6 @@
    "hosts": 1,
    "src": [
     "fmz200",
-    "yfamilys",
     "zirawell"
    ],
    "snippet": "dist/apps/renrenvideo.snippet",
@@ -626,18 +621,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/kakamobi.snippet",
-   "list": null
-  },
-  {
-   "slug": "multisearch",
-   "name": "MultiSearch",
-   "rewrites": 12,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/multisearch.snippet",
    "list": null
   },
   {
@@ -951,19 +934,6 @@
    "list": null
   },
   {
-   "slug": "qimaonovel",
-   "name": "七猫小说",
-   "rewrites": 8,
-   "rules": 7,
-   "hosts": 9,
-   "src": [
-    "fmz200",
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/qimaonovel.snippet",
-   "list": "lists/apps/qimaonovel.list"
-  },
-  {
    "slug": "samclub",
    "name": "山姆会员商店",
    "rewrites": 8,
@@ -1040,6 +1010,19 @@
    ],
    "snippet": "dist/apps/baidumaps.snippet",
    "list": "lists/apps/baidumaps.list"
+  },
+  {
+   "slug": "bodianmusic",
+   "name": "波点音乐",
+   "rewrites": 7,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "yfamilys"
+   ],
+   "snippet": "dist/apps/bodianmusic.snippet",
+   "list": null
   },
   {
    "slug": "caiyunapp",
@@ -1169,6 +1152,18 @@
    ],
    "snippet": "dist/apps/mishop.snippet",
    "list": null
+  },
+  {
+   "slug": "qimaonovel",
+   "name": "七猫小说",
+   "rewrites": 7,
+   "rules": 7,
+   "hosts": 8,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/qimaonovel.snippet",
+   "list": "lists/apps/qimaonovel.list"
   },
   {
    "slug": "qqmusic",
@@ -1337,19 +1332,6 @@
    "list": "lists/apps/kingsoftpowerword.list"
   },
   {
-   "slug": "kuwomusic",
-   "name": "酷我音乐",
-   "rewrites": 6,
-   "rules": 18,
-   "hosts": 7,
-   "src": [
-    "fmz200",
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/kuwomusic.snippet",
-   "list": "lists/apps/kuwomusic.list"
-  },
-  {
    "slug": "leke",
    "name": "乐刻",
    "rewrites": 6,
@@ -1373,19 +1355,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/neteaseyanxuan.snippet",
-   "list": null
-  },
-  {
-   "slug": "peiyinxiu",
-   "name": "配音秀",
-   "rewrites": 6,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/peiyinxiu.snippet",
    "list": null
   },
   {
@@ -1688,6 +1657,18 @@
     "zirawell"
    ],
    "snippet": "dist/apps/one.snippet",
+   "list": null
+  },
+  {
+   "slug": "peiyinxiu",
+   "name": "配音秀",
+   "rewrites": 5,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "zirawell"
+   ],
+   "snippet": "dist/apps/peiyinxiu.snippet",
    "list": null
   },
   {
@@ -2121,20 +2102,6 @@
    "list": "lists/apps/pconline.list"
   },
   {
-   "slug": "peoplesdaily",
-   "name": "人民日报",
-   "rewrites": 4,
-   "rules": 0,
-   "hosts": 3,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/peoplesdaily.snippet",
-   "list": null
-  },
-  {
    "slug": "quark",
    "name": "夸克",
    "rewrites": 4,
@@ -2399,6 +2366,19 @@
     "fmz200"
    ],
    "snippet": "dist/apps/zhongtongexpress.snippet",
+   "list": null
+  },
+  {
+   "slug": "zuiyou",
+   "name": "最右",
+   "rewrites": 4,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/zuiyou.snippet",
    "list": null
   },
   {
@@ -2728,20 +2708,6 @@
    "list": null
   },
   {
-   "slug": "huangyouxiangji",
-   "name": "黄油相机",
-   "rewrites": 3,
-   "rules": 3,
-   "hosts": 2,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/huangyouxiangji.snippet",
-   "list": "lists/apps/huangyouxiangji.list"
-  },
-  {
    "slug": "ifind",
    "name": "同花顺",
    "rewrites": 3,
@@ -2753,33 +2719,6 @@
    ],
    "snippet": "dist/apps/ifind.snippet",
    "list": "lists/apps/ifind.list"
-  },
-  {
-   "slug": "izuiyou",
-   "name": "皮皮搞笑",
-   "rewrites": 3,
-   "rules": 0,
-   "hosts": 3,
-   "src": [
-    "fmz200",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/izuiyou.snippet",
-   "list": null
-  },
-  {
-   "slug": "jianxun",
-   "name": "简讯",
-   "rewrites": 3,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/jianxun.snippet",
-   "list": null
   },
   {
    "slug": "jingxi",
@@ -2857,20 +2796,6 @@
    "list": null
   },
   {
-   "slug": "lanjiyin",
-   "name": "蓝基因",
-   "rewrites": 3,
-   "rules": 1,
-   "hosts": 2,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/lanjiyin.snippet",
-   "list": "lists/apps/lanjiyin.list"
-  },
-  {
    "slug": "liepin",
    "name": "猎聘",
    "rewrites": 3,
@@ -2906,20 +2831,6 @@
     "fmz200"
    ],
    "snippet": "dist/apps/luosendiandian.snippet",
-   "list": null
-  },
-  {
-   "slug": "makalongwantu",
-   "name": "马卡龙玩图",
-   "rewrites": 3,
-   "rules": 0,
-   "hosts": 2,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/makalongwantu.snippet",
    "list": null
   },
   {
@@ -3036,6 +2947,19 @@
    "list": null
   },
   {
+   "slug": "peoplesdaily",
+   "name": "人民日报",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/peoplesdaily.snippet",
+   "list": null
+  },
+  {
    "slug": "pinganhaochezhu",
    "name": "平安好车主",
    "rewrites": 3,
@@ -3061,20 +2985,6 @@
    "list": null
   },
   {
-   "slug": "pipix",
-   "name": "皮皮虾",
-   "rewrites": 3,
-   "rules": 3,
-   "hosts": 2,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/pipix.snippet",
-   "list": "lists/apps/pipix.list"
-  },
-  {
    "slug": "qiongyou",
    "name": "穷游",
    "rewrites": 3,
@@ -3085,30 +2995,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/qiongyou.snippet",
-   "list": null
-  },
-  {
-   "slug": "rzxj",
-   "name": "日杂相机",
-   "rewrites": 3,
-   "rules": 0,
-   "hosts": 2,
-   "src": [
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/rzxj.snippet",
-   "list": null
-  },
-  {
-   "slug": "seven",
-   "name": "7分钟HIIT运动",
-   "rewrites": 3,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/seven.snippet",
    "list": null
   },
   {
@@ -3903,18 +3789,6 @@
    "list": "lists/apps/gomeappliances.list"
   },
   {
-   "slug": "grow",
-   "name": "Grow",
-   "rewrites": 2,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/grow.snippet",
-   "list": null
-  },
-  {
    "slug": "guaishouchongdian",
    "name": "怪兽充电",
    "rewrites": 2,
@@ -3993,6 +3867,19 @@
    "list": null
   },
   {
+   "slug": "huangyouxiangji",
+   "name": "黄油相机",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/huangyouxiangji.snippet",
+   "list": "lists/apps/huangyouxiangji.list"
+  },
+  {
    "slug": "huashengditie",
    "name": "花生地铁",
    "rewrites": 2,
@@ -4068,6 +3955,19 @@
    "list": null
   },
   {
+   "slug": "jianxun",
+   "name": "简讯",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/jianxun.snippet",
+   "list": null
+  },
+  {
    "slug": "jiayouguangdong",
    "name": "加油广东",
    "rewrites": 2,
@@ -4104,20 +4004,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/jijianhuilv.snippet",
-   "list": null
-  },
-  {
-   "slug": "kanlixiang",
-   "name": "看理想",
-   "rewrites": 2,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "fmz200",
-    "yfamilys",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/kanlixiang.snippet",
    "list": null
   },
   {
@@ -4195,6 +4081,19 @@
     "zirawell"
    ],
    "snippet": "dist/apps/lvtusuishenting.snippet",
+   "list": null
+  },
+  {
+   "slug": "makalongwantu",
+   "name": "马卡龙玩图",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/makalongwantu.snippet",
    "list": null
   },
   {
@@ -4411,6 +4310,19 @@
    ],
    "snippet": "dist/apps/pikpak.snippet",
    "list": null
+  },
+  {
+   "slug": "pipix",
+   "name": "皮皮虾",
+   "rewrites": 2,
+   "rules": 3,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/pipix.snippet",
+   "list": "lists/apps/pipix.list"
   },
   {
    "slug": "pixiv",
@@ -4640,6 +4552,19 @@
     "zirawell"
    ],
    "snippet": "dist/apps/tmallgenie.snippet",
+   "list": null
+  },
+  {
+   "slug": "tmuyun",
+   "name": "掌上鹿城",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 1,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/tmuyun.snippet",
    "list": null
   },
   {
@@ -4873,8 +4798,7 @@
    "rules": 0,
    "hosts": 1,
    "src": [
-    "fmz200",
-    "zirawell"
+    "fmz200"
    ],
    "snippet": "dist/apps/xishiyan.snippet",
    "list": null
@@ -4978,18 +4902,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/zhuzheer.snippet",
-   "list": null
-  },
-  {
-   "slug": "zuiyou",
-   "name": "最右",
-   "rewrites": 2,
-   "rules": 0,
-   "hosts": 2,
-   "src": [
-    "fmz200"
-   ],
-   "snippet": "dist/apps/zuiyou.snippet",
    "list": null
   },
   {
