@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 04:35",
+ "updated": "2026-12-27 04:39",
  "count": 386,
  "apps": [
   {
@@ -144,19 +144,6 @@
    "list": "lists/apps/amap.list"
   },
   {
-   "slug": "mangotv",
-   "name": "芒果TV",
-   "rewrites": 27,
-   "rules": 29,
-   "hosts": 2,
-   "src": [
-    "fmz200",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/mangotv.snippet",
-   "list": "lists/apps/mangotv.list"
-  },
-  {
    "slug": "meituan",
    "name": "美团",
    "rewrites": 25,
@@ -263,17 +250,17 @@
    "list": "lists/apps/fanqienovel.list"
   },
   {
-   "slug": "kuwomusic",
-   "name": "酷我音乐",
+   "slug": "xiaomang",
+   "name": "小芒",
    "rewrites": 21,
-   "rules": 17,
-   "hosts": 12,
+   "rules": 0,
+   "hosts": 3,
    "src": [
     "fmz200",
     "zirawell"
    ],
-   "snippet": "dist/apps/kuwomusic.snippet",
-   "list": "lists/apps/kuwomusic.list"
+   "snippet": "dist/apps/xiaomang.snippet",
+   "list": null
   },
   {
    "slug": "diditaxi",
@@ -311,6 +298,20 @@
     "zirawell"
    ],
    "snippet": "dist/apps/neteasecloudmusic.snippet",
+   "list": null
+  },
+  {
+   "slug": "bodianmusic",
+   "name": "波点音乐",
+   "rewrites": 19,
+   "rules": 0,
+   "hosts": 11,
+   "src": [
+    "fmz200",
+    "yfamilys",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/bodianmusic.snippet",
    "list": null
   },
   {
@@ -545,6 +546,18 @@
    ],
    "snippet": "dist/apps/sohu.snippet",
    "list": "lists/apps/sohu.list"
+  },
+  {
+   "slug": "mangotv",
+   "name": "芒果TV",
+   "rewrites": 13,
+   "rules": 29,
+   "hosts": 1,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/mangotv.snippet",
+   "list": "lists/apps/mangotv.list"
   },
   {
    "slug": "netease",
@@ -1012,19 +1025,6 @@
    "list": "lists/apps/baidumaps.list"
   },
   {
-   "slug": "bodianmusic",
-   "name": "波点音乐",
-   "rewrites": 7,
-   "rules": 0,
-   "hosts": 3,
-   "src": [
-    "fmz200",
-    "yfamilys"
-   ],
-   "snippet": "dist/apps/bodianmusic.snippet",
-   "list": null
-  },
-  {
    "slug": "caiyunapp",
    "name": "彩云天气",
    "rewrites": 7,
@@ -1330,6 +1330,18 @@
    ],
    "snippet": "dist/apps/kingsoftpowerword.snippet",
    "list": "lists/apps/kingsoftpowerword.list"
+  },
+  {
+   "slug": "kuwomusic",
+   "name": "酷我音乐",
+   "rewrites": 6,
+   "rules": 17,
+   "hosts": 6,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/kuwomusic.snippet",
+   "list": "lists/apps/kuwomusic.list"
   },
   {
    "slug": "leke",
@@ -1820,18 +1832,6 @@
     "zirawell"
    ],
    "snippet": "dist/apps/xiaocanbawangcan.snippet",
-   "list": null
-  },
-  {
-   "slug": "xiaomang",
-   "name": "小芒",
-   "rewrites": 5,
-   "rules": 0,
-   "hosts": 2,
-   "src": [
-    "fmz200"
-   ],
-   "snippet": "dist/apps/xiaomang.snippet",
    "list": null
   },
   {
@@ -2369,19 +2369,6 @@
    "list": null
   },
   {
-   "slug": "zuiyou",
-   "name": "最右",
-   "rewrites": 4,
-   "rules": 0,
-   "hosts": 3,
-   "src": [
-    "fmz200",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/zuiyou.snippet",
-   "list": null
-  },
-  {
    "slug": "163mail",
    "name": "网易邮箱大师",
    "rewrites": 3,
@@ -2719,6 +2706,19 @@
    ],
    "snippet": "dist/apps/ifind.snippet",
    "list": "lists/apps/ifind.list"
+  },
+  {
+   "slug": "izuiyou",
+   "name": "皮皮搞笑",
+   "rewrites": 3,
+   "rules": 0,
+   "hosts": 3,
+   "src": [
+    "fmz200",
+    "zirawell"
+   ],
+   "snippet": "dist/apps/izuiyou.snippet",
+   "list": null
   },
   {
    "slug": "jingxi",
@@ -4555,19 +4555,6 @@
    "list": null
   },
   {
-   "slug": "tmuyun",
-   "name": "掌上鹿城",
-   "rewrites": 2,
-   "rules": 0,
-   "hosts": 1,
-   "src": [
-    "fmz200",
-    "zirawell"
-   ],
-   "snippet": "dist/apps/tmuyun.snippet",
-   "list": null
-  },
-  {
    "slug": "txtv",
    "name": "腾讯视频",
    "rewrites": 2,
@@ -4798,7 +4785,8 @@
    "rules": 0,
    "hosts": 1,
    "src": [
-    "fmz200"
+    "fmz200",
+    "zirawell"
    ],
    "snippet": "dist/apps/xishiyan.snippet",
    "list": null
@@ -4902,6 +4890,18 @@
     "zirawell"
    ],
    "snippet": "dist/apps/zhuzheer.snippet",
+   "list": null
+  },
+  {
+   "slug": "zuiyou",
+   "name": "最右",
+   "rewrites": 2,
+   "rules": 0,
+   "hosts": 2,
+   "src": [
+    "fmz200"
+   ],
+   "snippet": "dist/apps/zuiyou.snippet",
    "list": null
   },
   {
