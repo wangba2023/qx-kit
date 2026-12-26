@@ -58,6 +58,7 @@ step "银行规则" python3 scripts/build_bank.py
 # ③④⑤ 三个 App 专项
 step "Soul 规则" python3 scripts/build_soul.py
 step "滴滴规则" python3 scripts/build_didi.py
+step "瑞幸规则" python3 scripts/build_luckin.py
 step "中国移动规则" python3 scripts/build_chinamobile.py
 
 # ⑥ App 分片 + 脚本（五段有先后依赖，不能并行）

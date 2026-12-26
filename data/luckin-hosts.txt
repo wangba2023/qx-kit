@@ -1,0 +1,2 @@
+# 瑞幸的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）
+hostname = capi.lkcoffee.com, capisk.lkcoffee.com, ecapi.lkcoffee.com

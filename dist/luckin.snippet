@@ -1,0 +1,8 @@
+#!name=瑞幸咖啡去广告
+#!desc=3 条重写：开屏广告、首页/菜单页弹窗、我的页促销双卡与横幅、分类间横幅、新人/AR 营销、任务推送条、跑马灯、底栏特惠角标；生成于 2026-12-26 22:47 (UTC+8)
+#!author=qx-kit build_luckin.py（上游：杏九 XinG9102）
+# 不要带 [rewrite_local] / [mitm] 段落头；主机名在 dist/hostname.txt 里统一粘。
+
+^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/ad\/deviceReport url reject
+^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/(?:sys\/(?:(?:homePage|menu)\/contactor\/modules|(?:homePage\/)?common\/modules)|user\/alipay\/) url script-request-body https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/refs/heads/main/LuckinCoffee.js
+^https?:\/\/(?:e?capi|capisk)\.lkcoffee\.com\/resource\/(m\/(gatekeeper\/batchmodulecontrol|sys\/(config\/value|app\/(adposNew|carousel)|(homePage|menu)\/contactor\/modules|(homePage\/)?common\/modules|visual\/effect\/modules|base\/myLittleLuck)|aigc\/showAIButton|eorder\/product\/popHomepageFeedList|activity\/newDormantUser|promotion\/giftCard\/topPage|growUp\/calendarList)|core\/(v3\/product\/menuAdditional|v2\/menu\/recommenderScene)|user\/task\/taskMenuPushBar|seckill\/ar\/campaignBaseInfo)(\?|$) url script-response-body https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/refs/heads/main/LuckinCoffee.js

@@ -1,0 +1,5 @@
+# 瑞幸咖啡规则抓取源（一行一个 URL，build_luckin.py 会挨个拉）
+# 上游：杏九 XinG9102 —— 分流（HTTPDNS 全量拦截）+ 重写（开屏、弹窗、横幅、跑马灯）
+# 两个文件配套使用：list 负责把 HTTPDNS 的解析请求掐掉，snippet 靠 MITM 改写接口返回
+https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/refs/heads/main/LuckinCoffee.list
+https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/refs/heads/main/LuckinCoffee.snippet

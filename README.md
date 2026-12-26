@@ -29,6 +29,20 @@
 | `docs/` | 网页与图标库，Pages 的根目录 |
 | `vendor/` | 第三方代码 |
 
+### 专项分类
+
+`data/special/` 下按 App 分目录，结构统一：`sources.list`（上游抓取源）→ `curated.list` / `curated.snippet` / `curated.hosts`（人工校准，优先级高于抓取）→ 构建脚本产出 `lists/` 与 `dist/`。
+
+| 专项 | 目录 | 分流产物 | 重写产物 |
+|---|---|---|---|
+| 银行 | `special/bank/` | `dist/bank-direct.list`、`dist/bank-filter.list` | `dist/bank.snippet` |
+| 中国移动 | `special/china-mobile/` | `lists/china-mobile.list` | `dist/china-mobile.snippet` |
+| 滴滴出行 | `special/didi/` | `lists/didi.list` | `dist/didi.snippet` |
+| Soul | `special/soul/` | `lists/soul.list` | `dist/soul.snippet` |
+| 瑞幸咖啡 | `special/luckin/` | `lists/luckin.list` | `dist/luckin.snippet` |
+
+新增一个专项 = 建目录 + 拷一份 `build_didi.py` 改名改 `HINT` + 在 `build_all.sh` 加一行。
+
 ## 免责
 
 - 所有规则来自第三方公开仓库，版权归各自上游；本仓只做抓取、归并、去重、格式转换。
