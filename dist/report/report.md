@@ -1,6 +1,6 @@
 # 合并报告
 
-生成时间：2026-12-27 04:01 (UTC+8)
+生成时间：2026-12-27 04:08 (UTC+8)
 
 - 重写规则 **6191** 条
 - 主机名 **2768** 个（其中自动推导 3 个）
@@ -42,7 +42,7 @@
 | 27 | XiaoMaoXiaoShuiMian.js | ✅ 成功 | 4 | 0 | 0 | 0 | 1371 B |
 | 28 | XiaoMaoHuanXiu.js | ✅ 成功 | 2 | 0 | 1 | 0 | 1064 B |
 | 29 | UnblockURLinWeChat.conf | ✅ 成功 | 1 | 0 | 0 | 0 | 677 B |
-| 30 | adultramax.conf | 🟡 缓存 | 4195 | 195 | 700 | 4343 | 抓取失败，用缓存：HTTPError: HTTP Error 429: Too Many Requests |
+| 30 | adultramax.conf | ✅ 成功 | 4195 | 195 | 700 | 4343 | 800435 B |
 | 31 | StartUpAds.conf | ✅ 成功 | 1 | 0 | 0 | 503 | 61746 B |
 
 ## 未合并的构造（QuanX 无等价写法）

@@ -1,7 +1,6 @@
 # 可选：关键词规则（需在 QX 中手动启用）
 # 合并去重自 16 个规则源，共 409 条
 # Quantumult X 原生 filter 语法
-# 自动更新：2026-12-26 20:06 UTC
 
 host-keyword, -ad-sign.byteimg.com, reject
 host-keyword, -ad.a.yximgs.com, reject
