@@ -1,12 +1,12 @@
 # 合并报告
 
-生成时间：2026-12-26 19:44 (UTC+8)
+生成时间：2026-12-26 19:45 (UTC+8)
 
-- 重写规则 **2454** 条
-- 主机名 **2759** 个（其中自动推导 2 个）
-- 过滤规则 **2769** 条
-- 丢弃/跳过 **20** 条
-- 同 pattern 多类型冲突 **109** 组（QuanX 按命中顺序生效，一般无需处理）
+- 重写规则 **6189** 条
+- 主机名 **2766** 个（其中自动推导 3 个）
+- 过滤规则 **2959** 条
+- 丢弃/跳过 **24** 条
+- 同 pattern 多类型冲突 **141** 组（QuanX 按命中顺序生效，一般无需处理）
 - 本地手工补充 **0** 条
 
 ## 各源状态
@@ -42,13 +42,8 @@
 | 27 | XiaoMaoXiaoShuiMian.js | ✅ 成功 | 4 | 0 | 0 | 0 | 1371 B |
 | 28 | XiaoMaoHuanXiu.js | ✅ 成功 | 2 | 0 | 1 | 0 | 1064 B |
 | 29 | UnblockURLinWeChat.conf | ✅ 成功 | 1 | 0 | 0 | 0 | 677 B |
-| 30 | adultramax.conf | ❌ 失败 | 0 | 0 | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| 31 | StartUpAds.conf | ✅ 成功 | 461 | 5 | 198 | 38 | 61746 B |
-
-## 抓取失败（已回退缓存或跳过）
-
-- `adultramax.conf`：HTTPError: HTTP Error 429: Too Many Requests
-  https://yfamilys.com/rewrite/adultramax.conf
+| 30 | adultramax.conf | ✅ 成功 | 4195 | 195 | 700 | 4348 | 800435 B |
+| 31 | StartUpAds.conf | ✅ 成功 | 1 | 0 | 0 | 503 | 61746 B |
 
 ## 未合并的构造（QuanX 无等价写法）
 
@@ -61,29 +56,30 @@
 - **XiaoMaoWenZhenBaZi.js**：无法识别行 × 1
 - **XiaoMaoXiaoShuiMian.js**：无法识别行 × 1
 - **XiaoMaoHuanXiu.js**：无法识别行 × 1
+- **adultramax.conf**：无法识别行 × 34
 
 ## 冲突（同 pattern 多种类型，前 20 组）
 
-- `^https?://ssp\.dzh\.com\.cn/v2api/adgroupjson` → reject / reject-200
-- `^https?:\/\/(app\.bilibili\.com|grpc\.biliapi\.net)\/bilibili\.app\.interface\.v1\.Search\/Default` → reject / reject-200
-- `^https?:\/\/(mobile|shop)\.laichon\.com\/api\/(v1\/goods\/goodsList|exposureAdvStatistics|getWebAdvList)` → reject / reject-200
-- `^https?:\/\/(s3plus|flowplus)\.meituan\.net\/v\d\/\w+\/linglong\/\w+\.(gif|jpg|mp4)` → reject-200 / reject-img
-- `^https?:\/\/.*\/yyting\/advertclient\/ClientAdvertList.action` → reject / reject-200
-- `^https?:\/\/.*mangaapi\.manhuaren\.\w{2,4}\/v\d\/ad` → reject / reject-200
-- `^https?:\/\/.*mangaapi\.manhuaren\.\w{2,4}\/v\d\/public\/(getStartUpMessage|getStartPageAds|getShelfActivity)` → reject / reject-200
-- `^https?:\/\/103\.91\.210\.141\:2515\/xgapp\.php\/v2\/top_notice` → reject / reject-200
-- `^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback(?:\?.*)?$` → script-request-body / script-response-body
-- `^https?:\/\/\w+\.kakamobi\.cn\/api\/open\/v\d\/advert-sdk\/` → reject / reject-200
-- `^https?:\/\/a\.qiumibao\.com\/ios\/config\/\?version_code=` → reject / reject-200
-- `^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.alimama\.etao\.config\.query\/.+?etao_advertise` → reject / reject-dict
-- `^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.etao\.noah\.query\/.+tao_splash` → reject / reject-dict
-- `^https?:\/\/adapi\.izuiyou\.com\/` → reject / reject-200
-- `^https?:\/\/adpai\.thepaper\.cn\/.+&ad=` → reject / reject-200
-- `^https?:\/\/adx-cn\.anythinktech\.com\/bid` → reject-200 / reject-dict
-- `^https?:\/\/afd\.baidu\.com\/afd\/entry` → reject / reject-img
-- `^https?:\/\/api-new\.app\.acfun\.cn\/rest\/app\/flash\/screen\/` → reject / reject-200
-- `^https?:\/\/api3\.cls\.cn\/v1\/boot\/ad` → reject / reject-200
-- `^https?:\/\/api4\.bybutter\.com\/v\d\/app\/placements\/\d\/advertisements` → reject / reject-200
+- `(?i)^https:\/\/api\.weibo\.cn\/2\/comments\/build_comments\?` → jsonjq-response-body / script-response-body
+- `^http?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip\/native` → reject / reject-200
+- `^http?:\/\/wallpaper.soutushenqi.com\/v\d\/config` → request-body / script-response-body
+- `^https:\/\/a\.line\.me\/cs\/v\d\/oa$` → reject / reject-200
+- `^https:\/\/a\.line\.me\/er\/l.*\/v\d\/event\/image` → reject-200 / reject-img
+- `^https:\/\/a\.line\.me\/er\/lads\/v\d\/ei\?` → reject-200 / reject-img
+- `^https:\/\/a\.line\.me\/lass\/api\/v\d\/ads$` → reject / reject-200
+- `^https:\/\/a\.line\.me\/oa\/v\d\/e$` → reject / reject-200
+- `^https:\/\/crs-event\.line\.me\/v\d\/imp` → reject / reject-200
+- `^https:\/\/d\.line-scdn\.net\/lcp-prod-photo\/20.+\.(jpg|jpeg|png)` → reject-200 / reject-img
+- `^https:\/\/obs\.line-scdn\.net\/0h.+\/(o|m)\d+x\d+$` → reject / reject-200
+- `^https:\/\/obs\.line-scdn\.net\/0h.+\/\d+p\.mp4$` → reject / reject-200
+- `^https:\/\/obs\.line-scdn\.net\/0hGH\d` → reject / reject-200
+- `^https:\/\/obs\.line-scdn\.net\/r\/linecrs\/.+\/m180x180$` → reject-200 / reject-img
+- `^https:\/\/scdn\.line-apps\.com\/lan\/document\/pageEvent\/line\/ios\/` → reject / reject-200
+- `^https:\/\/scdn\.line-apps\.com\/lan\/image\/line\/bannerImageEvent\/` → reject / reject-200
+- `^https:\/\/sch\.line\.me\/api\/v\d\/ads$` → reject / reject-200
+- `^https:\/\/uts-front\.line-apps\.com\/event$` → reject / reject-200
+- `^https:\/\/uts-front\.line-apps\.com\/settings$` → reject / reject-200
+- `^https:\/\/w\.line\.me\/adp\/api\/ad\/v\d\/` → reject / reject-200
 
 ## 丢弃明细（前 40 条）
 
@@ -127,3 +123,11 @@
   `********************************/`
 - `XiaoMaoHuanXiu.js` — 无法识别的规则行（样本）
   `********************************/`
+- `adultramax.conf` — 无法识别的规则行（样本）
+  `^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=trends& WeiboOverseas url-and-header jsonjq-response-body 'del(.data.banner)'`
+- `adultramax.conf` — 无法识别的规则行（样本）
+  `^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=get_searching_info WeiboOverseas url-and-header reject-dict`
+- `adultramax.conf` — 无法识别的规则行（样本）
+  `^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(ct=(feed&a=trends|user&a=get_searching_info)|a=(get_coopen_ads|user_center|search_topic|open_app&auth|icon_`
+- `adultramax.conf` — 主机名格式非法，已丢弃
+  `hostname: -i.vip.iqiyi.com`

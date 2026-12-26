@@ -1,6 +1,6 @@
 # 银行 App 规则自动构建报告
 
-- 构建时间：2026-12-26 19:44
+- 构建时间：2026-12-26 19:45
 - 机构：28 ｜ App：47 ｜ 规则：199（启用 197，默认关闭 2）
 - 域名拦截：39 条 ｜ MITM 主机：84 个 ｜ 直连域名：187 条
 
@@ -59,4 +59,4 @@
 | `dist/bank-direct.list` | 直连分流域名 |
 | `dist/bank-rules.csv` | 逐条明细（含来源仓库） |
 
-> 本文件由 `scripts/build_bank.py` 自动生成，不要手改；要加规则请写 `special/bank/local.snippet` 或 `special/bank/extra-direct.list`。
+> 本文件由 `scripts/build_bank.py` 自动生成，不要手改；要加规则请写 `data/special/bank/local.snippet` 或 `data/special/bank/extra-direct.list`。

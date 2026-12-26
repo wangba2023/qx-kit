@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "cache" / "didi"
-SOURCES = ROOT / "special" / "didi" / "sources.list"
+SOURCES = ROOT / "data" / "special" / "didi" / "sources.list"
 UA = "Quantumult%20X/1.4.1"
 TZ = timezone(timedelta(hours=8))
 NOW = datetime.now(TZ)
@@ -198,15 +198,15 @@ def main() -> int:
     def load(fp: Path):
         return fp.read_text(encoding="utf-8").splitlines()
 
-    for l in load(ROOT / "special" / "didi" / "curated.list"):
+    for l in load(ROOT / "data" / "special" / "didi" / "curated.list"):
         r = normalize_rule(l, trusted=True)
         if r:
             rules[(r[1], r[2])] = r
-    for l in load(ROOT / "special" / "didi" / "curated.snippet"):
+    for l in load(ROOT / "data" / "special" / "didi" / "curated.snippet"):
         w = normalize_rewrite(l)
         if w:
             rewrites[w[0]] = w                          # 人工校准直接覆盖
-    for l in load(ROOT / "special" / "didi" / "curated.hosts"):
+    for l in load(ROOT / "data" / "special" / "didi" / "curated.hosts"):
         h = l.strip()
         if h and not h.startswith("#") and re.match(r"^[\w.*\-]+$", h):
             hosts[h.lower()] = 1

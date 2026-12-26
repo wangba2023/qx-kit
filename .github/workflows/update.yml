@@ -11,11 +11,11 @@ on:
   workflow_dispatch:            # 支持手动点「Run workflow」
   push:
     paths:                      # 只认真正的输入；dist/ 绝不进来，否则 CI 自己的提交会自触发死循环
-      - "sources.list"
+      - "data/sources.list"
       - "local/**"
       - "scripts/**"
       - "adblock/**"
-      - "special/**"
+      - "data/special/**"
       - ".github/workflows/update.yml"
 
 permissions:
@@ -44,9 +44,9 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: cache
-          key: qx-cache-${{ hashFiles('sources.list') }}-${{ github.run_id }}
+          key: qx-cache-${{ hashFiles('data/sources.list') }}-${{ github.run_id }}
           restore-keys: |
-            qx-cache-${{ hashFiles('sources.list') }}-
+            qx-cache-${{ hashFiles('data/sources.list') }}-
             qx-cache-
 
       - name: 全量构建

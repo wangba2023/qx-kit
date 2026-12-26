@@ -25,8 +25,8 @@ import time
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CFG_PATH = os.path.join(ROOT, "special", "bank", "sources.json")
-BANKS_PATH = os.path.join(ROOT, "special", "bank", "banks.json")
+CFG_PATH = os.path.join(ROOT, "data", "special", "bank", "sources.json")
+BANKS_PATH = os.path.join(ROOT, "data", "special", "bank", "banks.json")
 
 CST = timezone(timedelta(hours=8))
 SKIP_EXT = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".ico", ".webp", ".woff", ".ttf", ".mp4", ".zip", ".pdf")
@@ -459,7 +459,7 @@ class Builder:
         if os.path.exists(local_direct):
             extra = [l.rstrip() for l in open(local_direct, encoding="utf-8") if l.strip() and not l.startswith("#")]
             if extra:
-                d_lines += ["", "# ---- 本地补充（special/bank/extra-direct.list） ----"] + extra
+                d_lines += ["", "# ---- 本地补充（data/special/bank/extra-direct.list） ----"] + extra
         open(os.path.join(ROOT, out["direct"]), "w", encoding="utf-8").write("\n".join(d_lines).rstrip() + "\n")
 
         # 4. csv
@@ -503,7 +503,7 @@ class Builder:
                f"| `{out['filter']}` | 域名拦截（host 类） |",
                f"| `{out['direct']}` | 直连分流域名 |",
                f"| `{out['csv']}` | 逐条明细（含来源仓库） |", "",
-               "> 本文件由 `scripts/build_bank.py` 自动生成，不要手改；要加规则请写 `special/bank/local.snippet` 或 `special/bank/extra-direct.list`。"]
+               "> 本文件由 `scripts/build_bank.py` 自动生成，不要手改；要加规则请写 `data/special/bank/local.snippet` 或 `data/special/bank/extra-direct.list`。"]
         open(os.path.join(ROOT, out["report_md"]), "w", encoding="utf-8").write("\n".join(md) + "\n")
 
         log("")

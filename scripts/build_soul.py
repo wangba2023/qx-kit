@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "cache" / "soul"
-SOURCES = ROOT / "special" / "soul" / "sources.list"
+SOURCES = ROOT / "data" / "special" / "soul" / "sources.list"
 UA = "Quantumult%20X/1.4.1"
 TZ = timezone(timedelta(hours=8))
 NOW = datetime.now(TZ)
@@ -176,15 +176,15 @@ def main() -> int:
     def load(fp: Path):
         return [l for l in fp.read_text(encoding="utf-8").splitlines()]
 
-    for l in load(ROOT / "special" / "soul" / "curated.list"):
+    for l in load(ROOT / "data" / "special" / "soul" / "curated.list"):
         r = normalize_rule(l, trusted=True)
         if r:
             rules[(r[1], r[2])] = r
-    for l in load(ROOT / "special" / "soul" / "curated.snippet"):
+    for l in load(ROOT / "data" / "special" / "soul" / "curated.snippet"):
         w = normalize_rewrite(l)
         if w:
             rewrites[(w[0], w[1])] = w
-    for l in load(ROOT / "special" / "soul" / "curated.hosts"):
+    for l in load(ROOT / "data" / "special" / "soul" / "curated.hosts"):
         h = l.strip()
         if h and not h.startswith("#"):
             hosts[h.lower()] = 1

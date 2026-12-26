@@ -40,7 +40,7 @@ DIST_DIR = ROOT / "dist"
 RAW = "https://raw.githubusercontent.com/wangba2023/qx-kit/qx/"
 DATA_DIR = ROOT / "data"
 LOCAL_DIR = ROOT / "local"
-SOURCES_FILE = ROOT / "sources.list"
+SOURCES_FILE = ROOT / "data" / "sources.list"
 
 UA = "Quantumult%20X/1.4.1"
 TZ = timezone(timedelta(hours=8))
@@ -671,7 +671,7 @@ def main() -> int:
         f"{len(filters)} 条过滤规则；生成于 {NOW:%Y-%m-%d %H:%M} (UTC+8)",
         "#!author=qx-kit merge_qx.py",
         f"#!date={NOW:%Y-%m-%d %H:%M:%S}",
-        "# 请勿手工编辑（每次自动更新整体覆盖）：增删来源改 sources.list，"
+        "# 请勿手工编辑（每次自动更新整体覆盖）：增删来源改 data/sources.list，"
         "裁剪规则改 local/exclude.txt，人工补规则写 local/overrides.snippet。",
         "",
     ]

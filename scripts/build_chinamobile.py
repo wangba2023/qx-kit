@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "cache" / "china-mobile"
-SOURCES = ROOT / "special" / "china-mobile" / "sources.list"
+SOURCES = ROOT / "data" / "special" / "china-mobile" / "sources.list"
 UA = "Quantumult%20X/1.4.1"
 TZ = timezone(timedelta(hours=8))
 NOW = datetime.now(TZ)
@@ -226,7 +226,7 @@ def main() -> int:
         ("curated.list", lambda l: normalize_rule(l, trusted=True)),
         ("curated.snippet", normalize_rewrite),
     ):
-        for l in (ROOT / "special" / "china-mobile" / name).read_text(encoding="utf-8").splitlines():
+        for l in (ROOT / "data" / "special" / "china-mobile" / name).read_text(encoding="utf-8").splitlines():
             r = reader(l)
             if not r:
                 continue
@@ -235,7 +235,7 @@ def main() -> int:
             else:
                 rewrites[r[0]] = r                        # 人工校准直接覆盖源里的同名 pattern
 
-    for l in (ROOT / "special" / "china-mobile" / "curated.hosts").read_text(encoding="utf-8").splitlines():
+    for l in (ROOT / "data" / "special" / "china-mobile" / "curated.hosts").read_text(encoding="utf-8").splitlines():
         h = l.strip()
         if h and not h.startswith("#") and re.match(r"^[\w.*\-]+$", h):
             hosts[h.lower()] = 1
