@@ -1,5 +1,5 @@
 #!name=Soul 分流（自动生成）
-#!desc=Soul 直连 5 条 / 拦截 11 条 / 代理 20 条；由 scripts/build_soul.py 聚合全网来源，生成于 2026-12-26 22:59 (UTC+8)
+#!desc=Soul 直连 5 条 / 拦截 11 条 / 代理 20 条；由 scripts/build_soul.py 聚合全网来源，生成于 2026-12-26 23:08 (UTC+8)
 # 顺序有意义：先直连、再拦截，最后才是 host-keyword 代理兜底，否则兜底会把拦截项吃掉。
 # 策略名 PROXY 是 QuanX 内置代理组，改名要按你自己的策略组来。
 
