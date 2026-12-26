@@ -87,8 +87,8 @@
     "snippet": "dist/bank.snippet",
     "filter": "dist/bank-filter.list",
     "direct": "dist/bank-direct.list",
-    "csv": "dist/bank-rules.csv",
-    "report_md": "dist/bank-report.md",
-    "report_json": "dist/bank-report.json"
+    "csv": "dist/report/bank-rules.csv",
+    "report_md": "dist/report/bank-report.md",
+    "report_json": "dist/report/bank-report.json"
   }
 }

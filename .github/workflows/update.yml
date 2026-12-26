@@ -63,18 +63,18 @@ jobs:
         run: |
           python3 scripts/stamp_readme.py
           bash scripts/ci_commit.sh \
-            dist/merged.snippet dist/filters.snippet dist/hostname.txt dist/merged.conf dist/report.md \
-            dist/bank.snippet dist/bank-filter.list dist/bank-direct.list dist/bank-rules.csv \
-            dist/bank-report.md dist/bank-report.json data/bank-hosts.txt \
-            lists/soul.list dist/soul.snippet data/soul-hosts.txt \
-            lists/didi.list dist/didi.snippet data/didi-hosts.txt \
-            lists/china-mobile.list dist/china-mobile.snippet data/china-mobile-hosts.txt \
-            dist/apps lists/apps dist/apps-index.json dist/apps-index.md data/apps-hosts.txt \
+            dist/merged.snippet dist/filters.snippet dist/hostname.txt dist/merged.conf dist/report/report.md \
+            dist/bank.snippet dist/bank-filter.list dist/bank-direct.list dist/report/bank-rules.csv \
+            dist/report/bank-report.md dist/report/bank-report.json data/hosts/bank-hosts.txt \
+            lists/soul.list dist/soul.snippet data/hosts/soul-hosts.txt \
+            lists/didi.list dist/didi.snippet data/hosts/didi-hosts.txt \
+            lists/china-mobile.list dist/china-mobile.snippet data/hosts/china-mobile-hosts.txt \
+            dist/apps lists/apps dist/index/apps-index.json dist/index/apps-index.md data/hosts/apps-hosts.txt \
             lists/xiaomao-adaway.list lists/xiaomao-xhs.list data/xiaomao-domains.txt \
-            dist/scripts dist/scripts-index.json dist/scripts-index.md data/scripts-hosts.txt \
-            vendor/chxm1023 data/chxm-hosts.txt lists/chxm-fake.list lists/chxm-fanqiead.list \
+            dist/scripts dist/index/scripts-index.json dist/index/scripts-index.md data/hosts/scripts-hosts.txt \
+            vendor/chxm1023 data/hosts/chxm-hosts.txt lists/chxm-fake.list lists/chxm-fanqiead.list \
             adblock/adblock-mini.list adblock/adblock-standard.list adblock/adblock-full.list \
-            adblock/adblock-keywords.list adblock/合并报告.md docs/icon-library.json
+            adblock/adblock-keywords.list adblock/合并报告.md
 
       - name: 输出摘要
         if: always()
@@ -100,7 +100,7 @@ jobs:
             echo "<details><summary>合并报告</summary>"
             echo ""
             echo '```'
-            sed -n '1,12p' dist/report.md 2>/dev/null || echo "无报告"
+            sed -n '1,12p' dist/report/report.md 2>/dev/null || echo "无报告"
             echo '```'
             echo ""
             echo "</details>"

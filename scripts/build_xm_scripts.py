@@ -6,7 +6,7 @@ adapt/stash 目录里，每个 App 有一份 Stash 模块，写清了「拦哪�
 要解密哪些域名」。这里做的是把这 621 份模块翻译回 QuanX 写法：
 
   match: 'https:\\/\\/api\\.x\\.com\\/v1'   →   ^https:\/\/api\.x\.com\/v1 url script-response-body <js>
-  http.mitm: [...]                          →   data/scripts-hosts.txt
+  http.mitm: [...]                          →   data/hosts/scripts-hosts.txt
 
 只有 http.script 的能转成重写；纯 cron 模块（50 份）是定时任务，QuanX 要走
 [task_local]，不进这套产物。
@@ -23,6 +23,8 @@ import time
 from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 VENDOR = ROOT / "cache" / "vendor"
 OUT_SNIP = ROOT / "dist" / "scripts"
 DATA = ROOT / "data"
@@ -204,7 +206,7 @@ def main() -> int:
                       "hosts": len(hosts), "src": "XiaoMao", "file": f"dist/scripts/{slug}.snippet"})
 
     items.sort(key=lambda x: (-x["rules"], x["name"]))
-    (ROOT / "dist" / "scripts-index.json").write_text(
+    (ROOT / "dist" / "index" / "scripts-index.json").write_text(
         json.dumps({"count": len(items), "generated": f"{NOW:%Y-%m-%d %H:%M}",
                     "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -214,15 +216,15 @@ def main() -> int:
           "| 脚本 | slug | 规则 | MITM |", "| :--- | :--- | ---: | ---: |"]
     for it in items:
         md.append(f"| {it['name']} | `{it['slug']}` | {it['rules']} | {it['hosts']} |")
-    (ROOT / "dist" / "scripts-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (ROOT / "dist" / "index" / "scripts-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     DATA.mkdir(exist_ok=True)
-    (DATA / "scripts-hosts.txt").write_text(
+    (DATA / "hosts" / "scripts-hosts.txt").write_text(
         "\n".join(sorted(all_hosts)) + "\n", encoding="utf-8")
 
     print(f"解析 {len(files)} 份模块 → 出片 {len(items)} 个（无脚本重写的 {skipped} 份跳过）")
-    print(f"主机名 {len(all_hosts)} 个 → data/scripts-hosts.txt")
-    print("输出：dist/scripts/、dist/scripts-index.{json,md}")
+    print(f"主机名 {len(all_hosts)} 个 → data/hosts/scripts-hosts.txt")
+    print("输出：dist/scripts/、dist/index/scripts-index.{json,md}")
     return 0
 
 

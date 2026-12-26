@@ -21,8 +21,8 @@ js 本体拷进 vendor/chxm1023/rewrite/，再把 script 参数改指本仓 —�
 产物：
   vendor/chxm1023/rewrite/**        脚本原件（原样，含子目录）
   dist/scripts/chxm-<slug>.snippet  每个 App 一份重写资源
-  dist/scripts-index.json/.md        与 XiaoMao 的脚本合并成同一张表（页面「App 脚本」区）
-  data/chxm-hosts.txt               MITM 主机名，merge_qx 会自动并入 dist/hostname.txt
+  dist/index/scripts-index.json/.md        与 XiaoMao 的脚本合并成同一张表（页面「App 脚本」区）
+  data/hosts/chxm-hosts.txt               MITM 主机名，merge_qx 会自动并入 dist/hostname.txt
 
 另外把 Script_X/filter 的两份清单归一成 QuanX 写法，落到 lists/，归广告区用。
 不处理 Task（签到任务，QuanX 要走 [task_local]，没有 remote 资源可引用）和 QX（仓库已 451）。
@@ -38,6 +38,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 VENDOR_OUT = ROOT / "vendor" / "chxm1023"
 OUT_SNIP = ROOT / "dist" / "scripts"
 DATA = ROOT / "data"
@@ -270,7 +272,7 @@ def main() -> int:
         groups[it["name"]].append(it)
 
     # 沿用上次的 slug，避免上游调序导致已经贴进 QuanX 的地址失效
-    idx_path = ROOT / "dist" / "scripts-index.json"
+    idx_path = ROOT / "dist" / "index" / "scripts-index.json"
     base = {"count": 0, "items": []}
     if idx_path.exists():
         try:
@@ -288,7 +290,7 @@ def main() -> int:
         try:
             import subprocess
             head = subprocess.run(
-                ["git", "show", "HEAD:dist/scripts-index.json"],
+                ["git", "show", "HEAD:dist/index/scripts-index.json"],
                 cwd=ROOT, capture_output=True, text=True, check=True).stdout
             prev_slug = {x["name"]: x["slug"].replace("chxm-", "")
                          for x in json.loads(head).get("items", [])
@@ -356,10 +358,10 @@ def main() -> int:
         md += [f"- `vendor/chxm1023/rewrite/{r}` —— " +
                ("加密体，无注释头" if r.endswith(("lofo.js", "sjyz.js")) else
                 "纯数据 / 纯函数，pattern 在上游别处") for r in nohead]
-    (ROOT / "dist" / "scripts-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (ROOT / "dist" / "index" / "scripts-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     DATA.mkdir(exist_ok=True)
-    (DATA / "chxm-hosts.txt").write_text("\n".join(sorted(all_hosts)) + "\n", encoding="utf-8")
+    (DATA / "hosts" / "chxm-hosts.txt").write_text("\n".join(sorted(all_hosts)) + "\n", encoding="utf-8")
 
     # Script_X/filter 的两份清单 → lists/，归广告区
     nlists = 0
@@ -379,8 +381,8 @@ def main() -> int:
 
     print(f"解析 {len(files)} 个 js → 出片 {len(items)} 个；无重写头 {len(nohead)} 个；"
           f"跳过不支持类型 {bad} 条")
-    print(f"MITM 主机名 {len(all_hosts)} 个 → data/chxm-hosts.txt")
-    print(f"合并后脚本表共 {len(merged)} 条 → dist/scripts-index.json")
+    print(f"MITM 主机名 {len(all_hosts)} 个 → data/hosts/chxm-hosts.txt")
+    print(f"合并后脚本表共 {len(merged)} 条 → dist/index/scripts-index.json")
     if nohead:
         print("  无重写头：" + "、".join(nohead))
     return 0

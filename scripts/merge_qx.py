@@ -11,7 +11,7 @@ Quantumult X 重写资源整合器
   dist/filters.snippet     -> [filter_local]             （挂到 [filter_remote]，可选）
   dist/resources.conf      -> 接入清单，复制进 QuanX 配置即可
   dist/sources.normalized.list -> 规范化后的分源清单（想分源引用时用）
-  dist/report.md -> 每个源的抓取状态 / 规则数 / 冲突 / 丢弃项
+  dist/report/report.md -> 每个源的抓取状态 / 规则数 / 冲突 / 丢弃项
 
 纯标准库，无第三方依赖。用法：
   python3 scripts/merge_qx.py                # 在线抓取 + 合并
@@ -35,6 +35,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 CACHE_DIR = ROOT / "cache"
 DIST_DIR = ROOT / "dist"
 RAW = "https://raw.githubusercontent.com/wangba2023/qx-kit/qx/"
@@ -736,12 +738,12 @@ def main() -> int:
         body_out.append(f"{pattern} url {typ}" + (f" {target}" if target else ""))
     (DIST_DIR / "merged.snippet").write_text("\n".join(body_out) + "\n", encoding="utf-8")
 
-    # 银行去广告的 MITM 主机由 build_bank.py 先落到 data/bank-hosts.txt，
+    # 银行去广告的 MITM 主机由 build_bank.py 先落到 data/hosts/bank-hosts.txt，
     # 这里并进同一份 hostname.txt，页面上只放一个「MITM 主机名」文件。
     known = {h for h, _ in hosts}
     # xiaomao 那份是分流拦截域名，不是需要 MITM 解密的主机，别塞进 hostname.txt
     MITM_SKIP = {"xiaomao-hosts"}
-    for extra in sorted(DATA_DIR.glob("*-hosts.txt")):
+    for extra in sorted((DATA_DIR / "hosts").glob("*-hosts.txt")):
         if not extra.exists() or extra.stem in MITM_SKIP:
             continue
         for h in re.split(r"[,\s]+", extra.read_text(encoding="utf-8")):
@@ -837,7 +839,7 @@ def main() -> int:
         norm.append(", ".join([s.url] + opts))
     if manual:
         norm += ["", "# ---- 需要手工处理 ----"] + manual
-    (DIST_DIR / "sources.normalized.list").write_text("\n".join(norm) + "\n", encoding="utf-8")
+    (DIST_DIR / "report" / "sources.normalized.list").write_text("\n".join(norm) + "\n", encoding="utf-8")
 
     # 报告
 
@@ -881,7 +883,7 @@ def main() -> int:
         md += ["", "## 丢弃明细（前 40 条）", ""]
         for t, l, r in drop_all[:40]:
             md.append(f"- `{t}` — {r}\n  `{l[:160]}`")
-    (DIST_DIR / "report.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (DIST_DIR / "report" / "report.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     print(f"\n合并完成：{len(rewrites)} 条重写 / {len(hosts)} 个主机名 / {len(filters)} 条过滤 / 丢弃 {len(drop_all)}")
     print(f"输出目录：{DIST_DIR}")

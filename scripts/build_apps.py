@@ -11,9 +11,9 @@
 产物：
     dist/apps/<slug>.snippet   该 App 的重写（可直接当 rewrite_remote）
     lists/apps/<slug>.list     该 App 的分流（可直接当 filter_remote）
-    dist/apps-index.json       索引，给页面 / 其它脚本用
-    dist/apps-index.md         人能读的目录表
-    data/apps-hosts.txt        MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
+    dist/index/apps-index.json       索引，给页面 / 其它脚本用
+    dist/index/apps-index.md         人能读的目录表
+    data/hosts/apps-hosts.txt        MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
 
 为什么值得拆：fmz200 的分片里混着分流行（host-suffix…），直接丢进 rewrite_remote
 会被 QuanX 判 Invalid Line；这里按类型拆开，重写回重写、分流回分流。
@@ -31,6 +31,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 VENDOR = ROOT / "cache" / "vendor"
 OUT_SNIP = ROOT / "dist" / "apps"
 OUT_LIST = ROOT / "lists" / "apps"
@@ -275,7 +277,7 @@ def main() -> int:
     # mgtv ⇄ mangotv 会天天改名，用户贴进 QuanX 的地址隔天就 404。
     # 稳定压过「规则最多」：历史地址能用，比这几条多出来的规则更重要。
     prev_by_key = {}
-    _idx = ROOT / "dist" / "apps-index.json"
+    _idx = ROOT / "dist" / "index" / "apps-index.json"
     if _idx.exists():
         try:
             for it in json.loads(_idx.read_text(encoding="utf-8")).get("apps", []):
@@ -350,7 +352,7 @@ def main() -> int:
         })
 
     index.sort(key=lambda x: (-x["rewrites"], x["slug"]))
-    (ROOT / "dist" / "apps-index.json").write_text(
+    (ROOT / "dist" / "index" / "apps-index.json").write_text(
         json.dumps({"updated": f"{NOW:%Y-%m-%d %H:%M}", "count": len(index), "apps": index},
                    ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -360,17 +362,17 @@ def main() -> int:
           "| App | slug | 重写 | 分流 | 来源 |", "| :--- | :--- | ---: | ---: | :--- |"]
     md += [f"| {x['name']} | `{x['slug']}` | {x['rewrites']} | {x['rules']} | {'/'.join(x['src'])} |"
            for x in index]
-    (ROOT / "dist" / "apps-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (ROOT / "dist" / "index" / "apps-index.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     (ROOT / "data").mkdir(exist_ok=True)
     hs = sorted(hosts_all)
-    (ROOT / "data" / "apps-hosts.txt").write_text(
+    (ROOT / "data" / "hosts" / "apps-hosts.txt").write_text(
         "# 各 App 分片的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）\n"
         "hostname = " + ", ".join(hs) + "\n", encoding="utf-8")
 
     print(f"\n扫了 {files} 份上游文件 → {len(apps)} 个 App，出片 {len(index)} 个"
           f"（重写 ≥{MIN_REWRITE} 条），主机名 {len(hs)} 个")
-    print("输出：dist/apps/、lists/apps/、dist/apps-index.{json,md}、data/apps-hosts.txt")
+    print("输出：dist/apps/、lists/apps/、dist/index/apps-index.{json,md}、data/hosts/apps-hosts.txt")
     return 0
 
 

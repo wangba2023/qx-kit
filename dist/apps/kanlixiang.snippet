@@ -1,0 +1,6 @@
+#!name=看理想 去广告
+#!desc=2 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.vistopia\.com\.cn\/api\/v\d\/home\/advertisement url reject
+^https?:\/\/api\.vistopia\.com\.cn\/api url script-response-body hhttps://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/js/klx.js

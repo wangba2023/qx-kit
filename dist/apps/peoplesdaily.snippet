@@ -1,7 +1,8 @@
 #!name=人民日报 去广告
-#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+#!desc=4 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
 # 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
 
 ^https?:\/\/app\.peopleapp\.com\/Api\/\d+/HomeApi\/(adv|getAdvertImage) url reject
 ^https?:\/\/stat\.peopleapp\.com\/ url reject
 ^https?:\/\/adstatic\.peopleapp\.com\/upload\/AppLoad\/.*.(jpg|png) url reject-200
+^https?:\/\/app\.peopleapp\.com\/Api\/\d+\/HomeApi\/getContentList url script-response-body https://raw.githubusercontent.com/irenemsIrenes/profiles/master/Quantumult/X/js/people-news.js

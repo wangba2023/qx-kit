@@ -7,7 +7,7 @@
 产物：
     lists/luckin.list      分流清单（广告域名 + 腾讯 HTTPDNS 节点整段拦截）
     dist/luckin.snippet    重写清单（纯规则，不带 [rewrite_local] / [mitm] 段落头）
-    data/luckin-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
+    data/hosts/luckin-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
 
 为什么两件都要：瑞幸客户端不走系统 DNS，自带 HTTPDNS。只拦域名没用，
 必须把 HTTPDNS 的应答节点 reject 掉，它退回普通 DNS 后 MITM 才能稳定命中接口。
@@ -22,6 +22,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 CACHE = ROOT / "cache" / "luckin"
 SPECIAL = ROOT / "data" / "special" / "luckin"
 SOURCES = SPECIAL / "sources.list"
@@ -232,13 +234,13 @@ def main() -> int:
 
     # ---------- MITM 主机名 ----------
     hs = sorted(hosts)
-    (ROOT / "data" / "luckin-hosts.txt").write_text(
+    (ROOT / "data" / "hosts" / "luckin-hosts.txt").write_text(
         "# 瑞幸的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）\n"
         "hostname = " + ", ".join(hs) + "\n", encoding="utf-8")
 
     print(f"\n瑞幸规则：广告域名 {len(domain_rej)} / HTTPDNS {len(ip_rej)}，"
           f"重写 {len(rw)}，主机名 {len(hs)}")
-    print("输出：lists/luckin.list、dist/luckin.snippet、data/luckin-hosts.txt")
+    print("输出：lists/luckin.list、dist/luckin.snippet、data/hosts/luckin-hosts.txt")
     return 0
 
 

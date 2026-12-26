@@ -28,8 +28,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "docs" / "icon-library.json"
-OUT_V4 = ROOT / "docs" / "icon-library-v4.json"   # 页面和一键导入实际引用这份
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
+OUT = ROOT / "docs" / "icon-library-v4.json"   # 唯一一份，页面与一键导入都引用它   # 页面和一键导入实际引用这份
 
 UA = "qx-kit-iconbuilder/1.0 (+https://github.com/wangba2023/qx-kit)"
 

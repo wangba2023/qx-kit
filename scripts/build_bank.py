@@ -25,6 +25,8 @@ import time
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+for _d in ("dist/index", "dist/report", "data/hosts"):
+    os.makedirs(os.path.join(ROOT, _d), exist_ok=True)
 CFG_PATH = os.path.join(ROOT, "data", "special", "bank", "sources.json")
 BANKS_PATH = os.path.join(ROOT, "data", "special", "bank", "banks.json")
 
@@ -423,7 +425,7 @@ class Builder:
             head + "\n".join(body) + "\n")
         # MITM 主机名单独出文件：引用资源里不能出现 [mitm]/hostname
         os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-        open(os.path.join(ROOT, "data/bank-hosts.txt"), "w", encoding="utf-8").write(
+        open(os.path.join(ROOT, "data/hosts/bank-hosts.txt"), "w", encoding="utf-8").write(
             "# 银行去广告的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）\n"
             "hostname = " + ", ".join(mitm) + "\n")
 

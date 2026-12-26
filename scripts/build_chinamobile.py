@@ -7,7 +7,7 @@
 产物：
     lists/china-mobile.list      分流清单（广告拦截 + 自家域名直连）
     dist/china-mobile.snippet    重写清单（纯规则，不带 [rewrite_local] / [mitm] 段落头）
-    data/china-mobile-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
+    data/hosts/china-mobile-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
 """
 
 import argparse
@@ -19,6 +19,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 CACHE = ROOT / "cache" / "china-mobile"
 SOURCES = ROOT / "data" / "special" / "china-mobile" / "sources.list"
 UA = "Quantumult%20X/1.4.1"
@@ -284,12 +286,12 @@ def main() -> int:
     # ---------- MITM 主机名 ----------
     (ROOT / "data").mkdir(exist_ok=True)
     hs = sorted(hosts)
-    (ROOT / "data" / "china-mobile-hosts.txt").write_text(
+    (ROOT / "data" / "hosts" / "china-mobile-hosts.txt").write_text(
         "# 中国移动的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）\n"
         "hostname = " + ", ".join(hs) + "\n", encoding="utf-8")
 
     print(f"\n中国移动规则：拦截 {len(reject)} / 直连 {len(direct)}，重写 {len(rw)}，主机名 {len(hs)}")
-    print("输出：lists/china-mobile.list、dist/china-mobile.snippet、data/china-mobile-hosts.txt")
+    print("输出：lists/china-mobile.list、dist/china-mobile.snippet、data/hosts/china-mobile-hosts.txt")
     return 0
 
 

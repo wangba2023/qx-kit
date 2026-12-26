@@ -19,6 +19,8 @@ ALIAS = {"ip6-cidr": "ip-cidr", "ip-cidr6": "ip-cidr"}
 NEED_TARGET = {"ip-cidr", "ip-cidr6", "geoip", "ip-asn", "url-regex", "final"}
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 # App 分片单独成目录，逐份校验；数量多，静默通过，只在出错时点名
 APP_SNIPPET = ROOT / "dist" / "apps"
 XM_SNIPPET = ROOT / "dist" / "scripts"

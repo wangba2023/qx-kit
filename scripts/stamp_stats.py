@@ -20,6 +20,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 INDEX = ROOT / "docs" / "index.html"
 README = ROOT / "README.md"
 DIST = ROOT / "dist"
@@ -55,7 +57,7 @@ def collect() -> dict:
         "rw": count_rules(DIST / "merged.snippet"),
         "fl": count_rules(DIST / "filters.snippet"),
         "host": count_hosts(DIST / "hostname.txt"),
-        "bank_host": count_hosts(DATA / "bank-hosts.txt"),
+        "bank_host": count_hosts(DATA / "hosts" / "bank-hosts.txt"),
         "soul_rw": count_rules(DIST / "soul.snippet"),
         "didi_rw": count_rules(DIST / "didi.snippet"),
         "cm_rw": count_rules(DIST / "china-mobile.snippet"),
@@ -199,13 +201,13 @@ def _replace_rows(text, var, label, arr, changes, note):
 def stamp_lists(text: str, root: Path, changes: list) -> str:
     """App 分片列表和脚本列表是内嵌在页面里的，删了分片它不会自己消失，
     必须按索引文件重新生成，否则页面上会留着指向已删文件的死卡片。"""
-    fp = root / "dist" / "apps-index.json"
+    fp = root / "dist" / "index" / "apps-index.json"
     if fp.exists():
         d = json.loads(fp.read_text(encoding="utf-8"))
         arr = [{"s": a["slug"], "n": a["name"], "f": a["snippet"],
                 "m": f'{a["rewrites"]} 重写 · {a["rules"]} 分流'} for a in d["apps"]]
         text = _replace_rows(text, "A", "App", arr, changes, "页面·App 分片列表")
-    fp = root / "dist" / "scripts-index.json"
+    fp = root / "dist" / "index" / "scripts-index.json"
     if fp.exists():
         d = json.loads(fp.read_text(encoding="utf-8"))
         arr = [{"s": a["slug"], "n": a["name"], "f": a["file"],

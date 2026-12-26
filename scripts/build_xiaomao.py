@@ -19,6 +19,8 @@ import urllib.request
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 OUT = ROOT / "lists"
 DATA = ROOT / "data"
 BASE = "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/filter/"

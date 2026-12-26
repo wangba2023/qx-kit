@@ -1,6 +1,6 @@
 # App 脚本（892 个）
 
-自动生成于 2026-12-26 23:26 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
+自动生成于 2026-12-26 23:47 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
 
 | 脚本 | slug | 规则 | MITM | 来源 |
 | :--- | :--- | ---: | ---: | :--- |
@@ -9,7 +9,7 @@
 | fuli | `chxm-fuli` | 6 | 4 | chxm1023 |
 | Fileball | `chxm-fileball` | 4 | 3 | chxm1023 |
 | 逆向分析工具链（4 合 1） | `reversetools` | 4 | 0 | XiaoMao |
-| FT中文网 | `chxm-cloudfront` | 3 | 2 | chxm1023 |
+| FT中文网 | `chxm-ft` | 3 | 2 | chxm1023 |
 | 彩云天气-净化/解锁SVIP | `chxm-caiyuntianqi` | 3 | 1 | chxm1023 |
 | Context | `chxm-context` | 2 | 1 | chxm1023 |
 | DayOne | `chxm-dayone` | 2 | 2 | chxm1023 |
@@ -18,10 +18,10 @@
 | MoneyThings-记账 | `chxm-moneythings` | 2 | 1 | chxm1023 |
 | Revenuecat系列解锁合集 | `chxm-reheji` | 2 | 2 | chxm1023 |
 | SmartGym | `chxm-smartgym` | 2 | 2 | chxm1023 |
-| Tripsy-旅行规划者 | `chxm-tripsy-248` | 2 | 1 | chxm1023 |
+| Tripsy-旅行规划者 | `chxm-tripsy` | 2 | 1 | chxm1023 |
 | iScreen-小组件-辅助解锁 | `chxm-iscreenfz` | 2 | 1 | chxm1023 |
 | zyyad | `chxm-zyyad` | 2 | 1 | chxm1023 |
-| 傲软抠图 | `chxm-arqjt` | 2 | 2 | chxm1023 |
+| 傲软抠图 | `chxm-aoruan` | 2 | 2 | chxm1023 |
 | 媒体流字幕翻译 | `chxm-dualsub` | 2 | 12 | chxm1023 |
 | 彩云天气/彩云天气Pro | `chxm-caiyun` | 2 | 2 | chxm1023 |
 | 彩云天气Svip+彩云天气prosv… | `caiyunweather` | 2 | 7 | XiaoMao |
@@ -32,7 +32,7 @@
 | 蓝基因-解锁付费功能 | `chxm-lanjiyin` | 2 | 1 | chxm1023 |
 | 言橘 解锁AD内容 增加图片链接捕获 | `yanju` | 2 | 1 | XiaoMao |
 | 闪动星剧场 | `sdxjc` | 2 | 1 | XiaoMao |
-| 阳光老挝语 | `chxm-yglwy` | 2 | 1 | chxm1023 |
+| 阳光老挝语 | `chxm-gylwy` | 2 | 1 | chxm1023 |
 | 阿里云盘签到+奖励领取 | `alisignreward` | 2 | 3 | XiaoMao |
 | 靓机汇(APP+小程序) | `chxm-liangjihui` | 2 | 2 | chxm1023 |
 | 饭卡 - 记录饮食热量卡路里 | `chxm-fk-txj` | 2 | 1 | chxm1023 |
@@ -109,7 +109,7 @@
 | Budgetify Premium | `budgetify` | 1 | 1 | XiaoMao |
 | Buoywatch pro | `buoywatch` | 1 | 1 | XiaoMao |
 | CTRL TV Remote Smart Control Pro | `ctrl` | 1 | 1 | XiaoMao |
-| Calendars 日历/计划 | `chxm-calendars-103` | 1 | 1 | chxm1023 |
+| Calendars 日历/计划 | `chxm-calendars-102` | 1 | 1 | chxm1023 |
 | Calendars-井井有条日历 | `chxm-calendars` | 1 | 1 | chxm1023 |
 | CalmBabySleep | `calmbabysleep` | 1 | 1 | XiaoMao |
 | Calorimeter pro | `calorimeter` | 1 | 1 | XiaoMao |

@@ -1,6 +1,6 @@
 {
  "count": 892,
- "generated": "2026-12-26 23:26",
+ "generated": "2026-12-26 23:47",
  "items": [
   {
    "slug": "chxm-zhuishushenqi",
@@ -55,12 +55,12 @@
    "file": "dist/scripts/reversetools.snippet"
   },
   {
-   "slug": "chxm-cloudfront",
+   "slug": "chxm-ft",
    "name": "FT中文网",
    "rules": 3,
    "hosts": 2,
    "src": "chxm1023",
-   "file": "dist/scripts/chxm-cloudfront.snippet",
+   "file": "dist/scripts/chxm-ft.snippet",
    "vendor": "vendor/chxm1023/rewrite/FT.js、vendor/chxm1023/rewrite/cloudfront.js",
    "date": "",
    "author": "chxm1023"
@@ -154,12 +154,12 @@
    "author": "@ddm1023"
   },
   {
-   "slug": "chxm-tripsy-248",
+   "slug": "chxm-tripsy",
    "name": "Tripsy-旅行规划者",
    "rules": 2,
    "hosts": 1,
    "src": "chxm1023",
-   "file": "dist/scripts/chxm-tripsy-248.snippet",
+   "file": "dist/scripts/chxm-tripsy.snippet",
    "vendor": "vendor/chxm1023/rewrite/Tripsy.js、vendor/chxm1023/rewrite/tripsy.js",
    "date": "2025-03-20",
    "author": "@ddm1023"
@@ -187,12 +187,12 @@
    "author": "@ddm1023"
   },
   {
-   "slug": "chxm-arqjt",
+   "slug": "chxm-aoruan",
    "name": "傲软抠图",
    "rules": 2,
    "hosts": 2,
    "src": "chxm1023",
-   "file": "dist/scripts/chxm-arqjt.snippet",
+   "file": "dist/scripts/chxm-aoruan.snippet",
    "vendor": "vendor/chxm1023/rewrite/aoruan.js、vendor/chxm1023/rewrite/arqjt.js",
    "date": "2025-01-08",
    "author": "@ddm1023"
@@ -296,12 +296,12 @@
    "file": "dist/scripts/sdxjc.snippet"
   },
   {
-   "slug": "chxm-yglwy",
+   "slug": "chxm-gylwy",
    "name": "阳光老挝语",
    "rules": 2,
    "hosts": 1,
    "src": "chxm1023",
-   "file": "dist/scripts/chxm-yglwy.snippet",
+   "file": "dist/scripts/chxm-gylwy.snippet",
    "vendor": "vendor/chxm1023/rewrite/gylwy.js、vendor/chxm1023/rewrite/yglwy.js",
    "date": "2024-07-07",
    "author": "chxm1023"
@@ -960,12 +960,12 @@
    "file": "dist/scripts/ctrl.snippet"
   },
   {
-   "slug": "chxm-calendars-103",
+   "slug": "chxm-calendars-102",
    "name": "Calendars 日历/计划",
    "rules": 1,
    "hosts": 1,
    "src": "chxm1023",
-   "file": "dist/scripts/chxm-calendars-103.snippet",
+   "file": "dist/scripts/chxm-calendars-102.snippet",
    "vendor": "vendor/chxm1023/rewrite/calendars.js",
    "date": "",
    "author": "chxm1023"

@@ -8,7 +8,7 @@
 产物：
     lists/soul.list      分流清单（直连 / 拦截 / 代理兜底）
     dist/soul.snippet    重写清单（纯规则，不带 [rewrite_local] / [mitm] 段落头）
-    data/soul-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
+    data/hosts/soul-hosts.txt  MITM 主机名（由 merge_qx.py 并进 dist/hostname.txt）
 """
 
 import argparse
@@ -20,6 +20,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+for _d in (ROOT / "dist" / "index", ROOT / "dist" / "report", ROOT / "data" / "hosts"):
+    _d.mkdir(parents=True, exist_ok=True)
 CACHE = ROOT / "cache" / "soul"
 SOURCES = ROOT / "data" / "special" / "soul" / "sources.list"
 UA = "Quantumult%20X/1.4.1"
@@ -228,13 +230,13 @@ def main() -> int:
     # ---------- MITM 主机名 ----------
     (ROOT / "data").mkdir(exist_ok=True)
     hs = sorted(hosts)
-    (ROOT / "data" / "soul-hosts.txt").write_text(
+    (ROOT / "data" / "hosts" / "soul-hosts.txt").write_text(
         "# Soul 的 MITM 主机名（构建中间产物，由 merge_qx.py 并进 dist/hostname.txt）\n"
         "hostname = " + ", ".join(hs) + "\n", encoding="utf-8")
 
     print(f"\nSoul 规则：直连 {len(direct)} / 拦截 {len(reject)} / 代理 {len(proxy)}，"
           f"重写 {len(rw)}，主机名 {len(hs)}")
-    print(f"输出：lists/soul.list、dist/soul.snippet、data/soul-hosts.txt")
+    print(f"输出：lists/soul.list、dist/soul.snippet、data/hosts/soul-hosts.txt")
     return 0
 
 
