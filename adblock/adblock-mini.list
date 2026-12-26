@@ -1,6 +1,7 @@
 # 去广告合集 · 极简版
-# 合并去重自 17 个规则源，共 225378 条
+# 合并去重自 16 个规则源，共 225379 条
 # Quantumult X 原生 filter 语法
+# 自动更新：2026-12-26 20:06 UTC
 
 host, 00-gov.cn, reject
 host, 0026645142c89aeb1.com, reject
@@ -9495,7 +9496,6 @@ host, web-olymp.ru, reject
 host, webcambait.com, reject
 host, webcams.com, reject
 host, webcare.byside.com, reject
-host, webcast-open.douyin.com, reject
 host, webcom-software.ws, reject
 host, webcontentdelivery.info, reject
 host, webeatyouradblocker.com, reject
@@ -10953,7 +10953,6 @@ host-suffix, 0b6h.cn, reject
 host-suffix, 0b74655a28.com, reject
 host-suffix, 0b8b518f70.com, reject
 host-suffix, 0b8igaax.xyz, reject
-host-suffix, 0bb8jytek.com, reject
 host-suffix, 0bc.top, reject
 host-suffix, 0bc457ce1f.com, reject
 host-suffix, 0bfb38fa62.ad6afd1671.com, reject
@@ -11941,7 +11940,6 @@ host-suffix, 1qb9v7nu97nq1olnk7h7i19im9frvmm3kyp.cfd, reject
 host-suffix, 1qggpwzly2i55519nnb1b9r.cfd, reject
 host-suffix, 1qgxtxd2n.com, reject
 host-suffix, 1qi.info, reject
-host-suffix, 1qkssfop4l.com, reject
 host-suffix, 1qocqk1fho.com, reject
 host-suffix, 1qwe3r.com, reject
 host-suffix, 1r0br5zeq.com, reject
@@ -25900,6 +25898,7 @@ host-suffix, analytics.rockai.top, reject
 host-suffix, analytics.rockero.co, reject
 host-suffix, analytics.rockymountainapps.com, reject
 host-suffix, analytics.rogelli.com, reject
+host-suffix, analytics.rogersmedia.com, reject
 host-suffix, analytics.roggenkamp.berlin, reject
 host-suffix, analytics.roohsaafabd.com, reject
 host-suffix, analytics.rossetto.it, reject
@@ -57860,7 +57859,6 @@ host-suffix, deabbmojtqnub.online, reject
 host-suffix, deabrrtkyiibk.site, reject
 host-suffix, deacon.ghfkk.com, reject
 host-suffix, dead-put.com, reject
-host-suffix, dead.azigihome.casa, reject
 host-suffix, deadcheck-wc-e124341bda7e.s.7figuresales.com, reject
 host-suffix, deadcheck-wc-e770b4533cb5.s.7figuresales.com, reject
 host-suffix, deadelegantannotation.com, reject
@@ -133230,6 +133228,7 @@ host-suffix, om.philly.com, reject
 host-suffix, om.reethirah.oneandonlyresorts.com, reject
 host-suffix, om.ringcentral.ca, reject
 host-suffix, om.ringcentral.com, reject
+host-suffix, om.rogersmedia.com, reject
 host-suffix, om.royalmirage.oneandonlyresorts.com, reject
 host-suffix, om.sears.com, reject
 host-suffix, om.servicelive.com, reject
@@ -133597,6 +133596,7 @@ host-suffix, oms.omnitv.ca, reject
 host-suffix, oms.penews.com, reject
 host-suffix, oms.relationshipone.com, reject
 host-suffix, oms.reputationdefender.com, reject
+host-suffix, oms.rogersmedia.com, reject
 host-suffix, oms.snnow.ca, reject
 host-suffix, oms.sonic1029.com, reject
 host-suffix, oms.starfm.com, reject
@@ -182925,6 +182925,7 @@ host-suffix, stat.smarteca.pt, reject
 host-suffix, stat.smarteca.sk, reject
 host-suffix, stat.smbc.co.jp, reject
 host-suffix, stat.smfg.co.jp, reject
+host-suffix, stat.social, reject
 host-suffix, stat.solveo-rh.fr, reject
 host-suffix, stat.sports.ru, reject
 host-suffix, stat.sputnik.ru, reject
@@ -206611,6 +206612,7 @@ host-suffix, utility.gorillasports.it, reject
 host-suffix, utility.gorillasports.ro, reject
 host-suffix, utility.gorillasports.rs, reject
 host-suffix, utility.maxxus.com, reject
+host-suffix, utility.rogersmedia.com, reject
 host-suffix, utilizepitchedsurpass.com, reject
 host-suffix, utillib.xyz, reject
 host-suffix, utils.mediageneral.net, reject

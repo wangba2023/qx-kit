@@ -1,6 +1,7 @@
 # 去广告合集 · 标准版
-# 合并去重自 17 个规则源，共 251658 条
+# 合并去重自 16 个规则源，共 251662 条
 # Quantumult X 原生 filter 语法
+# 自动更新：2026-12-26 20:06 UTC
 
 host, 00-gov.cn, reject
 host, 0026645142c89aeb1.com, reject
@@ -10033,7 +10034,6 @@ host, webbilling.com, reject
 host, webcambait.com, reject
 host, webcams.com, reject
 host, webcare.byside.com, reject
-host, webcast-open.douyin.com, reject
 host, webcom-software.ws, reject
 host, webcontentdelivery.info, reject
 host, webeatyouradblocker.com, reject
@@ -13509,6 +13509,7 @@ host-suffix, 34f14f395e.com, reject
 host-suffix, 34twscl0hl.com, reject
 host-suffix, 34vyxxb3rnnxnwq2x.rest, reject
 host-suffix, 34w1xmik.xyz, reject
+host-suffix, 34ys.com, reject
 host-suffix, 352396e005.com, reject
 host-suffix, 354xxcdt1.com, reject
 host-suffix, 356.freeonlinegayporn.com, reject
@@ -29215,6 +29216,7 @@ host-suffix, analytics.rockai.top, reject
 host-suffix, analytics.rockero.co, reject
 host-suffix, analytics.rockymountainapps.com, reject
 host-suffix, analytics.rogelli.com, reject
+host-suffix, analytics.rogersmedia.com, reject
 host-suffix, analytics.roggenkamp.berlin, reject
 host-suffix, analytics.roohsaafabd.com, reject
 host-suffix, analytics.rossetto.it, reject
@@ -46013,7 +46015,6 @@ host-suffix, cdn.thedailyhorn.com, reject
 host-suffix, cdn.thehaightelgin.com, reject
 host-suffix, cdn.thermorarelief.com, reject
 host-suffix, cdn.theushuaiaexperience.com, reject
-host-suffix, cdn.thkkr.com, reject
 host-suffix, cdn.throatbulge.com, reject
 host-suffix, cdn.tia-tanaka.blog, reject
 host-suffix, cdn.timblo.shop, reject
@@ -57363,6 +57364,7 @@ host-suffix, dampedvisored.com, reject
 host-suffix, dampesttroth.com, reject
 host-suffix, dampsdownset.com, reject
 host-suffix, damselfly.vegenook.com, reject
+host-suffix, damskiy.xyz, reject
 host-suffix, damumu.xyz, reject
 host-suffix, damuzhi118.com, reject
 host-suffix, dan4irc1i.com, reject
@@ -64045,7 +64047,6 @@ host-suffix, deabbmojtqnub.online, reject
 host-suffix, deabrrtkyiibk.site, reject
 host-suffix, deacon.ghfkk.com, reject
 host-suffix, dead-put.com, reject
-host-suffix, dead.azigihome.casa, reject
 host-suffix, deadcheck-wc-e124341bda7e.s.7figuresales.com, reject
 host-suffix, deadcheck-wc-e770b4533cb5.s.7figuresales.com, reject
 host-suffix, deadelegantannotation.com, reject
@@ -77852,6 +77853,7 @@ host-suffix, feedyourheadmag.com, reject
 host-suffix, feelbonesbag.com, reject
 host-suffix, feelinedbusin.site, reject
 host-suffix, feelineweatyeng.info, reject
+host-suffix, feelresolve.com, reject
 host-suffix, feeltrail.com, reject
 host-suffix, feelwarmth.com, reject
 host-suffix, feesee.com, reject
@@ -147362,6 +147364,7 @@ host-suffix, om.philly.com, reject
 host-suffix, om.reethirah.oneandonlyresorts.com, reject
 host-suffix, om.ringcentral.ca, reject
 host-suffix, om.ringcentral.com, reject
+host-suffix, om.rogersmedia.com, reject
 host-suffix, om.royalmirage.oneandonlyresorts.com, reject
 host-suffix, om.sears.com, reject
 host-suffix, om.servicelive.com, reject
@@ -147756,6 +147759,7 @@ host-suffix, oms.omnitv.ca, reject
 host-suffix, oms.penews.com, reject
 host-suffix, oms.relationshipone.com, reject
 host-suffix, oms.reputationdefender.com, reject
+host-suffix, oms.rogersmedia.com, reject
 host-suffix, oms.snnow.ca, reject
 host-suffix, oms.sonic1029.com, reject
 host-suffix, oms.starfm.com, reject
@@ -229811,6 +229815,7 @@ host-suffix, utility.gorillasports.it, reject
 host-suffix, utility.gorillasports.ro, reject
 host-suffix, utility.gorillasports.rs, reject
 host-suffix, utility.maxxus.com, reject
+host-suffix, utility.rogersmedia.com, reject
 host-suffix, utilizepitchedsurpass.com, reject
 host-suffix, utillib.xyz, reject
 host-suffix, utils.mediageneral.net, reject

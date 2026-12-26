@@ -126,3 +126,10 @@ HOST-SUFFIX,openx.jaktsidan.se,REJECT
 HOST-SUFFIX,partner.pladform.ru,REJECT
 HOST-SUFFIX,pictures.zooplus.com,REJECT
 HOST-SUFFIX,rpyztjadsbonh.store,REJECT
+HOST,effect.snssdk.com,REJECT
+HOST,lf-normal-gr-sourcecdn.bytegecko.com,REJECT
+HOST,lf-webcast-gr-sourcecdn.bytegecko.com,REJECT
+HOST,p11-webcast-sign.douyinpic.com,REJECT
+HOST,p3-developer.bytemaimg.com,REJECT
+HOST,p3-webcast-sign.douyinpic.com,REJECT
+HOST,vas.snssdk.com,REJECT

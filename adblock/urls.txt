@@ -12,6 +12,5 @@ https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Advertising.li
 https://raw.githubusercontent.com/NobyDa/ND-AD/master/QuantumultX/AD_Block_Plus.txt
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list
 https://raw.githubusercontent.com/qq5460168/AD886/main/qx.list
-https://raw.githubusercontent.com/neishe321/ios_rule_script/refs/heads/main/rule/QuantumultX/fanqie.list
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/filter/filter.list
 local-extra.list
