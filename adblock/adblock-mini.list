@@ -1,7 +1,6 @@
 # 去广告合集 · 极简版
 # 合并去重自 8 个规则源，共 218060 条
 # Quantumult X 原生 filter 语法
-# 自动更新：2026-12-26 20:33 UTC
 
 host, 123advertising.nl, reject
 host, a.cpic.com.cn, reject
