@@ -1,5 +1,5 @@
 #!name=瑞幸咖啡分流（自动生成）
-#!desc=广告域名 1 条 / HTTPDNS 节点 14 条；由 scripts/build_luckin.py 聚合，生成于 2026-12-26 23:08 (UTC+8)
+#!desc=广告域名 1 条 / HTTPDNS 节点 14 条；由 scripts/build_luckin.py 聚合，生成于 2026-12-26 23:17 (UTC+8)
 # 瑞幸走 HTTPDNS，域名拦截挡不住；必须把腾讯 HTTPDNS 的应答节点 reject，
 # 让客户端退回普通 DNS，dist/luckin.snippet 的 MITM 才能稳定命中。
 # 顺序：IP 在前、域名在后。IP 拦的是解析结果，先命中才能逼它换 DNS。
