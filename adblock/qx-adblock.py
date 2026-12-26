@@ -1211,6 +1211,10 @@ stats, skipped = {}, {}
 
 
 def fetch(url):
+    # urls.txt 里允许写本地文件名（相对 adblock/），用于固化上游已不再提供的规则
+    if not url.startswith(("http://", "https://")) and os.path.exists(url):
+        with open(url, encoding="utf-8") as f:
+            return f.read()
     last = None
     for attempt in range(3):
         try:
