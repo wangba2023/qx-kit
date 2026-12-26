@@ -1332,7 +1332,10 @@ def merge_main():
     rules["host-suffix"] = {d: v for d, v in rules["host-suffix"].items()
                             if not parent_covered(d)}
 
-    small = {i for i, v in stats.items() if v[2].startswith("ok") and v[1] < 5000}
+    # 本地固化文件（urls.txt 里写文件名而非 URL）不分大小一律算小源：
+    # 它是我们自己维护的补充清单，条目全量进各档，不受 floor 与 5000 条上限约束
+    small = {i for i, v in stats.items() if v[2].startswith("ok")
+             and (v[1] < 5000 or not urls[i - 1].startswith(("http://", "https://")))}
 
     def keep(s, floor):
         return len(s) >= floor or bool(s & small)
