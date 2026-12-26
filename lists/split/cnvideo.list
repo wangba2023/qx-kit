@@ -1,6 +1,6 @@
 # qx-kit 分流 · 国内视频
 # B站、爱奇艺、腾讯、优酷、咪咕
-# 245 条，来自 4 个上游（blackmatrix7/ios_rule_script）
+# 194 条，来自 3 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 direct；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -193,57 +193,6 @@ IP-CIDR,23.211.15.99/32,direct
 IP-CIDR,23.40.241.251/32,direct
 IP-CIDR,23.40.242.10/32,direct
 IP-CIDR,23.53.32.88/32,direct
-HOST,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net,direct
-HOST,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net,direct
-HOST,apd-pcdnvodstat.teg.tencent-cloud.net,direct
-HOST,dldir1.qq.com,direct
-HOST,iacc.qq.com,direct
-HOST,ins-eeww7kom.ias.tencent-cloud.net,direct
-HOST,ios.video.mpush.qq.com,direct
-HOST,rdelivery.qq.com,direct
-HOST,ts.qq.com,direct
-HOST,v.streaming.qq.com,direct
-HOST,video-public-1258344701.shiply-cdn.qq.com,direct
-HOST,video-search-1258344701.shiply-cdn.qq.com,direct
-HOST,video-vip-1258344701.shiply-cdn.qq.com,direct
-HOST,yoo.gtimg.com,direct
-HOST-SUFFIX,pgdt.gtimg.cn,direct
-HOST-SUFFIX,qqvideo.gtimg.com,direct
-HOST-SUFFIX,v.qq.com,direct
-HOST-SUFFIX,v.smtcdns.com,direct
-HOST-SUFFIX,video.qq.com,direct
-IP-CIDR,58.49.111.117/32,direct
-IP-CIDR,58.49.111.79/32,direct
-IP-CIDR,58.49.111.95/32,direct
-IP6-CIDR,::ffff:113.248.172.245/128,direct
-IP6-CIDR,::ffff:114.235.96.186/128,direct
-IP6-CIDR,::ffff:115.236.128.112/128,direct
-IP6-CIDR,::ffff:115.236.128.120/128,direct
-IP6-CIDR,::ffff:115.236.128.24/128,direct
-IP6-CIDR,::ffff:115.236.128.80/128,direct
-IP6-CIDR,::ffff:117.64.75.196/128,direct
-IP6-CIDR,::ffff:117.68.200.210/128,direct
-IP6-CIDR,::ffff:117.87.144.24/128,direct
-IP6-CIDR,::ffff:121.56.126.255/128,direct
-IP6-CIDR,::ffff:124.73.198.81/128,direct
-IP6-CIDR,::ffff:124.73.200.142/128,direct
-IP6-CIDR,::ffff:175.6.84.30/128,direct
-IP6-CIDR,::ffff:175.6.84.96/128,direct
-IP6-CIDR,::ffff:183.161.144.133/128,direct
-IP6-CIDR,::ffff:183.161.144.230/128,direct
-IP6-CIDR,::ffff:183.161.149.105/128,direct
-IP6-CIDR,::ffff:198.18.5.138/128,direct
-IP6-CIDR,::ffff:198.18.6.81/128,direct
-IP6-CIDR,::ffff:198.18.6.83/128,direct
-IP6-CIDR,::ffff:223.240.191.238/128,direct
-IP6-CIDR,::ffff:27.157.209.46/128,direct
-IP6-CIDR,::ffff:58.217.232.117/128,direct
-IP6-CIDR,::ffff:58.217.232.68/128,direct
-IP6-CIDR,::ffff:58.217.232.79/128,direct
-IP6-CIDR,::ffff:58.58.0.90/128,direct
-IP6-CIDR,::ffff:60.171.183.161/128,direct
-IP6-CIDR,::ffff:60.171.183.186/128,direct
-IP6-CIDR,::ffff:60.171.183.98/128,direct
 HOST-SUFFIX,cmvideo.cn,direct
 HOST-SUFFIX,migu.cn,direct
 HOST-SUFFIX,miguvideo.com,direct
