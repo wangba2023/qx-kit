@@ -1,5 +1,5 @@
 # 去广告合集 · 极简版
-# 合并去重自 39 个规则源，共 226368 条
+# 合并去重自 39 个规则源，共 226330 条
 # Quantumult X 原生 filter 语法
 
 host, 00-gov.cn, reject
@@ -616,8 +616,6 @@ host, ad.9tv.co.il, reject
 host, ad.chelaile.net.cn, reject
 host, ad.getfond.info, reject
 host, ad.meituan.com, reject
-host, ad.myfriday.cn, reject
-host, ad.snailsleep.net, reject
 host, ad.xy2013.cn, reject
 host, ad123m.com, reject
 host, ad129m.com, reject
@@ -626,13 +624,11 @@ host, ad4980.kr, reject
 host, adakgpoi.com, reject
 host, adalgo.info, reject
 host, adaptiveads.com, reject
-host, adash-evone.echargenet.com, reject
 host, adbma.com, reject
 host, adboost.com, reject
 host, adbukaserver.com, reject
 host, adcade.com, reject
 host, adcamel.pw, reject
-host, adcdn.ccqyj.com, reject
 host, adcfrthyo.tk, reject
 host, adclick.lv, reject
 host, adclickservice.com, reject
@@ -767,7 +763,6 @@ host, advmania.com, reject
 host, advredir.com, reject
 host, advsense.info, reject
 host, adwires.com, reject
-host, adx-api.zdmimg.com, reject
 host, adxat.com, reject
 host, adxbid.me, reject
 host, adxmarket.com, reject
@@ -1028,7 +1023,6 @@ host, apiafubb.com, reject
 host, apiinit.amap.com, reject
 host, apis.alenable.com, reject
 host, apm.gotokeep.com, reject
-host, apm.pinduoduo.com, reject
 host, apparede.com, reject
 host, appcloud.zhihu.com, reject
 host, apportium.com, reject
@@ -1166,7 +1160,6 @@ host, axgkizsmtgks.com, reject
 host, axlwizxolfby.com, reject
 host, axsczaklngkxx.com, reject
 host, axvabgnr.com, reject
-host, axxd.xmseeyouyima.com, reject
 host, axzwzpxcnwrp.com, reject
 host, ayazstuzc.com, reject
 host, ayc0zsm69431gfebd.xyz, reject
@@ -1724,15 +1717,12 @@ host, cbyzgxhbovgwju.com, reject
 host, cbzjukldosooj.com, reject
 host, ccrkqqnxmnwlm.com, reject
 host, cczixhwxprith.com, reject
-host, cd-1.pddpic.com, reject
 host, cd23b.h8hypjvr9.com, reject
 host, cd87c85eb2890d048d2.com, reject
 host, cdaywwdyicf.com, reject
 host, cdbhmahnjb.com, reject
 host, cddjdjwatndgja.com, reject
 host, cdkxvrryzgd.com, reject
-host, cdl-1.pddpic.com, reject
-host, cdl-p2.pddpic.com, reject
 host, cdmjjvqzurn.com, reject
 host, cdn.hiido.cn, reject
 host, cdn.m.okdd.net, reject
@@ -2493,7 +2483,6 @@ host, dqnpfsxuq.com, reject
 host, dqolgbehhzvo.com, reject
 host, dqvckdfaa.com, reject
 host, dqyczunj.com, reject
-host, dr-danmu.youku.com, reject
 host, draulinehandon.info, reject
 host, drbwugautcgh.com, reject
 host, dredkcyex.com, reject
@@ -3657,7 +3646,6 @@ host, gromairt.net, reject
 host, groobsoo.com, reject
 host, groorgex.net, reject
 host, grosirkecantikan.com, reject
-host, group-ssl-danmu-ori.youku.com, reject
 host, groupcommerce.com, reject
 host, grsdvgnr.com, reject
 host, grt03.com, reject
@@ -3713,13 +3701,11 @@ host, gvoraoonpi.com, reject
 host, gvtawzpydsujep.com, reject
 host, gvwyxnyq.com, reject
 host, gvzphwswtv.com, reject
-host, gw.m.163.com, reject
 host, gwashiondevelhig.info, reject
 host, gwigqsgv.com, reject
 host, gwjmznxk.com, reject
 host, gwohimtyhbthg.com, reject
 host, gwovohvkzay.com, reject
-host, gwpgz.diditaxi.com.cn, reject
 host, gwpjvfqeui.com, reject
 host, gwucenxvmkowap.com, reject
 host, gwwhheahisrtld.com, reject
@@ -4367,7 +4353,6 @@ host, ipraccessie.info, reject
 host, iproblet.com, reject
 host, iprofit.cc, reject
 host, ipuckjvccooync.com, reject
-host, ipv6.kkmh.com, reject
 host, ipv6.music.163.com, reject
 host, ipwwqitqsh.com, reject
 host, ipxejxiq.com, reject
@@ -5537,7 +5522,6 @@ host, mbjrejhbcaihz.com, reject
 host, mbmwfufkaxll.com, reject
 host, mbpjpmcz.com, reject
 host, mbsivmsbuteaz.com, reject
-host, mc.tencentmusic.com, reject
 host, mcdstorage.com, reject
 host, mcgndenytmy.com, reject
 host, mchpowtyj.com, reject
@@ -6873,7 +6857,6 @@ host, poprevenue.net, reject
 host, popsuperbbrands.com, reject
 host, popularitish.com, reject
 host, popunders.bid, reject
-host, popup-api.b612kaji.com, reject
 host, popxxx.net, reject
 host, porn-hitz.com, reject
 host, porn-site-builder.com, reject
@@ -7209,7 +7192,6 @@ host, qgpmtdrm.com, reject
 host, qgrazpvofra.com, reject
 host, qgslgwfxar.com, reject
 host, qgwazwmlx.com, reject
-host, qh-material.taobao.com, reject
 host, qhdanxdyeuzdio.com, reject
 host, qhoosovyj.com, reject
 host, qhpjexftk.com, reject
@@ -7780,7 +7762,6 @@ host, s1.wp.com, reject
 host, s11clickmoviedownloadercom.maynemyltf.netdna-cdn.com, reject
 host, s1adult.com, reject
 host, s2block.com, reject
-host, s3plus.meituan.net, reject
 host, s7c66wkh8k.com, reject
 host, s8dj.com, reject
 host, sa2xskt.com, reject
@@ -7859,7 +7840,6 @@ host, sddddjsjf.net, reject
 host, sddlcnqhyl.com, reject
 host, sdgvzdksjbl.com, reject
 host, sdillrnslaiyb.com, reject
-host, sdk.ad.sfys365.com, reject
 host, sdk2.youguoquan.com, reject
 host, sdtld.net, reject
 host, sdtqotoe.com, reject
@@ -8357,7 +8337,6 @@ host, szuzlcmoak.com, reject
 host, szvr.com, reject
 host, szwsesc.cn, reject
 host, szzzpqcuxqq.com, reject
-host, ta-a.pinduoduo.com, reject
 host, ta.tuhu.cn, reject
 host, tab20.com, reject
 host, tabunder.com, reject
@@ -8472,8 +8451,6 @@ host, tgdhimcwww.com, reject
 host, tgjkbx.cn, reject
 host, tgugqkjvinvgv.com, reject
 host, tguzugtyoh.com, reject
-host, th-a.pinduoduo.com, reject
-host, th-b.pinduoduo.com, reject
 host, thaixaux.net, reject
 host, thaoxqlqcy.com, reject
 host, thatterians.pro, reject
@@ -9873,7 +9850,6 @@ host, wxhpszslw.com, reject
 host, wxiwegwffls.com, reject
 host, wxmpekoil.com, reject
 host, wxrotkricj.com, reject
-host, wxsmsdy.video.qq.com, reject
 host, wxtrzeizpnp.com, reject
 host, wxupwyabry.com, reject
 host, wxwbvytlvabs.com, reject
@@ -9981,7 +9957,6 @@ host, xfuckbook.com, reject
 host, xfwwhapm.com, reject
 host, xfwwyoxut.com, reject
 host, xfylqszlowu.com, reject
-host, xg.pinduoduo.com, reject
 host, xgctdamahrzy.com, reject
 host, xgfugivkvkak.com, reject
 host, xghfi97mk6.com, reject
@@ -10316,7 +10291,6 @@ host, ylqbiljjlyq.com, reject
 host, ylzx.net, reject
 host, ymbpndswe.com, reject
 host, ymerjqsynqoxdm.com, reject
-host, ymg-api.terabox.com, reject
 host, ymgjtzciu.com, reject
 host, ymkymasmvsuosd.com, reject
 host, ymm7.top, reject
@@ -10390,7 +10364,6 @@ host, yrqsi.site, reject
 host, yrrvmnimwztv.com, reject
 host, yrsjqzfku.com, reject
 host, yruwnpnam.com, reject
-host, ysad.yy.com, reject
 host, ysaloykchjyxg.com, reject
 host, ysgeuarbxfttib.com, reject
 host, ysljgoytuyfbg.com, reject
@@ -17657,7 +17630,6 @@ host-suffix, ad-virtua.net, reject
 host-suffix, ad-vortex.com, reject
 host-suffix, ad-x.co.uk, reject
 host-suffix, ad.001zb.com, reject
-host-suffix, ad.10010.com, reject
 host-suffix, ad.1111cpc.com, reject
 host-suffix, ad.12306.cn, reject
 host-suffix, ad.17173.com, reject
@@ -21346,7 +21318,6 @@ host-suffix, adw.sapo.pt, reject
 host-suffix, adw9.com, reject
 host-suffix, adwalte.info, reject
 host-suffix, adwangmai.com, reject
-host-suffix, adwanji.com, reject
 host-suffix, adwasu.tv, reject
 host-suffix, adwasu.wasu.tv, reject
 host-suffix, adway.org, reject
@@ -41051,6 +41022,7 @@ host-suffix, cdn.slots.baxter.olx.org, reject
 host-suffix, cdn.smartclick.io, reject
 host-suffix, cdn.smartgoods.de, reject
 host-suffix, cdn.sorenwatches.com, reject
+host-suffix, cdn.soulapp.cn, reject
 host-suffix, cdn.sp.rizhao9.com, reject
 host-suffix, cdn.sparkysme.com, reject
 host-suffix, cdn.sphinxtube.com, reject
@@ -166561,7 +166533,6 @@ host-suffix, sotzfabkmdzwt.space, reject
 host-suffix, soubej.larebajavirtual.com, reject
 host-suffix, soucvnbylfpxu.online, reject
 host-suffix, souid.com, reject
-host-suffix, soulapp.cn, reject
 host-suffix, soulclicking.com, reject
 host-suffix, soulfreedom.net, reject
 host-suffix, soulfulpipe.pro, reject
@@ -208036,7 +208007,6 @@ host-suffix, uvclick.com, reject
 host-suffix, uvcwj.com, reject
 host-suffix, uvd9re60w.com, reject
 host-suffix, uvdyihuopafgc.site, reject
-host-suffix, uve.weibo.com, reject
 host-suffix, uveitisabaffingine.cyou, reject
 host-suffix, uvfckyovekkqh.space, reject
 host-suffix, uvfzcbheprsab.site, reject
@@ -224824,7 +224794,6 @@ ip-cidr, 103.37.152.97/32, reject, no-resolve
 ip-cidr, 103.37.155.60/32, reject, no-resolve
 ip-cidr, 103.37.155.77/32, reject, no-resolve
 ip-cidr, 103.41.167.237/32, reject, no-resolve
-ip-cidr, 103.44.59.54/32, reject, no-resolve
 ip-cidr, 103.49.209.27/32, reject, no-resolve
 ip-cidr, 103.49.209.27/32, reject, no-resolve
 ip-cidr, 103.63.160.64/32, reject, no-resolve
@@ -224911,7 +224880,6 @@ ip-cidr, 111.175.220.163/32, reject, no-resolve
 ip-cidr, 111.175.220.164/32, reject, no-resolve
 ip-cidr, 111.175.221.58/32, reject, no-resolve
 ip-cidr, 111.206.22.0/24, reject, no-resolve
-ip-cidr, 111.206.98.63/32, reject, no-resolve
 ip-cidr, 111.224.199.91/32, reject, no-resolve
 ip-cidr, 111.230.0.200/32, reject, no-resolve
 ip-cidr, 111.231.130.223/32, reject, no-resolve
@@ -224922,7 +224890,6 @@ ip-cidr, 111.30.135.167/32, reject, no-resolve
 ip-cidr, 111.30.159.168/32, reject, no-resolve
 ip-cidr, 111.30.176.111/32, reject, no-resolve
 ip-cidr, 111.63.135.0/24, reject, no-resolve
-ip-cidr, 111.63.147.158/32, reject, no-resolve
 ip-cidr, 111.73.45.147/32, reject, no-resolve
 ip-cidr, 112.124.115.215/32, reject, no-resolve
 ip-cidr, 112.13.173.96/28, reject, no-resolve
@@ -224980,7 +224947,6 @@ ip-cidr, 115.59.197.46/32, reject, no-resolve
 ip-cidr, 116.17.210.157/32, reject, no-resolve
 ip-cidr, 116.179.138.68/32, reject, no-resolve
 ip-cidr, 116.206.22.7/32, reject, no-resolve
-ip-cidr, 116.211.198.237/32, reject, no-resolve
 ip-cidr, 116.55.227.242/32, reject, no-resolve
 ip-cidr, 116.63.10.135/32, reject, no-resolve
 ip-cidr, 116.63.10.31/32, reject, no-resolve
@@ -225421,7 +225387,6 @@ ip-cidr, 182.173.0.181/32, reject, no-resolve
 ip-cidr, 182.254.116.117/32, reject, no-resolve
 ip-cidr, 182.254.118.119/32, reject, no-resolve
 ip-cidr, 182.59.69.21/32, reject, no-resolve
-ip-cidr, 182.92.244.70/32, reject, no-resolve
 ip-cidr, 182.92.81.104/32, reject, no-resolve
 ip-cidr, 183.131.79.130/32, reject, no-resolve
 ip-cidr, 183.131.79.30/32, reject, no-resolve
@@ -226096,9 +226061,7 @@ ip-cidr, 46.165.197.231/32, reject, no-resolve
 ip-cidr, 47.100.123.169/32, reject, no-resolve
 ip-cidr, 47.101.175.206/32, reject, no-resolve
 ip-cidr, 47.110.187.87/32, reject, no-resolve
-ip-cidr, 47.243.147.125/32, reject, no-resolve
 ip-cidr, 47.56.131.76/32, reject, no-resolve
-ip-cidr, 47.75.72.47/32, reject, no-resolve
 ip-cidr, 47.76.132.29/32, reject, no-resolve
 ip-cidr, 47.89.59.182/32, reject, no-resolve
 ip-cidr, 47.90.50.177/32, reject, no-resolve
@@ -226298,7 +226261,6 @@ ip-cidr, 79.125.117.123/32, reject, no-resolve
 ip-cidr, 79.125.117.123/32, reject, no-resolve
 ip-cidr, 79.133.46.252/32, reject, no-resolve
 ip-cidr, 79.143.181.251/32, reject, no-resolve
-ip-cidr, 8.210.3.170/32, reject, no-resolve
 ip-cidr, 81.69.104.17/32, reject, no-resolve
 ip-cidr, 81.69.104.33/32, reject, no-resolve
 ip-cidr, 81.69.105.47/32, reject, no-resolve
