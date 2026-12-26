@@ -1,5 +1,5 @@
 # 可选：关键词规则（需在 QX 中手动启用）
-# 合并去重自 39 个规则源，共 408 条
+# 合并去重自 39 个规则源，共 409 条
 # Quantumult X 原生 filter 语法
 
 host-keyword, -ad-sign.byteimg.com, reject
@@ -23,6 +23,7 @@ host-keyword, -launches.appsflyersdk.com, reject
 host-keyword, -logging.nextmedia.com, reject
 host-keyword, -logsdk.kwai-pro.com, reject
 host-keyword, -mktg.vodafone.com, reject
+host-keyword, -normal-lq.zijieapi.com, reject
 host-keyword, -normal.zijieapi.com, reject
 host-keyword, -p2p-v2.pull.yximgs.com, reject
 host-keyword, -p2p.pull.yximgs.com, reject

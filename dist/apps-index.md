@@ -1,6 +1,6 @@
 # App 去广告分片（387 个）
 
-自动生成于 2026-12-26 19:51 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
+自动生成于 2026-12-26 22:49 (UTC+8)。地址前缀 `https://raw.githubusercontent.com/wangba2023/qx-kit/qx/`
 
 | App | slug | 重写 | 分流 | 来源 |
 | :--- | :--- | ---: | ---: | :--- |
