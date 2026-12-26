@@ -1,6 +1,6 @@
 # qx-kit 分流 · 流媒体
 # 追剧听歌，走出境节点
-# 1801 条，来自 19 个上游（blackmatrix7/ios_rule_script）
+# 1797 条，来自 17 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 proxy；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -1402,18 +1402,17 @@ HOST,s3-ap-southeast-1.amazonaws.com,proxy
 HOST,wmff.warnermediacdn.com,proxy
 HOST-KEYWORD,.hbogoasia.,proxy
 USER-AGENT,HBO%20GO%20PROD*,proxy
-HOST,telegraph.prd.api.discomax.com,proxy
-HOST-SUFFIX,discomax.com,proxy
-HOST-SUFFIX,h264.io,proxy
-HOST,live-mediashield-ava-hulustream-com.akamaized.net,proxy
+HOST-SUFFIX,happyon.jp,proxy
+HOST-SUFFIX,hjholdings.jp,proxy
+HOST-SUFFIX,hulu.jp,proxy
+HOST-SUFFIX,streaks.jp,proxy
+HOST-SUFFIX,yb.uncn.jp,proxy
 HOST-SUFFIX,112263.com,proxy
 HOST-SUFFIX,assetshuluimcom-a.akamaihd.net,proxy
 HOST-SUFFIX,callhulu.com,proxy
 HOST-SUFFIX,cws-hulu.conviva.com,proxy
 HOST-SUFFIX,findyourlimits.com,proxy
 HOST-SUFFIX,freehulu.com,proxy
-HOST-SUFFIX,happyon.jp,proxy
-HOST-SUFFIX,hjholdings.jp,proxy
 HOST-SUFFIX,hooloo.tv,proxy
 HOST-SUFFIX,hoolu.com,proxy
 HOST-SUFFIX,hoolu.tv,proxy
@@ -1422,7 +1421,6 @@ HOST-SUFFIX,huloo.cc,proxy
 HOST-SUFFIX,huloo.tv,proxy
 HOST-SUFFIX,hulu.com,proxy
 HOST-SUFFIX,hulu.hb.omtrdc.net,proxy
-HOST-SUFFIX,hulu.jp,proxy
 HOST-SUFFIX,hulu.playback.edge.bamgrid.com,proxy
 HOST-SUFFIX,hulu.sc.omtrdc.net,proxy
 HOST-SUFFIX,hulu.tv,proxy
@@ -1459,10 +1457,8 @@ HOST-SUFFIX,originalhulu.com,proxy
 HOST-SUFFIX,payhulu.com,proxy
 HOST-SUFFIX,prod.hjholdings.tv,proxy
 HOST-SUFFIX,registerhulu.com,proxy
-HOST-SUFFIX,streaks.jp,proxy
 HOST-SUFFIX,thehulubraintrust.com,proxy
 HOST-SUFFIX,wwwhuluplus.com,proxy
-HOST-SUFFIX,yb.uncn.jp,proxy
 HOST,d1v5ir2lpwr8os.cloudfront.net,proxy
 HOST,d22qjgkvxw22r6.cloudfront.net,proxy
 HOST,d25xi40x97liuc.cloudfront.net,proxy
