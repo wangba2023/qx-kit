@@ -1,6 +1,6 @@
 # qx-kit 分流 · 苹果服务
 # App Store、系统更新、iCloud
-# 1898 条，来自 5 个上游（blackmatrix7/ios_rule_script）
+# 1903 条，来自 6 个上游（blackmatrix7/ios_rule_script）
 # 策略统一写 direct；想落到自己的策略组，导入时加 force-policy=你的组名
 # 由 scripts/build_lists.py 生成，请勿手工编辑
 
@@ -1900,5 +1900,10 @@ HOST-SUFFIX,push-apple.com.akadns.net,direct
 HOST-SUFFIX,timestamp.apple.com,direct
 HOST-SUFFIX,icloud.com.akadns.net,direct
 HOST-SUFFIX,itunes-apple.com.akadns.net,direct
+HOST-SUFFIX,gc.apple.com,direct
+HOST-SUFFIX,icloud.apple.com,direct
+HOST-SUFFIX,icloud.cn,direct
+HOST-SUFFIX,iwork.apple.com,direct
+HOST-SUFFIX,www-cdn.icloud.com.akadns.net,direct
 HOST-SUFFIX,mask-h2.icloud.com,direct
 HOST-SUFFIX,mask.icloud.com,direct
