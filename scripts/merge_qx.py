@@ -525,6 +525,12 @@ def load_excludes(path: Path) -> list:
     return pats
 
 
+# 已有独立专项的 App：规则只在专项清单里出现，别处的同 App 规则一律不进合并结果。
+# 瑞幸走 data/special/luckin（lists/luckin.list + dist/luckin.snippet），
+# 上游 fmz200 / zirawell / yfamilys 里散落的同接口规则会被这里挡掉。
+DEDICATED_EXCLUDES = [re.compile(r"lkcoffee|luckincoffeecdn", re.I)]
+
+
 def is_excluded(pats, text: str) -> bool:
     r"""同时匹配原样与去掉反斜杠转义的版本，这样写 soulapp\.cn 也能命中 ssp\.soulapp\.cn"""
     flat = text.replace("\\", "")
@@ -559,7 +565,7 @@ def main() -> int:
     LOCAL_DIR.mkdir(parents=True, exist_ok=True)
 
     sources = parse_sources(Path(args.sources))
-    excludes = load_excludes(LOCAL_DIR / "exclude.txt")
+    excludes = load_excludes(LOCAL_DIR / "exclude.txt") + DEDICATED_EXCLUDES
     print(f"清单源 {len(sources)} 条，开始抓取…")
 
     stats, seen_rw, seen_filter, seen_host = [], {}, {}, {}
@@ -576,7 +582,7 @@ def main() -> int:
             for pattern, typ, target, tag in parsed.rewrites:
                 if is_excluded(excludes, pattern):
                     row["dup"] += 0
-                    drop_all.append((src.tag, pattern, "命中 local/exclude.txt，已排除"))
+                    drop_all.append((src.tag, pattern, "命中排除规则（local/exclude.txt 或专项独占），已排除"))
                     continue
                 key = (pattern, typ, target)
                 if key in seen_rw:
@@ -587,7 +593,7 @@ def main() -> int:
                 row["rewrite"] += 1
             for line, tag in parsed.filters:
                 if is_excluded(excludes, line):
-                    drop_all.append((src.tag, line, "命中 local/exclude.txt，已排除"))
+                    drop_all.append((src.tag, line, "命中排除规则（local/exclude.txt 或专项独占），已排除"))
                     continue
                 key = re.sub(r"\s+", " ", line.lower())
                 if key in seen_filter:

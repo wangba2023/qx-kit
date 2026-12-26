@@ -52,6 +52,11 @@ SLUG_SKIP = {"functional", "adunion", "readme", "regex", "adguard", "index",
              "4in1", "yfamily", "mix",
              "adultra", "adultraplus", "startingad"}   # 启动页广告的分档，只留 ultra max 与 lite   # 多合一/站点自用聚合，不是单个 App   # 广告联盟/平台，不是 App
 
+# 已有独立专项的 App，分片里不再重复出片（rules 也一起丢，避免同一接口躺在两个清单里）。
+# 瑞幸在 data/special/luckin/，分流 lists/luckin.list、重写 dist/luckin.snippet。
+DEDICATED_SKIP = {"luckincoffee"}
+DEDICATED_RE = re.compile(r"lkcoffee|luckincoffeecdn", re.I)
+
 # 只在规则数够多时才值得单独发一份，否则留在合并清单里就好
 MIN_REWRITE = 2
 
@@ -217,7 +222,7 @@ def main() -> int:
     files = 0
     for path, origin in iter_files():
         slug = slug_of(path)
-        if not slug or slug in SLUG_SKIP:
+        if not slug or slug in SLUG_SKIP or slug in DEDICATED_SKIP:
             continue
         try:
             text = Path(path).read_text(encoding="utf-8", errors="replace")
@@ -230,6 +235,8 @@ def main() -> int:
         a["src"].add(origin)
 
         for line in text.splitlines():
+            if DEDICATED_RE.search(line):
+                continue
             w = normalize_rewrite(line)
             if w and w[0].startswith("^"):
                 a["rw"].setdefault(w[0], w)

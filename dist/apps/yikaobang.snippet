@@ -1,7 +1,8 @@
 #!name=医考帮 去广告
-#!desc=3 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+#!desc=4 条重写 + 0 条分流；来自 fmz200/yfamilys/zirawell，由 build_apps.py 生成
 # 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
 
 ^https?:\/\/api\.yikaobang\.com\.cn\/client\/main\/homePageSmallAd url reject
 ^https?:\/\/api\.yikaobang\.com\.cn\/index\.php\/Client\/main\/startPage url reject
 ^https?:\/\/api\.yikaobang\.com\.cn\/index\.php\/version\/version\/check url reject
+^http[s]?:\/\/api.yikaobang.com.cn\/index.php\/curriculum\/main\/detail url script-response-body https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/yikaobang.js

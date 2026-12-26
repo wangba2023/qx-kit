@@ -1,7 +1,7 @@
 #!name=合并重写合集
-#!desc=由 31 个上游源合并：6189 条重写 / 2239 个主机名 / 2959 条过滤规则；生成于 2026-12-26 22:49 (UTC+8)
+#!desc=由 31 个上游源合并：6184 条重写 / 2239 个主机名 / 2959 条过滤规则；生成于 2026-12-26 22:58 (UTC+8)
 #!author=qx-kit merge_qx.py
-#!date=2026-12-26 22:49:41
+#!date=2026-12-26 22:58:11
 # 请勿手工编辑（每次自动更新整体覆盖）：增删来源改 data/sources.list，裁剪规则改 local/exclude.txt，人工补规则写 local/overrides.snippet。
 
 ^https:\/\/ssp\.soulapp\.cn\/api\/q url reject-dict
@@ -978,11 +978,6 @@ https://api.rr.tv/storage/business/rootName/app/homePage\?dataType=JSON url reje
 ^https?:\/\/cms\.daydaycook\.com\.cn\/api\/cms\/advertisement\/ url reject
 ^https?:\/\/api\.daydaycook\.com\.cn\/daydaycook\/server\/ad\/ url reject
 ^https?:\/\/app\.meruki\.cn\/\?n=Sig\.Front\.AppFront\.GetOpenAdDoorzo url reject-dict
-^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/sys\/app\/adposNew url response-body \{.+\} response-body {"status":"SUCCESS"}
-^https?:\/\/(ec|c)api\.lkcoffee\.com\/resource\/m\/eorder\/product\/popAppTagProductList url response-body \{.+\} response-body {"status":"SUCCESS"}
-^https?:\/\/m\.lkcoffee\.com\/ecapi\/resource\/m\/member\/exchange\/page url response-body \{.+\} response-body {"status":"SUCCESS"}
-^https?:\/\/m\.lkcoffee\.com\/capi\/resource\/m\/growUp\/main url response-body popTitle" :".+?" response-body "popTitle" :"
-^https?:\/\/img0[1-9]{1}\.luckincoffeecdn\.com\/group\d/M00/[A-Z0-9]{2}/[A-Z0-9]{2}/[a-zA-Z0-9]{29}\.(jpg|jpeg)_\.webp url reject-200
 ^https?:\/\/dyncdn\.me\/static\/\d{0,2}\/js\/expla\d{0,4}\.js$ url reject-200
 ^https?:\/\/dyncdn\.me\/static\/\d{0,2}\/js\/showads\.js$ url response-body true response-body false
 ^https?:\/\/gql(-fed)?\.reddit\.com url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/reddit.js

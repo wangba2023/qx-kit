@@ -1,11 +1,11 @@
 # 合并报告
 
-生成时间：2026-12-26 22:49 (UTC+8)
+生成时间：2026-12-26 22:58 (UTC+8)
 
-- 重写规则 **6189** 条
-- 主机名 **2768** 个（其中自动推导 3 个）
+- 重写规则 **6184** 条
+- 主机名 **2773** 个（其中自动推导 3 个）
 - 过滤规则 **2959** 条
-- 丢弃/跳过 **24** 条
+- 丢弃/跳过 **34** 条
 - 同 pattern 多类型冲突 **141** 组（QuanX 按命中顺序生效，一般无需处理）
 - 本地手工补充 **0** 条
 
@@ -19,7 +19,7 @@
 | 4 | JDPure.qx.conf | ✅ 成功 | 16 | 0 | 49 | 0 | 5622 B |
 | 5 | revenuecat.vip.js | ✅ 成功 | 2 | 0 | 2 | 0 | 16475 B |
 | 6 | buyitunes.vip.js | ✅ 成功 | 1 | 0 | 1 | 0 | 11438 B |
-| 7 | rewrite.snippet | ✅ 成功 | 1615 | 2685 | 950 | 97 | 366135 B |
+| 7 | rewrite.snippet | ✅ 成功 | 1610 | 2685 | 950 | 97 | 366135 B |
 | 8 | Maoyan.snippet | ✅ 成功 | 9 | 0 | 6 | 0 | 2420 B |
 | 9 | Tieba.Lite.qxrewrite | ✅ 成功 | 14 | 0 | 2 | 0 | 4373 B |
 | 10 | XiaoMaoXiaoHongShu.js | ✅ 成功 | 23 | 0 | 2 | 0 | 5332 B |
@@ -42,7 +42,7 @@
 | 27 | XiaoMaoXiaoShuiMian.js | ✅ 成功 | 4 | 0 | 0 | 0 | 1371 B |
 | 28 | XiaoMaoHuanXiu.js | ✅ 成功 | 2 | 0 | 1 | 0 | 1064 B |
 | 29 | UnblockURLinWeChat.conf | ✅ 成功 | 1 | 0 | 0 | 0 | 677 B |
-| 30 | adultramax.conf | ✅ 成功 | 4195 | 195 | 700 | 4348 | 800435 B |
+| 30 | adultramax.conf | ✅ 成功 | 4195 | 195 | 700 | 4343 | 800435 B |
 | 31 | StartUpAds.conf | ✅ 成功 | 1 | 0 | 0 | 503 | 61746 B |
 
 ## 未合并的构造（QuanX 无等价写法）
@@ -87,6 +87,16 @@
   `***********************************/`
 - `buyitunes.vip.js` — 无法识别的规则行（样本）
   `***********************************/`
+- `rewrite.snippet` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/sys\/app\/adposNew`
+- `rewrite.snippet` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/(ec|c)api\.lkcoffee\.com\/resource\/m\/eorder\/product\/popAppTagProductList`
+- `rewrite.snippet` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/m\.lkcoffee\.com\/ecapi\/resource\/m\/member\/exchange\/page`
+- `rewrite.snippet` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/m\.lkcoffee\.com\/capi\/resource\/m\/growUp\/main`
+- `rewrite.snippet` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/img0[1-9]{1}\.luckincoffeecdn\.com\/group\d/M00/[A-Z0-9]{2}/[A-Z0-9]{2}/[a-zA-Z0-9]{29}\.(jpg|jpeg)_\.webp`
 - `rewrite.snippet` — 无法识别的规则行（样本）
   `^http:\/\/.+\/amdc\/mobileDispatch %E8%8F%9C%E9%B8%9F%E8%A3%B9%E8%A3%B9* url-and-header reject`
 - `rewrite.snippet` — 无法识别的规则行（样本）
@@ -123,6 +133,16 @@
   `********************************/`
 - `XiaoMaoHuanXiu.js` — 无法识别的规则行（样本）
   `********************************/`
+- `adultramax.conf` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/m\.lkcoffee\.com\/ecapi\/resource\/m\/member\/exchange\/page`
+- `adultramax.conf` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/m\.lkcoffee\.com\/capi\/resource\/m\/growUp\/main`
+- `adultramax.conf` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/img0[1-9]{1}\.luckincoffeecdn\.com\/group\d/M00/[A-Z0-9]{2}/[A-Z0-9]{2}/[a-zA-Z0-9]{29}\.(jpg|jpeg)_\.webp`
+- `adultramax.conf` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/sys\/app\/adposNew`
+- `adultramax.conf` — 命中排除规则（local/exclude.txt 或专项独占），已排除
+  `^https?:\/\/(ec|c)api\.lkcoffee\.com\/resource\/m\/eorder\/product\/popAppTagProductList`
 - `adultramax.conf` — 无法识别的规则行（样本）
   `^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=trends& WeiboOverseas url-and-header jsonjq-response-body 'del(.data.banner)'`
 - `adultramax.conf` — 无法识别的规则行（样本）

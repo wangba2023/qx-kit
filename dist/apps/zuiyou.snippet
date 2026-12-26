@@ -1,8 +1,6 @@
 #!name=最右 去广告
-#!desc=4 条重写 + 0 条分流；来自 fmz200/zirawell，由 build_apps.py 生成
+#!desc=2 条重写 + 0 条分流；来自 fmz200，由 build_apps.py 生成
 # 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
 
 ^https?:\/\/adapi\.izuiyou\.com\/ url reject
 ^https?:\/\/api\.izuiyou\.com\/ad\/ url reject
-^https?:\/\/mercury-gateway\.ixiaochuan\.cn\/mercury\/v\d\/ad\/ url reject
-^https?:\/\/adapi\.izuiyou\.com\/ad\/fetch_api_ads\? url reject-dict

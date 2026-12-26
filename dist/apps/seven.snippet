@@ -1,0 +1,7 @@
+#!name=7分钟HIIT运动 去广告
+#!desc=3 条重写 + 0 条分流；来自 yfamilys，由 build_apps.py 生成
+# 只含重写，可直接作 rewrite_remote；分流在同名 .list 里。
+
+^https?:\/\/api\.sevenworkouts\.com\/api\/v1\/account\/subscription-purchases url reject
+^https?:\/\/api\.sevenworkouts\.com\/api\/v1\/buyers\/ url reject
+^https?:\/\/api\.sevenworkouts\.com\/api\/v(\d)\/(verify-purchases|account/verify-purchases) url script-response-body https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/Seven.js
