@@ -615,10 +615,7 @@ def main() -> int:
     OUT.write_text(text, encoding="utf-8")
     print(f"写入 {OUT.relative_to(ROOT)}  {len(text):,} 字节")
 
-    # v3 是页面和一键导入实际引用的地址（换 URL 绕开 QuanX 的地址缓存）。
-    OUT_V4.write_text(text, encoding="utf-8")
     MANIFEST.write_text(json.dumps({k: v for k, v in sorted(manifest.items())}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
-    print(f"写入 {OUT_V4.relative_to(ROOT)}  {len(text):,} 字节（与主文件保持同一份内容）")
 
     print("")
     for label, n, note in stat:
